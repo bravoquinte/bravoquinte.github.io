@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:38:34.000Z",
+ "generated": "2026-11-29T14:55:06.000Z",
  "stats": {
   "total_validated": 65,
   "base_in_top5_rate": "32/65",
@@ -3183,6 +3183,34 @@
     "exact_order": false
    },
    "statut": "valide"
+  },
+  {
+   "date": "2026-11-30",
+   "hippo": "Vincennes",
+   "course": "Prix de Meslay-du-Maine",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-30-novembre",
+   "selection": [
+    15,
+    5,
+    13,
+    8,
+    14,
+    9,
+    4,
+    10
+   ],
+   "base": 15,
+   "resultat": null,
+   "arrivee": null,
+   "metrics": {
+    "top5": [],
+    "selection_in_top5": 0,
+    "base_in_top5": null,
+    "exact_order": false
+   },
+   "statut": "en_attente"
   }
  ]
 }
