@@ -1,0 +1,146 @@
+[
+ {
+  "num": 1,
+  "nom": "Jaspe Du Dollar",
+  "driver": "N. PERRON",
+  "entraineur": "S. ROGER",
+  "musique": "8a1aDa6a0a0aDa1aDa0a",
+  "cote": 45.5
+ },
+ {
+  "num": 2,
+  "nom": "Iquem",
+  "driver": "A. COLLETTE",
+  "entraineur": "K. LEBLANC",
+  "musique": "0a9a1aDa8a9aDaDa1a7a",
+  "cote": 61.3
+ },
+ {
+  "num": 3,
+  "nom": "Joyce Des Granges",
+  "driver": "ALEXANDRE BODIN",
+  "entraineur": "Ch. NICOLE",
+  "musique": "8a8a5a2a6a4a8a4a1a2a",
+  "cote": 126.4
+ },
+ {
+  "num": 4,
+  "nom": "Joss Aimef",
+  "driver": "P.Y. VERVA",
+  "entraineur": "P.Y. VERVA",
+  "musique": "6a0a2m2a4a1a2a6a1a4a",
+  "cote": 9.2
+ },
+ {
+  "num": 5,
+  "nom": "Jaifa De L'Iton",
+  "driver": "Y. LEBOURGEOIS",
+  "entraineur": "HUGHES LEVESQUE",
+  "musique": "6a1a1a0a1a1a4a0a5a0a",
+  "cote": 3.1
+ },
+ {
+  "num": 6,
+  "nom": "Juste Snob",
+  "driver": "AURELIEN DESMARRES",
+  "entraineur": "A. LEDUC",
+  "musique": "1m5a8a1a8a0aDaDm3a5m",
+  "cote": 19.5
+ },
+ {
+  "num": 7,
+  "nom": "Javanais Delo",
+  "driver": "M. IONESCU",
+  "entraineur": "R. DERIEUX",
+  "musique": "8a3a0a8a9a0a2a1a2a(25)",
+  "cote": 83.6
+ },
+ {
+  "num": 8,
+  "nom": "Joker Gema",
+  "driver": "B. ROCHARD",
+  "entraineur": "M. SASSIER",
+  "musique": "4a3a0a6a3aDaDa8a2a6a",
+  "cote": 13.0
+ },
+ {
+  "num": 9,
+  "nom": "Jazz De Padd",
+  "driver": "M. ABRIVARD",
+  "entraineur": "M. ABRIVARD",
+  "musique": "3a6a3a3a7a3a3a5a1a2a",
+  "cote": 19.5
+ },
+ {
+  "num": 10,
+  "nom": "Ivoire Dairpet",
+  "driver": "A. BARRIER",
+  "entraineur": "J.F. POPOT",
+  "musique": "0aDa4a9a5a0aDa8a1a4a",
+  "cote": 67.2
+ },
+ {
+  "num": 11,
+  "nom": "Ioupy Tolleville",
+  "driver": "F. OUVRIE",
+  "entraineur": "E. SZIRMAY",
+  "musique": "4a6a7a8a8a0a4aAa6a0a",
+  "cote": 97.6
+ },
+ {
+  "num": 12,
+  "nom": "In Love De Jiel",
+  "driver": "G. GELORMINI",
+  "entraineur": "J.L. DERSOIR",
+  "musique": "5a0a(25)8m0a7a1a7a6aDa",
+  "cote": 141.2
+ },
+ {
+  "num": 13,
+  "nom": "Jerzinho Sport",
+  "driver": "D. THOMAIN",
+  "entraineur": "Mme CL. D.",
+  "musique": "3aDa0a7a3aDa4aDa2a1a",
+  "cote": 14.9
+ },
+ {
+  "num": 14,
+  "nom": "Jibi Du Fruitier",
+  "driver": "P.PH. PLOQUIN",
+  "entraineur": "CH.M. BRUNEAU",
+  "musique": "2a8a7a8a6a6a4a3a2a0a",
+  "cote": 102.2
+ },
+ {
+  "num": 15,
+  "nom": "Janko Haufor",
+  "driver": "D. BONNE",
+  "entraineur": "CH. BIGEON",
+  "musique": "5a9a0a5a4a2a0a1a(25)2a",
+  "cote": 20.4
+ },
+ {
+  "num": 16,
+  "nom": "Jalimede",
+  "driver": "M. VERVA",
+  "entraineur": "CH. MIRANDEL",
+  "musique": "5a5a3aDa4aDa3a0a1a1a",
+  "cote": 94.8
+ },
+ {
+  "num": 17,
+  "nom": "Idole Elde",
+  "driver": "M. MOTTIER",
+  "entraineur": "N. LEMETAYER",
+  "musique": "2a4a9a2a1a1a3a4a1a0a",
+  "cote": 4.1
+ },
+ {
+  "num": 18,
+  "nom": "Japarov Lire",
+  "driver": "G. D'HAENENS",
+  "entraineur": "L. ROELENS",
+  "musique": "5a6a7a6a0aAa4a9a0a1a",
+  "cote": 54.1
+ }
+]
