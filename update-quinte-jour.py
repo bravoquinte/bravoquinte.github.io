@@ -273,9 +273,13 @@ def build_quinte_section(args, chevaux_list, sel, top5):
 # ── RESULTATS : ajouter l'arrivée précédente ───────────────────────────────────
 
 def add_resultat(html, args, chevaux_prev):
-    """Insère un nouveau résultat en tête de var RESULTATS."""
+    """Insère un nouveau résultat en tête de var RESULTATS (idempotent par date)."""
     if not args.resultat:
         return html
+    from datetime import date as _dt, timedelta
+    d_prev = str(_dt.fromisoformat(args.date) - timedelta(days=1))
+    if '{date:"' + d_prev + '"' in html:
+        return html  # deja presente : re-run du meme jour
     nums = [int(x.strip()) for x in args.resultat.split('-')]
     # Noms depuis le fichier JSON partants si fourni, sinon generique
     def nom(n):
@@ -316,6 +320,10 @@ def add_blog_post(html, args):
         f'{{title:"{title}",date:"{args.date}",'
         f'slug:"{args.slug}",excerpt:"{excerpt}",img:"{img}"}},'
     )
+    # idempotent : remplace une entree existante du meme slug, sinon insere en tete
+    pat = re.compile(r'\{title:"[^"]*",date:"[^"]*",slug:"' + re.escape(args.slug) + r'"[^}]*\},?')
+    if pat.search(html):
+        return pat.sub(entry, html, count=1)
     return html.replace('var BLOG_POSTS=[', 'var BLOG_POSTS=[' + entry + '\n', 1)
 
 # ── main ───────────────────────────────────────────────────────────────────────

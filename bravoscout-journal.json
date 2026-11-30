@@ -7,23 +7,23 @@
   "date_course": "2026-12-01",
   "resultat_arrivee": null,
   "utilisateur_selection": [
-   11,
-   7,
-   12,
-   6,
-   9,
    15,
    10,
-   8
+   14,
+   3,
+   5,
+   4,
+   17,
+   18
   ],
   "utilisateur_top5": [
-   11,
-   7,
-   12,
-   6,
-   9
+   15,
+   10,
+   14,
+   3,
+   5
   ],
-  "utilisateur_base": 11,
+  "utilisateur_base": 15,
   "scout_selection": [
    15,
    10,
@@ -43,7 +43,7 @@
   ],
   "scout_base": 15,
   "scout_note": "base 15 Horus De Val (Raffin, 5.7) - selection alignee sur le marche favori; VAL 3 Halto Messi 90.7; plus grand ecart du journal: 5/8 divergents, 11 Helali boursier 119 model rang18",
-  "choix": "SELECTION UTILISATEUR PUBlieE (narration) vs marche; ecart maximal journalise"
+  "choix": "SELECTION UTILISATEUR CORRIGEE (narration corrigee fournie par l'utilisateur) - alignee sur la realite de la course"
  },
  {
   "course": "Prix de Meslay-du-Maine",
