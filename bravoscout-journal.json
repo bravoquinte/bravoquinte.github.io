@@ -1,11 +1,63 @@
 [
  {
+  "course": "Prix de Bressuire",
+  "hippodrome": "Vincennes",
+  "discipline": "Trot attelé",
+  "dist": 2700,
+  "date_course": "2026-12-01",
+  "resultat_arrivee": null,
+  "utilisateur_selection": [
+   11,
+   7,
+   12,
+   6,
+   9,
+   15,
+   10,
+   8
+  ],
+  "utilisateur_top5": [
+   11,
+   7,
+   12,
+   6,
+   9
+  ],
+  "utilisateur_base": 11,
+  "scout_selection": [
+   15,
+   10,
+   14,
+   17,
+   5,
+   13,
+   1,
+   6
+  ],
+  "scout_top5": [
+   15,
+   10,
+   14,
+   17,
+   5
+  ],
+  "scout_base": 15,
+  "scout_note": "base 15 Horus De Val (Raffin, 5.7) - selection alignee sur le marche favori; VAL 3 Halto Messi 90.7; plus grand ecart du journal: 5/8 divergents, 11 Helali boursier 119 model rang18",
+  "choix": "SELECTION UTILISATEUR PUBlieE (narration) vs marche; ecart maximal journalise"
+ },
+ {
   "course": "Prix de Meslay-du-Maine",
   "hippodrome": "Vincennes",
   "discipline": "Trot attelé",
   "dist": 2700,
   "date_course": "2026-11-30",
-  "resultat_arrivee": null,
+  "resultat_arrivee": [
+   15,
+   10,
+   14,
+   17,
+   2
+  ],
   "utilisateur_selection": [
    15,
    5,
@@ -43,7 +95,24 @@
   ],
   "scout_base": 5,
   "scout_note": "base 5 Jaifa favori 3.1; surrogate range: rang9 pour 15 Janko (presse 17 medias), rang2 pour 17 Idole (cote courte vs entraneur demotiver)",
-  "choix": "selection utilisateur publiee (narration) - la force des confidences: maison dit 15 pret a regner"
+  "choix": "selection utilisateur publiee (narration) - la force des confidences: maison dit 15 pret a regner",
+  "utilisateur_score": {
+   "base_in_top5": true,
+   "presence": 3,
+   "gagnant": true
+  },
+  "scout_score": {
+   "base_in_top5": false,
+   "presence": 1,
+   "gagnant": false
+  },
+  "noms_arrivee": {
+   "15": "Janko Haufor",
+   "10": "Ivoire Dairpet",
+   "14": "Jibi du Fruitier",
+   "17": "Idole Elde",
+   "2": "Iquem"
+  }
  },
  {
   "course": "Prix François de Ganay",

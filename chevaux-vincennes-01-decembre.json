@@ -1,0 +1,146 @@
+[
+ {
+  "num": 1,
+  "nom": "Hode De La Vronde",
+  "driver": "M. AUVRAY",
+  "entraineur": "M. AUVRAY",
+  "musique": "1a4a9a8a(25)6a2a2m0a5a",
+  "cote": 48.2
+ },
+ {
+  "num": 2,
+  "nom": "Hokitolove",
+  "driver": "A. REBECHE",
+  "entraineur": "J. ROUX",
+  "musique": "0a7a3a0a5a0a4a1a8a8a",
+  "cote": 61.4
+ },
+ {
+  "num": 3,
+  "nom": "Halto Messi",
+  "driver": "TH. BRIAND",
+  "entraineur": "E. BOUYER",
+  "musique": "1a1aDa0a7a4a0a5a6aDa",
+  "cote": 90.7
+ },
+ {
+  "num": 4,
+  "nom": "Horse De Grammont",
+  "driver": "P.PH. PLOQUIN",
+  "entraineur": "J.M. BAUDOUIN",
+  "musique": "4aDaDa5aDa9a9a9a8a8a",
+  "cote": 76.2
+ },
+ {
+  "num": 5,
+  "nom": "Hyper Haufor",
+  "driver": "A. ABRIVARD",
+  "entraineur": "C. CHENU",
+  "musique": "7a4a0a1a4aDa(25)Da3a1a",
+  "cote": 12.6
+ },
+ {
+  "num": 6,
+  "nom": "Granit Paco",
+  "driver": "M. MOTTIER",
+  "entraineur": "L. LAMAZIERE",
+  "musique": "3a6a9a6a2a2a4a6a0a8a",
+  "cote": 21.7
+ },
+ {
+  "num": 7,
+  "nom": "Gold De Chimay",
+  "driver": "CH. MARTENS",
+  "entraineur": "W. MICHIELS",
+  "musique": "0a6a0a5a(25)4a7a(24)0a3a",
+  "cote": 101.1
+ },
+ {
+  "num": 8,
+  "nom": "Ghost De Beaulieu",
+  "driver": "J. ASSELIE",
+  "entraineur": "J. ASSELIE",
+  "musique": "3a0a3a3a3a4a1a8a7a8a",
+  "cote": 46.6
+ },
+ {
+  "num": 9,
+  "nom": "Grantchester",
+  "driver": "F. LAGADEUC",
+  "entraineur": "J.X. MAILLARD",
+  "musique": "6a0a0a0a(25)6a7a0a4a2a",
+  "cote": 70.0
+ },
+ {
+  "num": 10,
+  "nom": "Heaven D'Ecajeul",
+  "driver": "G. GELORMINI",
+  "entraineur": "J.L. DERSOIR",
+  "musique": "3a5a7a2a4a0a5a3aDa4a",
+  "cote": 3.4
+ },
+ {
+  "num": 11,
+  "nom": "Helali De Montceau",
+  "driver": "G.A. POU P.",
+  "entraineur": "G.A. POU P.",
+  "musique": "0a9a0aDa8a5a4a6a6a0a",
+  "cote": 119.1
+ },
+ {
+  "num": 12,
+  "nom": "Hilton Du Houlet",
+  "driver": "D. THOMAIN",
+  "entraineur": "L. VERVA",
+  "musique": "0a8a0a8aDa6a(25)5a4a0a",
+  "cote": 21.7
+ },
+ {
+  "num": 13,
+  "nom": "Happy Atout",
+  "driver": "P.Y. VERVA",
+  "entraineur": "J.M. CHAINEUX",
+  "musique": "8a4aDa7a3a4a4a3a6a6a",
+  "cote": 21.6
+ },
+ {
+  "num": 14,
+  "nom": "Hello De Loiron",
+  "driver": "B. ROCHARD",
+  "entraineur": "TH. MOUSSEAU",
+  "musique": "4a9a2a1a0a4a3a5a3a0a",
+  "cote": 13.1
+ },
+ {
+  "num": 15,
+  "nom": "Horus De Val",
+  "driver": "E. RAFFIN",
+  "entraineur": "E. LAMBERTZ",
+  "musique": "8a1a1a5aDa2aDa6a0a(25)",
+  "cote": 5.7
+ },
+ {
+  "num": 16,
+  "nom": "Houpette Rose",
+  "driver": "M. ABRIVARD",
+  "entraineur": "M. BONNEFOY",
+  "musique": "6a7a7a3aDa0a0a6a0a(25)",
+  "cote": 70.0
+ },
+ {
+  "num": 17,
+  "nom": "Gitano Jack",
+  "driver": "F. NIVARD",
+  "entraineur": "G.M. BERNIER",
+  "musique": "Da0a2a8a8a0a9a0aDa4a",
+  "cote": 4.9
+ },
+ {
+  "num": 18,
+  "nom": "Hippomene Quesnot",
+  "driver": "F. MARTINS DE C.",
+  "entraineur": "Joaquim Armando DE O.",
+  "musique": "1a0a0a0a0a2a0aDa1a(25)",
+  "cote": 73.7
+ }
+]
