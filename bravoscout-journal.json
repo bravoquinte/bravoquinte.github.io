@@ -1,11 +1,63 @@
 [
  {
+  "course": "Prix du Manoir de la Salamandre",
+  "hippodrome": "Deauville",
+  "discipline": "Galop Plat PSF (handicap D1)",
+  "dist": 1900,
+  "date_course": "2026-12-02",
+  "resultat_arrivee": null,
+  "utilisateur_selection": [
+   2,
+   10,
+   1,
+   6,
+   14,
+   5,
+   4,
+   3
+  ],
+  "utilisateur_top5": [
+   2,
+   10,
+   1,
+   6,
+   14
+  ],
+  "utilisateur_base": 2,
+  "scout_selection": [
+   10,
+   5,
+   14,
+   2,
+   13,
+   6,
+   12,
+   1
+  ],
+  "scout_top5": [
+   10,
+   5,
+   14,
+   2,
+   13
+  ],
+  "scout_base": 10,
+  "scout_note": "base 10 East Grey (base des observateurs + favorite), 6/8 communs, ajout 13 Hermes Wood et 12 Wheeler, rate 4 Al Max et 3 Morphewan (le twist)",
+  "choix": "selection utilisateur publiee (narration)"
+ },
+ {
   "course": "Prix de Bressuire",
   "hippodrome": "Vincennes",
   "discipline": "Trot attelé",
   "dist": 2700,
   "date_course": "2026-12-01",
-  "resultat_arrivee": null,
+  "resultat_arrivee": [
+   12,
+   10,
+   11,
+   6,
+   2
+  ],
   "utilisateur_selection": [
    15,
    10,
@@ -43,7 +95,24 @@
   ],
   "scout_base": 15,
   "scout_note": "base 15 Horus De Val (Raffin, 5.7) - selection alignee sur le marche favori; VAL 3 Halto Messi 90.7; plus grand ecart du journal: 5/8 divergents, 11 Helali boursier 119 model rang18",
-  "choix": "SELECTION UTILISATEUR CORRIGEE (narration corrigee fournie par l'utilisateur) - alignee sur la realite de la course"
+  "choix": "SELECTION UTILISATEUR CORRIGEE (narration corrigee fournie par l'utilisateur) - alignee sur la realite de la course",
+  "utilisateur_score": {
+   "base_in_top5": false,
+   "presence": 1,
+   "gagnant": false
+  },
+  "scout_score": {
+   "base_in_top5": false,
+   "presence": 2,
+   "gagnant": false
+  },
+  "noms_arrivee": {
+   "12": "Hilton du Houlet",
+   "10": "Heaven d'Ecajeul",
+   "11": "Hélali de Montceau",
+   "6": "Granit Paco",
+   "2": "Hokitolove"
+  }
  },
  {
   "course": "Prix de Meslay-du-Maine",

@@ -1,0 +1,130 @@
+[
+ {
+  "num": 1,
+  "nom": "Johnny Hammer",
+  "driver": "O.ANDIGNE",
+  "entraineur": "A.COUETIL (S)",
+  "musique": "4p5p4p3p6p8p6p6p(25)1p",
+  "cote": 16.0
+ },
+ {
+  "num": 2,
+  "nom": "Quiet King",
+  "driver": "T.BACHELOT",
+  "entraineur": "S.WATTEL (S)",
+  "musique": "7p6p0p6p2p2p(25)3p1p1p",
+  "cote": 4.8
+ },
+ {
+  "num": 3,
+  "nom": "Morphewan",
+  "driver": "M.BARZALONA",
+  "entraineur": "P.COTTIER",
+  "musique": "0p6p1p4p7p0p5p6p2p",
+  "cote": 44.2
+ },
+ {
+  "num": 4,
+  "nom": "Al Max",
+  "driver": "A.LEMAITRE",
+  "entraineur": "P.DECOUZ (S)",
+  "musique": "6p7p7p9p0p2p5p3p1p",
+  "cote": 14.7
+ },
+ {
+  "num": 5,
+  "nom": "Boticelli",
+  "driver": "A.MADAMET",
+  "entraineur": "M.RULEC (S)",
+  "musique": "1p9p0p4p0p9p(25)2p1p1p",
+  "cote": 6.5
+ },
+ {
+  "num": 6,
+  "nom": "Zelman",
+  "driver": "T.PICCONE",
+  "entraineur": "AS&D.ALLARD (S)",
+  "musique": "3p0p7p1p0p6p1p0p5p5p",
+  "cote": 9.3
+ },
+ {
+  "num": 7,
+  "nom": "Fast Raaj",
+  "driver": "S.PASQUIER",
+  "entraineur": "Y.BARBEROT (S)",
+  "musique": "8p6p0p0p6p0p3p6p6p4p",
+  "cote": 42.3
+ },
+ {
+  "num": 8,
+  "nom": "Olympic Goal",
+  "driver": "J.MOUTARD",
+  "entraineur": "F.MONNIER (S)",
+  "musique": "6p(25)0p0p1p2p2p5p(23)5p",
+  "cote": 46.5
+ },
+ {
+  "num": 9,
+  "nom": "Opalus Road",
+  "driver": "M.GRANDIN",
+  "entraineur": "JM.BEGUIGNE",
+  "musique": "0p0p0p(25)1p3p(24)8p4p0p",
+  "cote": 19.7
+ },
+ {
+  "num": 10,
+  "nom": "East Grey",
+  "driver": "M.FAVRIAUX",
+  "entraineur": "E.LIBAUD (S)",
+  "musique": "3p0p1p0p3p1p(25)8p0p8p",
+  "cote": 9.2
+ },
+ {
+  "num": 11,
+  "nom": "Guillerette",
+  "driver": "F.VALLE SKAR",
+  "entraineur": "MME C.BARANDE B.",
+  "musique": "0p0p0p1p0p0p1p0p6p0p",
+  "cote": 60.2
+ },
+ {
+  "num": 12,
+  "nom": "Wheeler",
+  "driver": "L.BOISSEAU",
+  "entraineur": "MME A.KARKOSA",
+  "musique": "2p1p5p0p5p2p0p0p1p9p",
+  "cote": 30.0
+ },
+ {
+  "num": 13,
+  "nom": "Hermes Wood",
+  "driver": "A.HAMELIN",
+  "entraineur": "C.FEY (S)",
+  "musique": "4p1p0p0p0p4p3p4p1p6p",
+  "cote": 11.1
+ },
+ {
+  "num": 14,
+  "nom": "Her Christopher",
+  "driver": "D.PROVOST",
+  "entraineur": "M.CESANDRI (S)",
+  "musique": "2p1p9p6p1p7p4p2p2p",
+  "cote": 11.1
+ },
+ {
+  "num": 15,
+  "nom": "Mets Le Feu",
+  "driver": "J.CLAUDIC",
+  "entraineur": "M.PITART",
+  "musique": "7p3p5p7p8p0p0p1p1p1p",
+  "cote": 86.6
+ },
+ {
+  "num": 16,
+  "nom": "Ingeborg",
+  "driver": "H.LEBOUC",
+  "entraineur": "J.BOISNARD (S)",
+  "musique": "0p7p9p4p1p6p2p6p3p2p",
+  "cote": 36.7
+ }
+]
