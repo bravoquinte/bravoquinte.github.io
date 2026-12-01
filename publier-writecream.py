@@ -105,6 +105,10 @@ def main():
                          ihtml.escape(q['acceptedAnswer']['text']) + '</p>')
         faq_html = ''.join(items)
 
+    # --- liens externes : proteges (aucun PageRank sortant vers un site tiers inconnu)
+    content = re.sub(r'<a\s+(?![^>]*rel=)([^>]*href="https?://(?!bravoquinte)[^"]+"[^>]*)>',
+                     r'<a rel="sponsored nofollow" \1>', content)
+
     css = ('*{box-sizing:border-box}body{font-family:Inter,system-ui,sans-serif;margin:0;color:#0f172a;background:#fff;line-height:1.6}'
            '.c{max-width:800px;margin:0 auto;padding:1rem}h1{font-size:2rem;margin:1rem 0}'
            'h2{font-size:1.45rem;margin:2rem 0 1rem;border-bottom:2px solid #16a34a;padding-bottom:.5rem}'
