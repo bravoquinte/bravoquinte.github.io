@@ -33,6 +33,14 @@ LEDGER = os.path.join(REPO, 'predictions-ledger.json')
 MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet',
         'août', 'septembre', 'octobre', 'novembre', 'décembre']
 
+def _n(s):
+    """retire les accents (slugs sans accent: 01-decembre)."""
+    import unicodedata
+    return ''.join(ch for ch in unicodedata.normalize('NFD', s)
+                   if unicodedata.category(ch) != 'Mn')
+
+_MOIS_N = [_n(m) for m in MOIS]
+
 PUNC = ' ?!,;:()[]{}"“”‘’…'
 
 
@@ -136,13 +144,13 @@ def parse_articles():
         slug = os.path.splitext(os.path.basename(path))[0]
         toks = slug.split('-')
         last = toks[-1]
-        if last not in MOIS or len(toks) < 3:
+        if _n(last) not in _MOIS_N or len(toks) < 3:
             continue  # pages non quotidiennes (ex: pronostic-quinte-du-jour-...)
         try:
             day = int(toks[-2].rstrip('er'))
         except ValueError:
             continue
-        month = MOIS.index(last) + 1
+        month = _MOIS_N.index(_n(last)) + 1
         h = io.open(path, encoding='utf-8', errors='replace').read()
         sel = extract_selection(h)
         if not sel or len(sel) < 5:
@@ -206,9 +214,9 @@ def main():
     repaires = 0
     for p in list(preds):
         toks = p['slug'].split('-')
-        if len(toks) >= 3 and toks[-1] in MOIS:
+        if len(toks) >= 3 and _n(toks[-1]) in _MOIS_N:
             try:
-                d = (int(toks[-2].rstrip('er')), MOIS.index(toks[-1]) + 1, 2026)
+                d = (int(toks[-2].rstrip('er')), _MOIS_N.index(_n(toks[-1])) + 1, 2026)
             except ValueError:
                 continue
             real = f'{d[2]:04d}-{d[1]:02d}-{d[0]:02d}'

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-01T13:08:58.000Z",
+ "generated": "2026-12-01T13:12:45.000Z",
  "stats": {
-  "total_validated": 66,
-  "base_in_top5_rate": "33/66",
-  "base_wins_rate": "12/66",
+  "total_validated": 67,
+  "base_in_top5_rate": "33/67",
+  "base_wins_rate": "12/67",
   "selection_avg_in_top5": "3.3/5",
-  "winner_in_selection_rate": "52/66",
-  "top3_in_top5_rate": "53/66",
-  "desordre_rate": "0/66",
+  "winner_in_selection_rate": "52/67",
+  "top3_in_top5_rate": "53/67",
+  "desordre_rate": "0/67",
   "top5_avg_in_top5": "2.2/5"
  },
  "predictions": [
@@ -3229,6 +3229,80 @@
     "exact_order": false
    },
    "statut": "valide"
+  },
+  {
+   "date": "2026-12-01",
+   "hippo": "Vincennes",
+   "course": "Prix de Bressuire",
+   "discipline": "Trot attelé",
+   "dist": "2700",
+   "slug": "pronostic-quinte-vincennes-01-decembre",
+   "selection": [
+    15,
+    10,
+    14,
+    3,
+    5,
+    4,
+    17,
+    18
+   ],
+   "base": 15,
+   "resultat": [
+    12,
+    10,
+    11,
+    6,
+    2
+   ],
+   "arrivee": [
+    12,
+    10,
+    11,
+    6,
+    2
+   ],
+   "metrics": {
+    "top5": [
+     12,
+     10,
+     11,
+     6,
+     2
+    ],
+    "selection_in_top5": 1,
+    "base_in_top5": false,
+    "exact_order": false
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2026-12-02",
+   "hippo": "Deauville",
+   "course": "Prix du Manoir de la Salamandre",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-deauville-02-decembre",
+   "selection": [
+    2,
+    10,
+    1,
+    6,
+    14,
+    5,
+    4,
+    3
+   ],
+   "base": 2,
+   "resultat": null,
+   "arrivee": null,
+   "metrics": {
+    "top5": [],
+    "selection_in_top5": 0,
+    "base_in_top5": null,
+    "exact_order": false
+   },
+   "statut": "en_attente"
   }
  ]
 }
