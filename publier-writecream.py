@@ -9,6 +9,36 @@ IMAGES = os.path.join(BASE, 'images')
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
 
 
+LIENS = ('<div style="max-width:800px;margin:1.5rem auto;padding:0 1rem;box-sizing:border-box">'
+         '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:1.25rem">'
+         '<h2 style="font-size:1.3rem;margin:.2rem 0 .8rem;border-bottom:2px solid #16a34a;padding-bottom:.4rem">Liens utiles</h2>'
+         '<ul style="margin:0;padding-left:1.15rem;line-height:1.9">'
+         '<li><a href="https://www.pmu.fr/turf/" target="_blank" rel="noopener">PMU — programme, partants et cotes officiels</a></li>'
+         '<li><a href="https://www.equidia.fr/" target="_blank" rel="noopener">Équidia — courses en direct et analyses</a></li>'
+         '<li><a href="https://www.letrot.com/" target="_blank" rel="noopener">Letrot — calendrier et réglementation du trot</a></li>'
+         '<li><a href="https://www.geny.com/" target="_blank" rel="noopener">Geny — résultats et statistiques des courses</a></li>'
+         '<li><a href="pronostic-quinte-du-jour-analyse-bases-outsiders.html">Analyser le Quinté du jour : bases et outsiders</a></li>'
+         '<li><a href="guide-lire-pronostic-quinte.html">Comment lire un pronostic de quinté</a></li>'
+         '<li><a href="jouer-quinte-regles-mises-tickets.html">Règles et types de mises du Quinté+</a></li>'
+         '<li><a href="track-record.html">Notre track record public</a></li>'
+         '</ul></div></div>')
+
+
+def indexnow(urls):
+    """Soumet les URL publiees a IndexNow (Bing et autres) - echec non bloquant."""
+    try:
+        key = io.open(os.path.join(BASE, 'key.txt'), encoding='utf-8').read().strip()
+        payload = json.dumps({'host': 'bravoquinte.github.io', 'key': key,
+                              'keyLocation': 'https://bravoquinte.github.io/key.txt',
+                              'urlList': list(urls)}).encode('utf-8')
+        from urllib.request import Request, urlopen
+        r = urlopen(Request('https://api.indexnow.org/indexnow', data=payload,
+                            headers={'Content-Type': 'application/json; charset=utf-8'}), timeout=25)
+        return 'HTTP %d' % r.status
+    except Exception as ex:
+        return 'echec : ' + str(ex)[:70]
+
+
 def strip_tags(s):
     s = re.sub(r'<[^>]+>', ' ', s)
     return re.sub(r'\s+', ' ', ihtml.unescape(s)).strip()
@@ -148,7 +178,7 @@ def main():
             '<div class="w"><p><strong>Jouez avec modération</strong></p><p>Ces analyses sont une aide à la décision, jamais une garantie de gain. '
             'En cas de difficulté : <a href="https://www.joueurs-info-service.fr">Joueurs Info Service</a> — 09 74 75 13 13.</p></div>'
             '<p style="text-align:center;margin-top:2rem;"><a class="btn" href="https://bravoquinte.github.io/">Retour à l’accueil</a></p>'
-            '</div></body></html>')
+            '</div>' + LIENS + '</body></html>')
 
     fic = os.path.join(BASE, slug + '.html')
     io.open(fic, 'w', encoding='utf-8', newline='').write(page)
@@ -176,6 +206,7 @@ def main():
         for s in ('regen-all.py', 'gen-sitemap.py'):
             r = subprocess.run([sys.executable, os.path.join(BASE, s)], capture_output=True, text=True)
             print(s + ' :', (r.stdout + r.stderr).strip().splitlines()[-1] if (r.stdout + r.stderr).strip() else 'ok')
+        print('indexnow :', indexnow(['https://bravoquinte.github.io/' + slug + '.html']))
 
 
 if __name__ == '__main__':
