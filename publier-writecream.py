@@ -41,6 +41,7 @@ def main():
     ap.add_argument('--slug', required=True)
     ap.add_argument('--date', default=None, help='AAAA-MM-JJ (defaut : aujourd hui)')
     ap.add_argument('--no-regen', action='store_true')
+    ap.add_argument('--faq', default=None, help='fichier JSON FAQPage : JSON-LD + section visible')
     a = ap.parse_args()
 
     raw = io.open(a.fichier, encoding='utf-8').read().strip()
@@ -91,6 +92,19 @@ def main():
         "image": "https://bravoquinte.github.io/" + og_img,
         "mainEntityOfPage": {"@type": "WebPage", "@id": "https://bravoquinte.github.io/" + slug + ".html"}}, ensure_ascii=False)
 
+    # --- FAQ optionnelle : JSON-LD + section visible (Google refuse le balisage sans contenu)
+    ld_faq, faq_html = '', ''
+    if a.faq:
+        fq = json.loads(io.open(a.faq, encoding='utf-8').read())
+        if fq.get('@type') != 'FAQPage':
+            sys.exit('--faq : @type doit etre FAQPage')
+        ld_faq = '<script type="application/ld+json">' + json.dumps(fq, ensure_ascii=False) + '</script>'
+        items = ['<h2>Questions fréquentes</h2>']
+        for q in fq.get('mainEntity', []):
+            items.append('<h3>' + ihtml.escape(q['name']) + '</h3><p>' +
+                         ihtml.escape(q['acceptedAnswer']['text']) + '</p>')
+        faq_html = ''.join(items)
+
     css = ('*{box-sizing:border-box}body{font-family:Inter,system-ui,sans-serif;margin:0;color:#0f172a;background:#fff;line-height:1.6}'
            '.c{max-width:800px;margin:0 auto;padding:1rem}h1{font-size:2rem;margin:1rem 0}'
            'h2{font-size:1.45rem;margin:2rem 0 1rem;border-bottom:2px solid #16a34a;padding-bottom:.5rem}'
@@ -117,12 +131,13 @@ def main():
             '<meta property="og:locale" content="fr_FR"/>'
             '<meta name="twitter:card" content="summary_large_image"/>'
             '<script type="application/ld+json">' + ld_bc + '</script>'
-            '<script type="application/ld+json">' + ld_post + '</script>'
+            '<script type="application/ld+json">' + ld_post + '</script>' + ld_faq +
             '<style>' + css + '</style></head><body><div class="c">'
             '<a href="https://bravoquinte.github.io/" style="display:inline-block;margin-bottom:1rem;font-weight:600">&#8592; Retour &agrave; l’accueil</a>'
             '<h1>' + ihtml.escape(title) + '</h1>'
             '<p class="meta"><span class="badge">Analyse</span><span class="badge">Writecream</span>Publié le ' + date + '</p>'
-            '<div class="warningslot">' + content + '</div>'
+            '<div class="warningslot">' + content + '</div>' +
+            faq_html +
             '<div class="card"><h2>Pour aller plus loin</h2><p><a href="blog.html">Tous nos articles</a> · '
             '<a href="guide-lire-pronostic-quinte.html">Lire un pronostic de quinté</a> · '
             '<a href="track-record.html">Track record public</a></p></div>'
