@@ -138,6 +138,12 @@ guides_html = (
 
     'Sigles, plaquage, cale : d&eacute;coder le programme et l&#8217;intention de course.</a></div>'
 
+    '<div class="guide-card"><a href="' + base + 'pronostic-quinte-demain.html">'
+
+    '<strong>Pronostic Quint&eacute; de demain</strong><br>'
+
+    'Pr&eacute;cotes, chevaux &agrave; surveiller, crit&egrave;res et construction du ticket.</a></div>'
+
 )
 
 rows_blog = NL.join(
@@ -210,7 +216,7 @@ blog_html = ('<!DOCTYPE html>' + NL + '<html lang="fr"><head><meta charset="UTF-
 
 io.open(os.path.join(repo, 'blog.html'), 'w', encoding='utf-8', newline='').write(blog_html)
 
-print(f'blog.html : {len(articles)} articles + 2 guides')
+print(f'blog.html : {len(articles)} articles + {guides_html.count("guide-card")} guides')
 
 
 
