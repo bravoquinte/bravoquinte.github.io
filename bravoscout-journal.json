@@ -1,11 +1,63 @@
 [
  {
+  "course": "Prix du Sap",
+  "hippodrome": "Vincennes",
+  "discipline": "Trot attelé (vitesse 2100 autostart)",
+  "dist": 2100,
+  "date_course": "2026-12-03",
+  "resultat_arrivee": null,
+  "utilisateur_selection": [
+   4,
+   6,
+   12,
+   11,
+   8,
+   13,
+   10,
+   1
+  ],
+  "utilisateur_top5": [
+   4,
+   6,
+   12,
+   11,
+   8
+  ],
+  "utilisateur_base": 4,
+  "scout_selection": [
+   4,
+   1,
+   10,
+   12,
+   9,
+   6,
+   8,
+   3
+  ],
+  "scout_top5": [
+   4,
+   1,
+   10,
+   12,
+   9
+  ],
+  "scout_base": 4,
+  "scout_note": "BASE IDENTIQUE: 4 Istoric Mauzun (Bazire 100%, 28 podiums/43); 6/8 communs; ajouts 9 Cool Kronos et 3 Infiniment Citron",
+  "choix": "selection utilisateur publiee (narration)"
+ },
+ {
   "course": "Prix du Manoir de la Salamandre",
   "hippodrome": "Deauville",
   "discipline": "Galop Plat PSF (handicap D1)",
   "dist": 1900,
   "date_course": "2026-12-02",
-  "resultat_arrivee": null,
+  "resultat_arrivee": [
+   10,
+   2,
+   15,
+   3,
+   14
+  ],
   "utilisateur_selection": [
    2,
    10,
@@ -43,7 +95,24 @@
   ],
   "scout_base": 10,
   "scout_note": "base 10 East Grey (base des observateurs + favorite), 6/8 communs, ajout 13 Hermes Wood et 12 Wheeler, rate 4 Al Max et 3 Morphewan (le twist)",
-  "choix": "selection utilisateur publiee (narration)"
+  "choix": "selection utilisateur publiee (narration)",
+  "utilisateur_score": {
+   "base_in_top5": true,
+   "presence": 4,
+   "gagnant": true
+  },
+  "scout_score": {
+   "base_in_top5": true,
+   "presence": 3,
+   "gagnant": true
+  },
+  "noms_arrivee": {
+   "10": "East Grey",
+   "2": "Quiet King",
+   "15": "Mets le Feu",
+   "3": "Morphewan",
+   "14": "Her Christopher"
+  }
  },
  {
   "course": "Prix de Bressuire",
