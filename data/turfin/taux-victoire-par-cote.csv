@@ -1,0 +1,24 @@
+﻿Discipline;Tranche de cote;Partants;Gagnants;Taux de victoire (%);Cote moyenne
+Plat;Moins de 5/1;21724;6004;27,6;3,5
+Plat;De 5/1 à 10/1;35744;4244;11,9;7,3
+Plat;De 10/1 à 20/1;38668;2334;6,0;13,8
+Plat;20/1 et plus;50706;1013;2,0;45,0
+Trot attelé;Moins de 5/1;32319;9598;29,7;3,3
+Trot attelé;De 5/1 à 10/1;40583;4820;11,9;7,3
+Trot attelé;De 10/1 à 20/1;47043;2753;5,9;13,9
+Trot attelé;20/1 et plus;114538;1811;1,6;67,0
+Trot monté;Moins de 5/1;4497;1315;29,2;3,4
+Trot monté;De 5/1 à 10/1;5826;694;11,9;7,3
+Trot monté;De 10/1 à 20/1;6229;341;5,5;13,8
+Trot monté;20/1 et plus;13749;254;1,8;59,9
+Obstacle;Moins de 5/1;6097;1663;27,3;3,5
+Obstacle;De 5/1 à 10/1;8132;982;12,1;7,3
+Obstacle;De 10/1 à 20/1;7859;479;6,1;13,7
+Obstacle;20/1 et plus;10043;205;2,0;46,0
+Toutes disciplines;Moins de 5/1;64637;18580;28,7;3,4
+Toutes disciplines;De 5/1 à 10/1;90285;10740;11,9;7,3
+Toutes disciplines;De 10/1 à 20/1;99799;5907;5,9;13,8
+Toutes disciplines;20/1 et plus;189036;3283;1,7;59,4
+
+Source : Turfin Data (https://turfin.fr/turfin-data/taux-victoire-par-cote.csv), d'après les données PMU. N = 443757 partants, du 2024-06-09 au 2026-12-02, calculé le 2026-12-03. Turfin n'est pas affilié au PMU.
+Licence : Creative Commons BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — reprise, modification et rediffusion libres, y compris commerciales, avec citation de la source.

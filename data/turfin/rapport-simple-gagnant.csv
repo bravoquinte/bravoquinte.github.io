@@ -1,0 +1,19 @@
+﻿Discipline;Année;Courses;Rapport médian (€);Rapport moyen (€);Rapports de 10 € et plus (%)
+Plat;2024;2901;5,6;8,37;24,2
+Plat;2025;5164;5,5;8,35;24,7
+Plat;2026;4968;5,4;8,26;23,7
+Trot attelé;2024;4390;5,1;9,75;25,1
+Trot attelé;2025;7531;4,9;9,17;24,0
+Trot attelé;2026;7133;4,7;8,95;23,1
+Trot monté;2024;598;4,75;8,56;21,2
+Trot monté;2025;1053;4,7;9,04;23,1
+Trot monté;2026;964;5,2;9,21;23,1
+Obstacle;2024;770;5,1;7,79;20,0
+Obstacle;2025;1378;4,9;7,79;20,4
+Obstacle;2026;1193;4,9;7,81;20,7
+Toutes disciplines;2024;8659;5,2;9,03;24,1
+Toutes disciplines;2025;15126;5,1;8,75;23,8
+Toutes disciplines;2026;14258;5,0;8,63;23,1
+
+Source : Turfin Data (https://turfin.fr/turfin-data/rapport-simple-gagnant.csv), d'après les données PMU. N = 38043 courses, du 2024-06-09 au 2026-12-02, calculé le 2026-12-03. Turfin n'est pas affilié au PMU.
+Licence : Creative Commons BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — reprise, modification et rediffusion libres, y compris commerciales, avec citation de la source.

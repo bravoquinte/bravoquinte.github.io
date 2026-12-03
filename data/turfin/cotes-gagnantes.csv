@@ -1,0 +1,24 @@
+﻿Discipline;Cote du gagnant;Gagnants;Part (%)
+Plat;Moins de 5/1;6004;44,2
+Plat;De 5/1 à 10/1;4244;31,2
+Plat;De 10/1 à 20/1;2334;17,2
+Plat;20/1 et plus;1013;7,5
+Trot attelé;Moins de 5/1;9598;50,6
+Trot attelé;De 5/1 à 10/1;4820;25,4
+Trot attelé;De 10/1 à 20/1;2753;14,5
+Trot attelé;20/1 et plus;1811;9,5
+Trot monté;Moins de 5/1;1315;50,5
+Trot monté;De 5/1 à 10/1;694;26,7
+Trot monté;De 10/1 à 20/1;341;13,1
+Trot monté;20/1 et plus;254;9,8
+Obstacle;Moins de 5/1;1663;50,0
+Obstacle;De 5/1 à 10/1;982;29,5
+Obstacle;De 10/1 à 20/1;479;14,4
+Obstacle;20/1 et plus;205;6,2
+Toutes disciplines;Moins de 5/1;18580;48,2
+Toutes disciplines;De 5/1 à 10/1;10740;27,9
+Toutes disciplines;De 10/1 à 20/1;5907;15,3
+Toutes disciplines;20/1 et plus;3283;8,5
+
+Source : Turfin Data (https://turfin.fr/turfin-data/cotes-gagnantes.csv), d'après les données PMU. N = 38510 gagnants, du 2024-06-09 au 2026-12-02, calculé le 2026-12-03. Turfin n'est pas affilié au PMU.
+Licence : Creative Commons BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — reprise, modification et rediffusion libres, y compris commerciales, avec citation de la source.

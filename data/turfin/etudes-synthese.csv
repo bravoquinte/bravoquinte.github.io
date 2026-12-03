@@ -1,0 +1,49 @@
+﻿Étude;Configuration;N;Victoires (%);Dans les 3 (%);Unité;Source
+Un trotteur déferré gagne-t-il plus souvent ?;Ferré des 4 pieds;13954;8,2;25,4;partants;/etudes/deferre
+Un trotteur déferré gagne-t-il plus souvent ?;Déferré ou protégé partiellement;14299;10,5;32,1;partants;/etudes/deferre
+Un trotteur déferré gagne-t-il plus souvent ?;Déferré des 4 pieds pour la 1re fois;4652;13,4;37,6;partants;/etudes/deferre
+Un trotteur déferré gagne-t-il plus souvent ?;Déferré des 4 pieds, déjà déferré la course d'avant;13307;11,4;33,9;partants;/etudes/deferre
+Un trotteur qui remet ses fers gagne-t-il moins souvent ?;Ferré, déjà ferré à sa course précédente;8835;9,5;29,5;partants;/etudes/referre
+Un trotteur qui remet ses fers gagne-t-il moins souvent ?;Remet ses fers après un déferrage partiel;1293;4,6;15,5;partants;/etudes/referre
+Un trotteur qui remet ses fers gagne-t-il moins souvent ?;Remet ses fers après avoir couru déferré des 4;1317;2,7;8,7;partants;/etudes/referre
+Un trotteur qui remet ses fers gagne-t-il moins souvent ?;Déferré (toute forme);31285;11,4;33,8;partants;/etudes/referre
+La corde change-t-elle vraiment les chances au plat ?;Corde 1;6594;9,6;29,4;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 2;6615;10,7;31,4;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 3;6589;10,5;30,9;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 4;6606;10,2;30,2;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 5;6566;10,0;30,2;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 6;6441;10,1;29,9;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 7;6211;9,8;28,5;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 8;5738;7,9;25,6;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 9;5198;7,6;23,6;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 10;4622;7,5;23,7;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 11;3939;7,4;20,9;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 12;3383;6,6;19,8;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 13;2838;6,6;19,5;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 14;2300;6,5;17,9;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 15;1781;5,1;17,1;partants;/etudes/corde
+La corde change-t-elle vraiment les chances au plat ?;Corde 16;1319;5,8;16,1;partants;/etudes/corde
+Les œillères aident-elles un cheval à gagner ?;Sans œillères;21719;9,4;28,1;partants;/etudes/oeilleres
+Les œillères aident-elles un cheval à gagner ?;Avec œillères, tous types;6691;7,7;23,9;partants;/etudes/oeilleres
+Les œillères aident-elles un cheval à gagner ?;Œillères classiques;2677;8,1;24,7;partants;/etudes/oeilleres
+Les œillères aident-elles un cheval à gagner ?;Œillères australiennes;4014;7,5;23,3;partants;/etudes/oeilleres
+Les œillères aident-elles un cheval à gagner ?;Œillères pour la 1re fois;1260;6,5;21,0;partants;/etudes/oeilleres
+Les œillères aident-elles un cheval à gagner ?;Déjà portées à la course d'avant;4644;8,2;25,5;partants;/etudes/oeilleres
+Les œillères aident-elles un cheval à gagner ?;Retirées depuis la course d'avant;786;8,0;22,8;partants;/etudes/oeilleres
+Le favori gagne-t-il vraiment ?;Favori à moins de 2;2089;60,6;87,8;courses;/etudes/favori
+Le favori gagne-t-il vraiment ?;Favori entre 2 et 3;5465;41,9;76,8;courses;/etudes/favori
+Le favori gagne-t-il vraiment ?;Favori entre 3 et 5;7893;28,2;60,3;courses;/etudes/favori
+Le favori gagne-t-il vraiment ?;Favori à 5 et plus;1861;22,2;51,4;courses;/etudes/favori
+Un cheval dont la cote baisse gagne-t-il plus souvent ?;Chute de plus de 50 %;4980;20,0;49,1;partants;/etudes/cote-qui-baisse
+Un cheval dont la cote baisse gagne-t-il plus souvent ?;Chute de 30 à 50 %;15587;17,3;46,9;partants;/etudes/cote-qui-baisse
+Un cheval dont la cote baisse gagne-t-il plus souvent ?;Chute de 10 à 30 %;27725;15,1;42,0;partants;/etudes/cote-qui-baisse
+Un cheval dont la cote baisse gagne-t-il plus souvent ?;Stable (± 10 %);32574;12,2;35,5;partants;/etudes/cote-qui-baisse
+Un cheval dont la cote baisse gagne-t-il plus souvent ?;Hausse de 10 à 30 %;25371;9,7;28,8;partants;/etudes/cote-qui-baisse
+Un cheval dont la cote baisse gagne-t-il plus souvent ?;Hausse de 30 à 50 %;19753;6,1;21,2;partants;/etudes/cote-qui-baisse
+Un cheval dont la cote baisse gagne-t-il plus souvent ?;Hausse de plus de 50 %;42273;3,0;13,2;partants;/etudes/cote-qui-baisse
+L'avis de l'entraîneur prédit-il l'arrivée ?;Avis positif;17459;23,62;53,55;partants;/etudes/avis-entraineur
+L'avis de l'entraîneur prédit-il l'arrivée ?;Aucun avis (neutre);112384;9,28;29,92;partants;/etudes/avis-entraineur
+L'avis de l'entraîneur prédit-il l'arrivée ?;Avis négatif;8224;1,12;5,28;partants;/etudes/avis-entraineur
+
+Source : Turfin Data (https://turfin.fr/turfin-data/etudes-synthese.csv), d'après les données PMU. N = 519402 partants, du 2024-06-09 au 2026-12-02, calculé le 2026-12-03. Turfin n'est pas affilié au PMU.
+Licence : Creative Commons BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — reprise, modification et rediffusion libres, y compris commerciales, avec citation de la source.

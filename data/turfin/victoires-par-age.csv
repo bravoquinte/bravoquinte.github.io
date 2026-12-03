@@ -1,0 +1,47 @@
+﻿Discipline;Âge;Partants;Victoires;Taux de victoire (%)
+Plat;2 ans;17283;1840;10,6
+Plat;3 ans;59629;5922;9,9
+Plat;4 ans;54322;5216;9,6
+Plat;5 ans;39126;3963;10,1
+Plat;6 ans;24799;2344;9,5
+Plat;7 ans;14868;1239;8,3
+Plat;8 ans;8677;661;7,6
+Plat;9 ans;4336;300;6,9
+Plat;10 ans et plus;3023;191;6,3
+Trot attelé;2 ans;4145;407;9,8
+Trot attelé;3 ans;38983;3439;8,8
+Trot attelé;4 ans;58349;4961;8,5
+Trot attelé;5 ans;49410;4032;8,2
+Trot attelé;6 ans;36804;3308;9,0
+Trot attelé;7 ans;28397;2358;8,3
+Trot attelé;8 ans;18517;1165;6,3
+Trot attelé;9 ans;10429;521;5,0
+Trot attelé;10 ans et plus;6326;265;4,2
+Trot monté;3 ans;4940;425;8,6
+Trot monté;4 ans;7571;612;8,1
+Trot monté;5 ans;5962;534;9,0
+Trot monté;6 ans;4447;470;10,6
+Trot monté;7 ans;3501;342;9,8
+Trot monté;8 ans;2356;164;7,0
+Trot monté;9 ans;1280;56;4,4
+Trot monté;10 ans et plus;737;37;5,0
+Obstacle;3 ans;6645;684;10,3
+Obstacle;4 ans;11040;1158;10,5
+Obstacle;5 ans;6273;623;9,9
+Obstacle;6 ans;3926;407;10,4
+Obstacle;7 ans;2391;239;10,0
+Obstacle;8 ans;1645;156;9,5
+Obstacle;9 ans;1063;111;10,4
+Obstacle;10 ans et plus;1041;85;8,2
+Toutes disciplines;2 ans;21593;2260;10,5
+Toutes disciplines;3 ans;110197;10470;9,5
+Toutes disciplines;4 ans;131282;11947;9,1
+Toutes disciplines;5 ans;100771;9152;9,1
+Toutes disciplines;6 ans;69976;6529;9,3
+Toutes disciplines;7 ans;49157;4178;8,5
+Toutes disciplines;8 ans;31195;2146;6,9
+Toutes disciplines;9 ans;17108;988;5,8
+Toutes disciplines;10 ans et plus;11127;578;5,2
+
+Source : Turfin Data (https://turfin.fr/turfin-data/victoires-par-age.csv), d'après les données PMU. N = 542406 partants, du 2024-06-09 au 2026-12-02, calculé le 2026-12-03. Turfin n'est pas affilié au PMU.
+Licence : Creative Commons BY 4.0 (https://creativecommons.org/licenses/by/4.0/) — reprise, modification et rediffusion libres, y compris commerciales, avec citation de la source.
