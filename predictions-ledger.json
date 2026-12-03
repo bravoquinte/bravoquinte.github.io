@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T16:43:26.000Z",
+ "generated": "2026-12-03T13:20:48.000Z",
  "stats": {
   "total_validated": 68,
   "base_in_top5_rate": "34/68",
@@ -3321,6 +3321,34 @@
     "exact_order": false
    },
    "statut": "valide"
+  },
+  {
+   "date": "2026-12-03",
+   "hippo": "Vincennes",
+   "course": "Prix du Sap",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-03-decembre",
+   "selection": [
+    4,
+    6,
+    12,
+    11,
+    8,
+    13,
+    10,
+    1
+   ],
+   "base": 4,
+   "resultat": null,
+   "arrivee": null,
+   "metrics": {
+    "top5": [],
+    "selection_in_top5": 0,
+    "base_in_top5": null,
+    "exact_order": false
+   },
+   "statut": "en_attente"
   }
  ]
 }

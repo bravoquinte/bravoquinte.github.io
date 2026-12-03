@@ -5,7 +5,13 @@
   "discipline": "Trot attelé (vitesse 2100 autostart)",
   "dist": 2100,
   "date_course": "2026-12-03",
-  "resultat_arrivee": null,
+  "resultat_arrivee": [
+   4,
+   12,
+   6,
+   11,
+   8
+  ],
   "utilisateur_selection": [
    4,
    6,
@@ -43,7 +49,24 @@
   ],
   "scout_base": 4,
   "scout_note": "BASE IDENTIQUE: 4 Istoric Mauzun (Bazire 100%, 28 podiums/43); 6/8 communs; ajouts 9 Cool Kronos et 3 Infiniment Citron",
-  "choix": "selection utilisateur publiee (narration)"
+  "choix": "selection utilisateur publiee (narration)",
+  "utilisateur_score": {
+   "base_in_top5": true,
+   "presence": 5,
+   "gagnant": true
+  },
+  "scout_score": {
+   "base_in_top5": true,
+   "presence": 4,
+   "gagnant": true
+  },
+  "noms_arrivee": {
+   "4": "Istoric Mauzun",
+   "12": "Intrépide des Bois",
+   "6": "I Still Loving You",
+   "11": "Laredo Boko",
+   "8": "Inherit"
+  }
  },
  {
   "course": "Prix du Manoir de la Salamandre",
