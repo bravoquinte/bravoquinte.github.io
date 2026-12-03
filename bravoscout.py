@@ -27,7 +27,47 @@ import urllib.request
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8', errors='replace')
 REPO = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, REPO)
-import scorix  # noqa: E402
+import scorix # noqa: E402
+sys.path.insert(0, os.path.join(REPO, 'data'))
+try:
+    import dbstat # noqa: E402
+    DBSTAT = dbstat.charger(os.path.join(REPO, 'data', 'chevaux.db'))
+except Exception as _e:
+    DBSTAT = None
+    print(f"[warn] dbstat indisponible ({_e}) -> scoring sans historique tandem")
+
+def tandem_hist_p5(cheval):
+    # P(top5) du tandem driver/entraineur appris de la base (None si < 5 courses)
+    if not DBSTAT:
+        return None
+    return dbstat.p_top5(DBSTAT, driver=cheval.get('driver'), entraineur=cheval.get('entraineur'), min_n=5)
+
+def ajuster_historique(scores, chevaux, poids=0.30):
+    # Ajuste le score scorix avec le P(top5) tandem historique.
+    if not DBSTAT:
+        return scores, {}
+    pt5 = {int(c['numero']): tandem_hist_p5(c) for c in chevaux}
+    if not any(v is not None for v in pt5.values()):
+        return scores, pt5
+    base = DBSTAT['base']
+    out = []
+    for num, s in scores:
+        p = pt5.get(num)
+        if p is not None:
+            s = s + poids * 3.0 * (p - base)
+        out.append((num, s))
+    out.sort(key=lambda t: t[1], reverse=True)
+    return out, pt5
+
+def afficher_tandem(chevaux, pt5):
+    if not pt5 or not any(pt5.values()):
+        return
+    print()
+    print('TANDEM appris (data/chevaux.db, min 5 courses) :')
+    for c in chevaux:
+        p = pt5.get(int(c['numero']))
+        if p is not None:
+            print("  No%2d %-24s P(top5) historique = %.0f%%" % (c['numero'], c.get('nom','-')[:24], p*100))
 
 
 # ---------------------------------------------------------------- chargement
@@ -228,6 +268,8 @@ def main():
     p.add_argument('--votre-selection', dest='votre_selection', default='',
                    help='votre pronostic humain pour comparaison')
     p.add_argument('--weights', default=None, help='fichier ponderations (defaut poids-backtest.json)')
+    p.add_argument('--hist', type=float, default=0.30,
+                   help='poids de histoire tandem (0 = desactive, defaut 0.30)')
     args = p.parse_args()
 
     chevaux = charger_chevaux(args.chevaux)
@@ -251,9 +293,11 @@ def main():
     w = scorix.charger_poids(args.weights)
     print('ponderations:', {k: round(v, 2) for k, v in w.items()})
     scores = scorix.scorer(feats, w)
+    scores, pt5 = ajuster_historique(scores, chevaux, poids=args.hist)
     sel, top5, base = scorix.selection(scores)
 
     afficher(chevaux, scores, feats, sel, top5, base, args.votre_selection)
+    afficher_tandem(chevaux, pt5)
 
 
 if __name__ == '__main__':
