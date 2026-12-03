@@ -70,10 +70,21 @@ for f in glob.glob(os.path.join(REPO, 'chevaux-*.json')):
     n_files += 1
 print(f'partants: {n_files} fichiers')
 
+# 0bis) nom exact de la course analysée (ledger) -> ne pas mélanger les courses d'une même journée
+ANCHOR = {}
+try:
+    L = json.load(io.open(os.path.join(REPO, 'predictions-ledger.json'), encoding='utf-8'))
+    for x in L.get('predictions', []):
+        if x.get('date') and x.get('hippo') and x.get('course'):
+            ANCHOR[(x['date'], tune_key(x['hippo']))] = x['course']
+except Exception as e:
+    print('ledger lecture KO ->', e)
+
 # 2) arrivées depuis index.html (RESULTATS) -> table arrivee_course + place des partants
 idx = io.open(os.path.join(REPO, 'index.html'), encoding='utf-8').read()
 entries = re.findall(r'\{date:"([^"]+)",hippo:"([^"]+)",course:"([^"]+)",discipline:"([^"]+)",dist:"([^"]+)",arrivee:\[(.*?)\],rapports:', idx, re.S)
 n_arr = 0
+done = set()
 for date, hippo, cname, disc, dist, arr in entries:
     hippo = tune_key(hippo)
     cheg = re.findall(r'\{n:(\d+),nom:"([^"]*)"\}', arr)
@@ -81,13 +92,23 @@ for date, hippo, cname, disc, dist, arr in entries:
     for rank, (n, nom) in enumerate(cheg[:5], 1):
         db.execute('INSERT OR IGNORE INTO arrivee_course VALUES (?,?,?,?,?,?)',
                    (date, hippo, cname, int(n), nom, rank))
-        # rattacher la place au partant si ce hippodrome/date existe (jointure floue)
-        for (ph,) in db.execute("SELECT DISTINCT hippodrome FROM partant WHERE date=?", (date,)).fetchall():
-            if match_hippo(ph, hippo) or match_hippo(hippo, ph):
-                db.execute('UPDATE partant SET place=? WHERE date=? AND hippodrome=? AND course_nom=? AND num=?',
-                           (rank, date, ph, 'course-du-jour', int(n))).rowcount
-                break
+        # rattacher la place au partant SEULEMENT si c'est bien la course du ledger
+        anchor = next((v for (d, h), v in ANCHOR.items() if d == date and (match_hippo(h, hippo) or match_hippo(hippo, h))), None)
+        cmatch = anchor is None  # pas d'ancre -> on ne joint pas (protection anti-mélange)
+        if anchor and (cname.upper() in anchor.upper() or anchor.upper() in cname.upper()):
+            cmatch = True
+        if cmatch:
+            for (ph,) in db.execute("SELECT DISTINCT hippodrome FROM partant WHERE date=?", (date,)).fetchall():
+                if match_hippo(ph, hippo) or match_hippo(hippo, ph):
+                    db.execute('UPDATE partant SET place=? WHERE date=? AND hippodrome=? AND course_nom=? AND num=?',
+                               (rank, date, ph, 'course-du-jour', int(n)))
+                    done.add((date, ph))
+                    break
         n_arr += 1
+# hors top-5 de la course analysée -> place=99 (ranke mais pas dans l'arrivée)
+for (date, ph) in done:
+    db.execute("UPDATE partant SET place=99 WHERE date=? AND hippodrome=? AND course_nom=? AND place IS NULL",
+               (date, ph, 'course-du-jour'))
 print(f'arrivées: {n_arr} chevaux classés')
 
 db.commit()
