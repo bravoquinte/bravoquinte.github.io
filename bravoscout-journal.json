@@ -1,5 +1,51 @@
 [
  {
+  "course": "Prix Aglaja",
+  "hippodrome": "Vincennes",
+  "discipline": "Attelé, 2850m volte, 7 ans, 16 lots (9 étrangers)",
+  "dist": 2850,
+  "date_course": "2026-12-04",
+  "resultat_arrivee": null,
+  "utilisateur_selection": [
+   5,
+   3,
+   16,
+   13,
+   9,
+   8,
+   15,
+   12
+  ],
+  "utilisateur_top5": [
+   5,
+   3,
+   16,
+   13,
+   9
+  ],
+  "utilisateur_base": 5,
+  "scout_selection": [
+   3,
+   5,
+   15,
+   16,
+   6,
+   9,
+   8,
+   7
+  ],
+  "scout_top5": [
+   3,
+   5,
+   15,
+   16,
+   6
+  ],
+  "scout_base": 3,
+  "scout_note": "base 3 Gasparito (favori marche 2.9, Solvalla); 6/8 communs avec l'utilisateur; value 6 Dareios; divergences: l'utilisateur monte 13 Jasper Piya (presse a fond, marche 50) et 12, le scout ajoute 6 et 7",
+  "choix": "selection utilisateur publiee (narration salle des ventes)"
+ },
+ {
   "course": "Prix du Sap",
   "hippodrome": "Vincennes",
   "discipline": "Trot attelé (vitesse 2100 autostart)",
