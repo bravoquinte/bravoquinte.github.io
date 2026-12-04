@@ -1,11 +1,69 @@
 [
  {
+  "date_course": "2026-12-05",
+  "hippo": "Vincennes",
+  "course": "Prix de Saint-Georges de Didonne",
+  "date_proposition": "2026-12-04",
+  "scout_selection": [
+   13,
+   3,
+   6,
+   11,
+   2,
+   5,
+   4,
+   15
+  ],
+  "scout_top5": [
+   13,
+   3,
+   6,
+   11,
+   2
+  ],
+  "scout_base": 13,
+  "scout_confiance": 23,
+  "utilisateur_selection": [
+   15,
+   13,
+   11,
+   6,
+   5,
+   3,
+   4,
+   10
+  ],
+  "utilisateur_top5": [
+   15,
+   13,
+   11,
+   6,
+   5
+  ],
+  "utilisateur_base": 15,
+  "decision": "utilisateur",
+  "cotes_source": "narration (PMU, marché J-1)",
+  "communs": 7,
+  "alertes": [
+   "VALUE 6 Joker Ges (marche 7e, modele 3e)",
+   "VALUE 9 Jim Perrine (marche 15e, modele 10e)"
+  ],
+  "resultat_arrivee": null,
+  "note": "course a handicap 25 m : 7 partants a 2850, 9 a 2875. Modele suit la classe (Jack des Ass), l'utilisateur privilegie la ligne d'avance (Jasmine de Vau base)."
+ },
+ {
   "course": "Prix Aglaja",
   "hippodrome": "Vincennes",
   "discipline": "Attelé, 2850m volte, 7 ans, 16 lots (9 étrangers)",
   "dist": 2850,
   "date_course": "2026-12-04",
-  "resultat_arrivee": null,
+  "resultat_arrivee": [
+   3,
+   15,
+   1,
+   11,
+   6
+  ],
   "utilisateur_selection": [
    5,
    3,
@@ -43,7 +101,24 @@
   ],
   "scout_base": 3,
   "scout_note": "base 3 Gasparito (favori marche 2.9, Solvalla); 6/8 communs avec l'utilisateur; value 6 Dareios; divergences: l'utilisateur monte 13 Jasper Piya (presse a fond, marche 50) et 12, le scout ajoute 6 et 7",
-  "choix": "selection utilisateur publiee (narration salle des ventes)"
+  "choix": "selection utilisateur publiee (narration salle des ventes)",
+  "noms_arrivee": {
+   "3": "Gasparito",
+   "15": "Greensboro Zet",
+   "1": "Jacques Mearas",
+   "11": "Delfo Blueis",
+   "6": "Dareios"
+  },
+  "scout_score": {
+   "base_in_top5": true,
+   "presence": 3,
+   "gagnant": true
+  },
+  "utilisateur_score": {
+   "base_in_top5": false,
+   "presence": 1,
+   "gagnant": false
+  }
  },
  {
   "course": "Prix du Sap",
