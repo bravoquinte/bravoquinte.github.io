@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T13:24:10.000Z",
+ "generated": "2026-12-04T20:03:14.000Z",
  "stats": {
   "total_validated": 69,
   "base_in_top5_rate": "35/69",
@@ -3361,6 +3361,34 @@
     "exact_order": false
    },
    "statut": "valide"
+  },
+  {
+   "date": "2026-12-04",
+   "hippo": "Vincennes",
+   "course": "Prix Aglaja",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-04-decembre",
+   "selection": [
+    5,
+    3,
+    16,
+    13,
+    9,
+    8,
+    15,
+    12
+   ],
+   "base": 5,
+   "resultat": null,
+   "arrivee": null,
+   "metrics": {
+    "top5": [],
+    "selection_in_top5": 0,
+    "base_in_top5": null,
+    "exact_order": false
+   },
+   "statut": "en_attente"
   }
  ]
 }

@@ -1,0 +1,114 @@
+{
+ "1": {
+  "nom": "Joker de la Crière",
+  "driver": "G. Martin",
+  "entraineur": "J. Chevreux",
+  "musique": "6a 3a 4a 9a 5a 5a 5a",
+  "cote": 42
+ },
+ "2": {
+  "nom": "Just Beautiful",
+  "driver": "B. Rochard",
+  "entraineur": "S. Peltier",
+  "musique": "6a Da 7a 7a 7a 4a 7a",
+  "cote": 7
+ },
+ "3": {
+  "nom": "Juana de Sey",
+  "driver": "R. Lamy",
+  "entraineur": "T. Levesque",
+  "musique": "9a 3a 6a 1a 8a 1a Dm",
+  "cote": 8
+ },
+ "4": {
+  "nom": "Jour et Nuit",
+  "driver": "D. Thomain",
+  "entraineur": "D. Béthouart",
+  "musique": "3a Da 4a Da 5a Da 3a",
+  "cote": 16
+ },
+ "5": {
+  "nom": "Interim Boy",
+  "driver": "E. Raffin",
+  "entraineur": "Y. Dreux",
+  "musique": "Da Da 2a Da Da 2a Da",
+  "cote": 8
+ },
+ "6": {
+  "nom": "Joker Ges",
+  "driver": "A. Abrivard",
+  "entraineur": "S. Marmion",
+  "musique": "3a 4a 3a 1a 1a 3a 2a",
+  "cote": 18
+ },
+ "7": {
+  "nom": "Icône Pont Vautier",
+  "driver": "G. Lessieu",
+  "entraineur": "G. Lessieu",
+  "musique": "9a 3m 8a Da 7a 11a Da",
+  "cote": 38
+ },
+ "8": {
+  "nom": "Jasmine de Neuvy",
+  "driver": "S. Baude",
+  "entraineur": "T. Levesque",
+  "musique": "12m 1m 1m Dm Dm 1m 1m",
+  "cote": 55
+ },
+ "9": {
+  "nom": "Jim Perrine",
+  "driver": "R.C. Larue",
+  "entraineur": "L.C. Abrivard",
+  "musique": "3a 3a 9a 4a 1a 5a 1a",
+  "cote": 85
+ },
+ "10": {
+  "nom": "Image d'Atalante",
+  "driver": "A. Barrier",
+  "entraineur": "D. Cherbonnel",
+  "musique": "5a 6a 4a 6a 2a 3a 2a",
+  "cote": 66
+ },
+ "11": {
+  "nom": "Jerenal d'Hameline",
+  "driver": "A. Wiels",
+  "entraineur": "J.P. Marmion",
+  "musique": "4a Da 2a 4a 0a 3a 2a",
+  "cote": 9
+ },
+ "12": {
+  "nom": "Hydromel",
+  "driver": "P.Y. Verva",
+  "entraineur": "C. Mirandel",
+  "musique": "7a 4a 12a 7a 6a 6a 2a",
+  "cote": 27
+ },
+ "13": {
+  "nom": "Jack des Ass",
+  "driver": "T. Duvaldestin",
+  "entraineur": "T. Duvaldestin",
+  "musique": "Da 2a Da 1a Da 3a 1a Da",
+  "cote": 3.5
+ },
+ "14": {
+  "nom": "Jasmin du Vallon",
+  "driver": "A. Collette",
+  "entraineur": "J.R. Delliaux",
+  "musique": "1a Da 1a 1a 8a 5a 1a",
+  "cote": 95
+ },
+ "15": {
+  "nom": "Jasmine de Vau",
+  "driver": "F. Nivard",
+  "entraineur": "C. Dreux",
+  "musique": "4a 13a 8a 11a 2a 2a 1a",
+  "cote": 18
+ },
+ "16": {
+  "nom": "Iru Fushi",
+  "driver": "G. D'Haenens",
+  "entraineur": "T. Lamare",
+  "musique": "Da 7a 10a Da Da Da 1a",
+  "cote": 70
+ }
+}

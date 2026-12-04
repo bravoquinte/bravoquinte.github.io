@@ -276,6 +276,8 @@ def update_resultats(repo, a):
     with open(fp, encoding='utf-8') as fh: c = fh.read()
     nums = a.resultat.split('-')
     ch = load_chevaux(a.chevaux_prev) if a.chevaux_prev else {}
+    if isinstance(ch, list):  # fichiers partants stockes en liste [{num, nom, ...}]
+        ch = {str(h['num']): h for h in ch}
     arr = []
     for i, n in enumerate(nums):
         n = int(n.strip())
