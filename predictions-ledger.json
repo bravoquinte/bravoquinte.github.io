@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-04T20:08:49.000Z",
+ "generated": "2026-12-05T14:35:29.000Z",
  "stats": {
-  "total_validated": 70,
-  "base_in_top5_rate": "35/70",
-  "base_wins_rate": "13/70",
+  "total_validated": 71,
+  "base_in_top5_rate": "36/71",
+  "base_wins_rate": "13/71",
   "selection_avg_in_top5": "3.3/5",
-  "winner_in_selection_rate": "55/70",
-  "top3_in_top5_rate": "55/70",
-  "desordre_rate": "0/70",
+  "winner_in_selection_rate": "56/71",
+  "top3_in_top5_rate": "56/71",
+  "desordre_rate": "0/71",
   "top5_avg_in_top5": "2.3/5"
  },
  "predictions": [
@@ -3407,6 +3407,80 @@
     "exact_order": false
    },
    "statut": "valide"
+  },
+  {
+   "date": "2026-12-05",
+   "hippo": "Vincennes",
+   "course": "Prix de Saint-Georges de Didonne",
+   "discipline": "Trot Attelé",
+   "dist": "2850m",
+   "slug": "pronostic-quinte-vincennes-05-decembre",
+   "selection": [
+    15,
+    13,
+    11,
+    6,
+    5,
+    3,
+    4,
+    10
+   ],
+   "base": 15,
+   "resultat": [
+    11,
+    15,
+    13,
+    1,
+    6
+   ],
+   "arrivee": [
+    11,
+    15,
+    13,
+    1,
+    6
+   ],
+   "metrics": {
+    "top5": [
+     11,
+     15,
+     13,
+     1,
+     6
+    ],
+    "selection_in_top5": 4,
+    "base_in_top5": true,
+    "exact_order": false
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2026-12-06",
+   "hippo": "Vincennes",
+   "course": "Prix Maurice de Folleville",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-06-decembre",
+   "selection": [
+    3,
+    1,
+    9,
+    10,
+    4,
+    5,
+    13,
+    8
+   ],
+   "base": 3,
+   "resultat": null,
+   "arrivee": null,
+   "metrics": {
+    "top5": [],
+    "selection_in_top5": 0,
+    "base_in_top5": null,
+    "exact_order": false
+   },
+   "statut": "en_attente"
   }
  ]
 }

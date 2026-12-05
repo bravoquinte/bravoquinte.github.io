@@ -1,5 +1,58 @@
 [
  {
+  "date_course": "2026-12-06",
+  "hippo": "Vincennes",
+  "course": "Prix Maurice de Folleville (Finale du Grand National du Trot)",
+  "date_proposition": "2026-12-05",
+  "scout_selection": [
+   3,
+   10,
+   1,
+   2,
+   4,
+   5,
+   6,
+   7
+  ],
+  "scout_top5": [
+   3,
+   10,
+   1,
+   2,
+   4
+  ],
+  "scout_base": 3,
+  "scout_confiance": 50,
+  "utilisateur_selection": [
+   3,
+   1,
+   9,
+   10,
+   4,
+   5,
+   13,
+   8
+  ],
+  "utilisateur_top5": [
+   3,
+   1,
+   9,
+   10,
+   4
+  ],
+  "utilisateur_base": 3,
+  "decision": "utilisateur",
+  "cotes_source": "indisponibles J-1 (marche non forme)",
+  "communs": 5,
+  "alertes": [
+   "11 Ideal du Rocher non-partant",
+   "15 Jeroboam d'Erable seul au 3e echelon (50 m)",
+   "recul 25 m: 8,9,10,12,13,14"
+  ],
+  "resultat_arrivee": null,
+  "note": "Groupe II, 150 000 EUR. Base commune 3 Lord Delo. L'utilisateur monte les champions du 2e echelon (9 Ibiscus Man, 13 Hulysse Digeo), le scout garde 2, 6, 7."
+ },
+ {
   "date_course": "2026-12-05",
   "hippo": "Vincennes",
   "course": "Prix de Saint-Georges de Didonne",
@@ -48,8 +101,31 @@
    "VALUE 6 Joker Ges (marche 7e, modele 3e)",
    "VALUE 9 Jim Perrine (marche 15e, modele 10e)"
   ],
-  "resultat_arrivee": null,
-  "note": "course a handicap 25 m : 7 partants a 2850, 9 a 2875. Modele suit la classe (Jack des Ass), l'utilisateur privilegie la ligne d'avance (Jasmine de Vau base)."
+  "resultat_arrivee": [
+   11,
+   15,
+   13,
+   1,
+   6
+  ],
+  "note": "course a handicap 25 m : 7 partants a 2850, 9 a 2875. Modele suit la classe (Jack des Ass), l'utilisateur privilegie la ligne d'avance (Jasmine de Vau base).",
+  "noms_arrivee": {
+   "11": "Jerenal D'hameline",
+   "15": "Jasmine De Vau",
+   "13": "Jack Des Ass",
+   "1": "Joker de la Criere",
+   "6": "Joker Ges"
+  },
+  "scout_score": {
+   "base_in_top5": true,
+   "presence": 3,
+   "gagnant": false
+  },
+  "utilisateur_score": {
+   "base_in_top5": true,
+   "presence": 4,
+   "gagnant": false
+  }
  },
  {
   "course": "Prix Aglaja",
