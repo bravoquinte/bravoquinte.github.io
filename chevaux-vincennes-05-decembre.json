@@ -1,18 +1,18 @@
-{
- "1": {"nom": "Joker de la Crière", "driver": "G. Martin", "entraineur": "J. Chevreux", "musique": "6a3a4a9a5a5a5a", "cote": 42},
- "2": {"nom": "Just Beautiful", "driver": "B. Rochard", "entraineur": "S. Peltier", "musique": "6aDa7a7a7a4a7a", "cote": 7},
- "3": {"nom": "Juana de Sey", "driver": "R. Lamy", "entraineur": "T. Levesque", "musique": "9a3a(25)6a1a8a1aDm", "cote": 8},
- "4": {"nom": "Jour et Nuit", "driver": "D. Thomain", "entraineur": "D. Béthouart", "musique": "3aDa4aDa5aDa3a", "cote": 16},
- "5": {"nom": "Interim Boy", "driver": "E. Raffin", "entraineur": "Y. Dreux", "musique": "DaDa2aDaDa2aDa", "cote": 8},
- "6": {"nom": "Joker Ges", "driver": "A. Abrivard", "entraineur": "S. Marmion", "musique": "3a4a3a1a1a3a2a", "cote": 18},
- "7": {"nom": "Icône Pont Vautier", "driver": "G. Lessieu", "entraineur": "G. Lessieu", "musique": "9a3m8aDa7a11aDa", "cote": 38},
- "8": {"nom": "Jasmine de Neuvy", "driver": "S. Baude", "entraineur": "T. Levesque", "musique": "12m1m1mDmDm1m1m", "cote": 55},
- "9": {"nom": "Jim Perrine", "driver": "R.C. Larue", "entraineur": "L.C. Abrivard", "musique": "3a(25)3a9a4a1a5a1a", "cote": 85},
- "10": {"nom": "Image d'Atalante", "driver": "A. Barrier", "entraineur": "D. Cherbonnel", "musique": "5a6a4a6a2a3a2a", "cote": 66},
- "11": {"nom": "Jerenal d'Hameline", "driver": "A. Wiels", "entraineur": "J.P. Marmion", "musique": "4aDa2a4a0a3a2a", "cote": 9},
- "12": {"nom": "Hydromel", "driver": "P.Y. Verva", "entraineur": "C. Mirandel", "musique": "7a4a12a7a6a6a2a", "cote": 27},
- "13": {"nom": "Jack des Ass", "driver": "T. Duvaldestin", "entraineur": "T. Duvaldestin", "musique": "Da2Da1aDa3a1aDa", "cote": 3.5},
- "14": {"nom": "Jasmin du Vallon", "driver": "A. Collette", "entraineur": "J.R. Delliaux", "musique": "1aDa1a1a8a5a(25)1a", "cote": 95},
- "15": {"nom": "Jasmine de Vau", "driver": "F. Nivard", "entraineur": "C. Dreux", "musique": "4a13a8a11a2a(25)2a1a", "cote": 18},
- "16": {"nom": "Iru Fushi", "driver": "G. D'Haenens", "entraineur": "T. Lamare", "musique": "Da7a10aDaDa(25)Da1a", "cote": 105}
-}
+[
+ {"num": 1,  "nom": "Joker de la Criere",  "driver": "MARTIN G.",     "entraineur": "CHEVREUX J.",   "musique": "6a3a4a9a5a5a",           "cote": 48},
+ {"num": 2,  "nom": "Just Beautiful",      "driver": "ROCHARD B.",    "entraineur": "PELTIER S.",    "musique": "6aDa7a7a7a4a",           "cote": 50},
+ {"num": 3,  "nom": "Juana De Sey",        "driver": "LAMY R.",       "entraineur": "LEVESQUE T.",   "musique": "9a3a6a1a8a0a",           "cote": 39},
+ {"num": 4,  "nom": "Jour Et Nuit",        "driver": "THOMAIN D.",    "entraineur": "BETHOUART D.",  "musique": "3aDa4aDa5aDa",           "cote": 17},
+ {"num": 5,  "nom": "Interim Boy",         "driver": "RAFFIN E.",     "entraineur": "DREUX Y.",      "musique": "DaDa2aDaDa2a",           "cote": 5.1},
+ {"num": 6,  "nom": "Joker Ges",           "driver": "ABRIVARD A.",   "entraineur": "MARMION S.",    "musique": "3a4a3a1a3a",             "cote": 19},
+ {"num": 7,  "nom": "Icone Pont Vautier",  "driver": "LESSIEU G.",    "entraineur": "LESSIEU G.",    "musique": "9a3a8aDa7a0a",           "cote": 180},
+ {"num": 8,  "nom": "Jasmine De Neuvy",    "driver": "BAUDE S.",      "entraineur": "LEVESQUE T.",   "musique": "0a1a1aDmDm1a",           "cote": 297},
+ {"num": 9,  "nom": "Jim Perrine",         "driver": "LARUE R. CH.",  "entraineur": "ABRIVARD L.C.", "musique": "3a3a9a4a1a5a",           "cote": 200},
+ {"num": 10, "nom": "Image D'atalante",    "driver": "BARRIER A.",    "entraineur": "CHERBONNEL D.", "musique": "5a6a4a6a2a3a",           "cote": 22},
+ {"num": 11, "nom": "Jerenal D'hameline",  "driver": "WIELS A.",      "entraineur": "MARMION J.P.",  "musique": "4aDa2a4a2a3a",           "cote": 5.4},
+ {"num": 12, "nom": "Hydromel",            "driver": "VERVA P. Y.",   "entraineur": "MIRANDEL C.",   "musique": "7a4a0a7a6a6a",           "cote": 145},
+ {"num": 13, "nom": "Jack Des Ass",        "driver": "DUVALDESTIN T.","entraineur": "DUVALDESTIN T.","musique": "DaDa1aDa3a1a",           "cote": 3.9},
+ {"num": 14, "nom": "Jasmin Du Vallon",    "driver": "COLLETTE A.",   "entraineur": "DELLIAUX J.R.", "musique": "1aDa1a1a8a5a",           "cote": 93},
+ {"num": 15, "nom": "Jasmine De Vau",      "driver": "NIVARD F.",     "entraineur": "DREUX C.",      "musique": "4a0a8a0a2a2a",           "cote": 5.3},
+ {"num": 16, "nom": "Iru Fushi",           "driver": "D'HAENENS G.",  "entraineur": "LAMARE T.",     "musique": "Da7a0aDaDaDa",           "cote": 200}
+]

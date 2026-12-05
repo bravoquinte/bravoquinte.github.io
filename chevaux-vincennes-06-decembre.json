@@ -1,0 +1,142 @@
+{
+ "1": {
+  "nom": "Kika Josselyn",
+  "driver": "B. Rochard",
+  "entraineur": "J.Ph. Monclin",
+  "musique": "—",
+  "cote": "—",
+  "gains": "278 895 €",
+  "echelon": "1er (2850 m)",
+  "num": 1
+ },
+ "2": {
+  "nom": "Jentil Dieschoot",
+  "driver": "A. Collette",
+  "entraineur": "K. Leblanc",
+  "musique": "—",
+  "cote": "—",
+  "gains": "289 860 €",
+  "echelon": "1er (2850 m)",
+  "num": 2
+ },
+ "3": {
+  "nom": "Lord Delo",
+  "driver": "J.M. Bazire",
+  "entraineur": "N. Bazire",
+  "musique": "—",
+  "cote": "—",
+  "gains": "303 160 €",
+  "echelon": "1er (2850 m)",
+  "num": 3
+ },
+ "4": {
+  "nom": "Katchi Quick",
+  "driver": "T. Duvaldestin",
+  "entraineur": "T. Duvaldestin",
+  "musique": "—",
+  "cote": "—",
+  "gains": "345 480 €",
+  "echelon": "1er (2850 m)",
+  "num": 4
+ },
+ "5": {
+  "nom": "Lasko des Brousses",
+  "driver": "E. Raffin",
+  "entraineur": "J. Robert",
+  "musique": "—",
+  "cote": "—",
+  "gains": "346 725 €",
+  "echelon": "1er (2850 m)",
+  "num": 5
+ },
+ "6": {
+  "nom": "Ileo Pierji",
+  "driver": "F. Barrier",
+  "entraineur": "C.A. Mary",
+  "musique": "—",
+  "cote": "—",
+  "gains": "348 290 €",
+  "echelon": "1er (2850 m)",
+  "num": 6
+ },
+ "7": {
+  "nom": "Imperator d'Ela",
+  "driver": "R. Vilault",
+  "entraineur": "M. Varin",
+  "musique": "—",
+  "cote": "—",
+  "gains": "—",
+  "echelon": "1er (2850 m)",
+  "num": 7
+ },
+ "8": {
+  "nom": "Isofou du Chêne",
+  "driver": "P.Ph. Ploquin",
+  "entraineur": "J. Le Mer",
+  "musique": "—",
+  "cote": "—",
+  "gains": "523 440 €",
+  "echelon": "2e (2875 m)",
+  "num": 8
+ },
+ "9": {
+  "nom": "Ibiscus Man",
+  "driver": "M. Mottier",
+  "entraineur": "R.C. Larue",
+  "musique": "—",
+  "cote": "—",
+  "gains": "600 990 €",
+  "echelon": "2e (2875 m)",
+  "num": 9
+ },
+ "10": {
+  "nom": "Jingle du Pont",
+  "driver": "N. Bazire",
+  "entraineur": "N. Bazire",
+  "musique": "—",
+  "cote": "—",
+  "gains": "607 230 €",
+  "echelon": "2e (2875 m)",
+  "num": 10
+ },
+ "12": {
+  "nom": "Justin Bold",
+  "driver": "P.Y. Verva",
+  "entraineur": "J.R. Delliaux",
+  "musique": "—",
+  "cote": "—",
+  "gains": "—",
+  "echelon": "2e (2875 m)",
+  "num": 12
+ },
+ "13": {
+  "nom": "Hulysse Digeo",
+  "driver": "J.W. Hallais",
+  "entraineur": "J.W. Hallais",
+  "musique": "—",
+  "cote": "—",
+  "gains": "645 550 €",
+  "echelon": "2e (2875 m)",
+  "num": 13
+ },
+ "14": {
+  "nom": "Hannibal Tuilerie",
+  "driver": "G. Lenain",
+  "entraineur": "C.M. Bruneau",
+  "musique": "—",
+  "cote": "—",
+  "gains": "—",
+  "echelon": "2e (2875 m)",
+  "num": 14
+ },
+ "15": {
+  "nom": "Jéroboam d'Erable",
+  "driver": "D. Thomain",
+  "entraineur": "C. Thomain",
+  "musique": "—",
+  "cote": "—",
+  "gains": "679 790 €",
+  "echelon": "3e (2900 m)",
+  "num": 15
+ }
+}
