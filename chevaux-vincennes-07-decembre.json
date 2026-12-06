@@ -1,0 +1,146 @@
+{
+ "1": {
+  "nom": "L'Amour",
+  "driver": "N. Bazire",
+  "entraineur": "N. Bazire",
+  "musique": "9a1a1a4Da7a5aDa",
+  "cote": "—",
+  "gains": "84 045 €",
+  "num": 1
+ },
+ "2": {
+  "nom": "L'Envie d'Herfraie",
+  "driver": "C. Thomain",
+  "entraineur": "C. Thomain",
+  "musique": "1a10a7a7a(25)4aDa2a",
+  "cote": "—",
+  "gains": "99 225 €",
+  "num": 2
+ },
+ "3": {
+  "nom": "Lucky Meslois",
+  "driver": "G. Gelormini",
+  "entraineur": "P. Belloche",
+  "musique": "4a2a1a9a12a1a1a",
+  "cote": "—",
+  "gains": "126 600 €",
+  "num": 3
+ },
+ "4": {
+  "nom": "Loco Fligny",
+  "driver": "A. Collette",
+  "entraineur": "G. Thorel",
+  "musique": "5a7a1a12a8a15a1a",
+  "cote": "—",
+  "gains": "126 755 €",
+  "num": 4
+ },
+ "5": {
+  "nom": "Livanto Kalouma",
+  "driver": "A. Blondeau",
+  "entraineur": "A. Blondeau",
+  "musique": "6a4a6a2a11a2a11a",
+  "cote": "—",
+  "gains": "128 025 €",
+  "num": 5
+ },
+ "6": {
+  "nom": "Legacy Jiel",
+  "driver": "B. Rochard",
+  "entraineur": "J.L. Dersoir",
+  "musique": "9aDaDa8a3a5a9a",
+  "cote": "—",
+  "gains": "135 560 €",
+  "num": 6
+ },
+ "7": {
+  "nom": "Lerika du Chene",
+  "driver": "E. Raffin",
+  "entraineur": "W. Bigeon",
+  "musique": "2a6a6a4a4m1a6a",
+  "cote": "—",
+  "gains": "137 660 €",
+  "num": 7
+ },
+ "8": {
+  "nom": "Lagnu Mag",
+  "driver": "M. Mottier",
+  "entraineur": "B. Bourgoin",
+  "musique": "1a6a10a6a9a7a8a",
+  "cote": "—",
+  "gains": "140 450 €",
+  "num": 8
+ },
+ "9": {
+  "nom": "Lusanio de Warnoc",
+  "driver": "P.Y. Verva",
+  "entraineur": "J.M. Chaineux",
+  "musique": "2a4a11a1aDa2a2a",
+  "cote": "—",
+  "gains": "141 925 €",
+  "num": 9
+ },
+ "10": {
+  "nom": "Linna de Vandel",
+  "driver": "A. Abrivard",
+  "entraineur": "L.C. Abrivard",
+  "musique": "Da1a1a2aDaDaDa",
+  "cote": "—",
+  "gains": "144 575 €",
+  "num": 10
+ },
+ "11": {
+  "nom": "Lord de Loiron",
+  "driver": "C. Martens",
+  "entraineur": "J.R. Delliaux",
+  "musique": "3a6a2a5aDa7a2a",
+  "cote": "—",
+  "gains": "146 230 €",
+  "num": 11
+ },
+ "12": {
+  "nom": "Le Billet Vert",
+  "driver": "C. Duvaldestin",
+  "entraineur": "T. Duvaldestin",
+  "musique": "8a(25)2a9a8a9m8a3a",
+  "cote": "—",
+  "gains": "148 885 €",
+  "num": 12
+ },
+ "13": {
+  "nom": "Lady Bird Jenilat",
+  "driver": "A. Barrier",
+  "entraineur": "J.Ph. Raffegeau",
+  "musique": "1a1a7aDa4aDaDa",
+  "cote": "—",
+  "gains": "150 050 €",
+  "num": 13
+ },
+ "14": {
+  "nom": "Lamont du Douet",
+  "driver": "R. Lamy",
+  "entraineur": "N. Bridault",
+  "musique": "11aDa3a4a3a3a5a",
+  "cote": "—",
+  "gains": "150 810 €",
+  "num": 14
+ },
+ "15": {
+  "nom": "Leader de Joudes",
+  "driver": "D. Thomain",
+  "entraineur": "C. Mirandel",
+  "musique": "3a9a1a2a5a1a8a",
+  "cote": "—",
+  "gains": "152 045 €",
+  "num": 15
+ },
+ "16": {
+  "nom": "Lord Turgot",
+  "driver": "M. Abrivard",
+  "entraineur": "M. Abrivard",
+  "musique": "1a2a7a4a10a5aDa",
+  "cote": "—",
+  "gains": "154 210 €",
+  "num": 16
+ }
+}
