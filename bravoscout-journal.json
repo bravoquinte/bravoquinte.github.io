@@ -1,5 +1,58 @@
 [
  {
+  "date_course": "2026-12-07",
+  "hippo": "Vincennes",
+  "course": "Prix les Mathés-La Palmyre",
+  "date_proposition": "2026-12-06",
+  "scout_selection": [
+   10,
+   15,
+   16,
+   13,
+   3,
+   1,
+   9,
+   7
+  ],
+  "scout_top5": [
+   10,
+   15,
+   16,
+   13,
+   3
+  ],
+  "scout_base": 10,
+  "scout_confiance": 22,
+  "utilisateur_selection": [
+   16,
+   13,
+   12,
+   9,
+   7,
+   10,
+   3,
+   8
+  ],
+  "utilisateur_top5": [
+   16,
+   13,
+   12,
+   9,
+   7
+  ],
+  "utilisateur_base": 16,
+  "decision": "utilisateur",
+  "cotes_source": "indisponibles J-1 (marche non forme)",
+  "communs": 6,
+  "alertes": [
+   "VALUE 15 Leader de Joudes (marche inconnue, modele 2e)",
+   "SURCOTE 12 Le Billet Vert (utilisateur 3e, modele 15e)",
+   "tandem Verva-Lusanio 73% top3 en 11 associations"
+  ],
+  "resultat_arrivee": null,
+  "note": "Course C 5 ans, 2700 m volte, plafond 155 000 EUR. Base commune de fait: 16 Lord Turgot dans le top5 scout et 1er utilisateur. Le scout prefere 15 et 1, l'utilisateur monte 12 (Duvaldestin) et 8."
+ },
+ {
   "date_course": "2026-12-06",
   "hippo": "Vincennes",
   "course": "Prix Maurice de Folleville (Finale du Grand National du Trot)",
@@ -49,8 +102,31 @@
    "15 Jeroboam d'Erable seul au 3e echelon (50 m)",
    "recul 25 m: 8,9,10,12,13,14"
   ],
-  "resultat_arrivee": null,
-  "note": "Groupe II, 150 000 EUR. Base commune 3 Lord Delo. L'utilisateur monte les champions du 2e echelon (9 Ibiscus Man, 13 Hulysse Digeo), le scout garde 2, 6, 7."
+  "resultat_arrivee": [
+   4,
+   6,
+   2,
+   1,
+   7
+  ],
+  "note": "Groupe II, 150 000 EUR. Base commune 3 Lord Delo. L'utilisateur monte les champions du 2e echelon (9 Ibiscus Man, 13 Hulysse Digeo), le scout garde 2, 6, 7.",
+  "noms_arrivee": {
+   "4": "Katchi Quick",
+   "6": "Ileo Pierji",
+   "2": "Jentil Dieschoot",
+   "1": "Kika Josselyn",
+   "7": "Imperator d'Ela"
+  },
+  "scout_score": {
+   "base_in_top5": false,
+   "presence": 3,
+   "gagnant": false
+  },
+  "utilisateur_score": {
+   "base_in_top5": false,
+   "presence": 2,
+   "gagnant": false
+  }
  },
  {
   "date_course": "2026-12-05",

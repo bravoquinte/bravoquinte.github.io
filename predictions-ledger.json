@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-05T14:35:29.000Z",
+ "generated": "2026-12-06T14:54:38.000Z",
  "stats": {
-  "total_validated": 71,
-  "base_in_top5_rate": "36/71",
-  "base_wins_rate": "13/71",
+  "total_validated": 72,
+  "base_in_top5_rate": "36/72",
+  "base_wins_rate": "13/72",
   "selection_avg_in_top5": "3.3/5",
-  "winner_in_selection_rate": "56/71",
-  "top3_in_top5_rate": "56/71",
-  "desordre_rate": "0/71",
+  "winner_in_selection_rate": "57/72",
+  "top3_in_top5_rate": "56/72",
+  "desordre_rate": "0/72",
   "top5_avg_in_top5": "2.3/5"
  },
  "predictions": [
@@ -3472,6 +3472,52 @@
     8
    ],
    "base": 3,
+   "resultat": [
+    4,
+    6,
+    2,
+    1,
+    7
+   ],
+   "arrivee": [
+    4,
+    6,
+    2,
+    1,
+    7
+   ],
+   "metrics": {
+    "top5": [
+     4,
+     6,
+     2,
+     1,
+     7
+    ],
+    "selection_in_top5": 2,
+    "base_in_top5": false,
+    "exact_order": false
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2026-12-07",
+   "hippo": "Vincennes",
+   "course": "Prix les Mathés-La Palmyre",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-07-decembre",
+   "selection": [
+    16,
+    13,
+    12,
+    9,
+    7,
+    10,
+    3,
+    8
+   ],
+   "base": 16,
    "resultat": null,
    "arrivee": null,
    "metrics": {
