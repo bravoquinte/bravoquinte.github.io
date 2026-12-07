@@ -4,10 +4,25 @@
   "hippo": "Vincennes",
   "course": "Grand Prix de Mantes-la-Jolie",
   "date_proposition": "2026-12-07",
-  "scout_selection": null,
-  "scout_top5": null,
-  "scout_base": null,
-  "scout_confiance": null,
+  "scout_selection": [
+   14,
+   8,
+   2,
+   13,
+   9,
+   4,
+   1,
+   15
+  ],
+  "scout_top5": [
+   14,
+   8,
+   2,
+   13,
+   9
+  ],
+  "scout_base": 14,
+  "scout_confiance": 23,
   "utilisateur_selection": [
    2,
    4,
@@ -28,14 +43,15 @@
   "utilisateur_base": 2,
   "decision": "utilisateur",
   "cotes_source": "indisponibles J-1 (marche non forme)",
-  "communs": null,
+  "communs": 6,
   "alertes": [
    "depart lance autostart 2100 m (pas de volte)",
    "1 Gisaro pole position a 855 EUR du plafond (198 145) mais 4 fautes sur 6",
-   "3 Hello de Ligny seul ferre des 4 (11 deferes des 4)"
+   "3 Hello de Ligny seul ferre des 4 (11 deferes des 4)",
+   "14 Heaven d'Ecajeul course rapprochee (2 quintes en 8 jours)"
   ],
   "resultat_arrivee": null,
-  "note": "Course D 9-10 ans, plafond 199 000 EUR, 59 000 EUR. Autostart: premiere ligne 1-7, seconde 8-15. Consensus presse 2-4-14, 15 complete."
+  "note": "Course D 9-10 ans, plafond 199 000 EUR, autostart 2100 m. Base utilisateur 2 Horace d'Arthenay (Raffin), base scout 14 Heaven d'Ecajeul. 6/8 communs; le scout prefere 8 Herduno et 13 Happy Atout, l'utilisateur garde 15 et 1."
  },
  {
   "date_course": "2026-12-07",
