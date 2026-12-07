@@ -1,5 +1,43 @@
 [
  {
+  "date_course": "2026-12-08",
+  "hippo": "Vincennes",
+  "course": "Grand Prix de Mantes-la-Jolie",
+  "date_proposition": "2026-12-07",
+  "scout_selection": null,
+  "scout_top5": null,
+  "scout_base": null,
+  "scout_confiance": null,
+  "utilisateur_selection": [
+   2,
+   4,
+   14,
+   15,
+   1,
+   7,
+   8,
+   3
+  ],
+  "utilisateur_top5": [
+   2,
+   4,
+   14,
+   15,
+   1
+  ],
+  "utilisateur_base": 2,
+  "decision": "utilisateur",
+  "cotes_source": "indisponibles J-1 (marche non forme)",
+  "communs": null,
+  "alertes": [
+   "depart lance autostart 2100 m (pas de volte)",
+   "1 Gisaro pole position a 855 EUR du plafond (198 145) mais 4 fautes sur 6",
+   "3 Hello de Ligny seul ferre des 4 (11 deferes des 4)"
+  ],
+  "resultat_arrivee": null,
+  "note": "Course D 9-10 ans, plafond 199 000 EUR, 59 000 EUR. Autostart: premiere ligne 1-7, seconde 8-15. Consensus presse 2-4-14, 15 complete."
+ },
+ {
   "date_course": "2026-12-07",
   "hippo": "Vincennes",
   "course": "Prix les Mathés-La Palmyre",
@@ -49,8 +87,31 @@
    "SURCOTE 12 Le Billet Vert (utilisateur 3e, modele 15e)",
    "tandem Verva-Lusanio 73% top3 en 11 associations"
   ],
-  "resultat_arrivee": null,
-  "note": "Course C 5 ans, 2700 m volte, plafond 155 000 EUR. Base commune de fait: 16 Lord Turgot dans le top5 scout et 1er utilisateur. Le scout prefere 15 et 1, l'utilisateur monte 12 (Duvaldestin) et 8."
+  "resultat_arrivee": [
+   4,
+   16,
+   12,
+   14,
+   13
+  ],
+  "note": "Course C 5 ans, 2700 m volte, plafond 155 000 EUR. Base commune de fait: 16 Lord Turgot dans le top5 scout et 1er utilisateur. Le scout prefere 15 et 1, l'utilisateur monte 12 (Duvaldestin) et 8.",
+  "noms_arrivee": {
+   "4": "Loco Fligny",
+   "16": "Lord Turgot",
+   "12": "Le Billet Vert",
+   "14": "Lamont du Douet",
+   "13": "Lady Bird Jenilat"
+  },
+  "scout_score": {
+   "base_in_top5": false,
+   "presence": 2,
+   "gagnant": false
+  },
+  "utilisateur_score": {
+   "base_in_top5": true,
+   "presence": 3,
+   "gagnant": false
+  }
  },
  {
   "date_course": "2026-12-06",

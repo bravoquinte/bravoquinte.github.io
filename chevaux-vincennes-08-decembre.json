@@ -1,0 +1,17 @@
+{
+ "1": {"nom": "Gisaro", "driver": "P.Ph. Ploquin", "entraineur": "J.M. Baudouin", "musique": "Da0aDa0a1aDaDa1a0a0a", "cote": "—", "gains": "198 145 €", "num": 1},
+ "2": {"nom": "Horace d'Arthenay", "driver": "E. Raffin", "entraineur": "F. Retaux", "musique": "0a2a4a4a0a5a4m8a5a0a", "cote": "—", "gains": "197 310 €", "num": 2},
+ "3": {"nom": "Hello de Ligny", "driver": "J. Travers", "entraineur": "St. Provoost", "musique": "Da7m8m0m8mDaDmDa(24)5m", "cote": "—", "gains": "189 520 €", "num": 3},
+ "4": {"nom": "Général de Connée", "driver": "B. Rochard", "entraineur": "Ch.A. Mallet", "musique": "0a8a3a6a3a6a8a0a0a(25)", "cote": "—", "gains": "193 690 €", "num": 4},
+ "5": {"nom": "Hirius de Guez", "driver": "D. Thomain", "entraineur": "E. Beudard", "musique": "9a0a0a5a0m0m5a5a7a7a", "cote": "—", "gains": "196 097 €", "num": 5},
+ "6": {"nom": "Hurlevent", "driver": "A. Lamy", "entraineur": "N. Perrelle", "musique": "DmDm0a0m3m0a2mDa0a8a", "cote": "—", "gains": "197 275 €", "num": 6},
+ "7": {"nom": "Gitano Jack", "driver": "F. Nivard", "entraineur": "G.M. Bernier", "musique": "DaDa0a2a8a8a0a9a0aDa", "cote": "—", "gains": "187 500 €", "num": 7},
+ "8": {"nom": "Herduno", "driver": "P.A. Delacour", "entraineur": "J. Poutrel", "musique": "0a2a4a0a1a2a1a1a4a1a", "cote": "—", "gains": "192 635 €", "num": 8},
+ "9": {"nom": "Guili Guili", "driver": "C. Terry", "entraineur": "F. Terry", "musique": "3a7a4a7a0a6aDa7a4a(25)", "cote": "—", "gains": "192 810 €", "num": 9},
+ "10": {"nom": "Grantchester", "driver": "F. Lagadeuc", "entraineur": "J.X. Maillard", "musique": "6a6a0a0a0a(25)6a7a0a4a", "cote": "—", "gains": "162 220 €", "num": 10},
+ "11": {"nom": "Galopin de Condé", "driver": "L. Guillemin", "entraineur": "L. Guillemin", "musique": "9a0a7aDa5a3a0a0a2aDa", "cote": "—", "gains": "160 875 €", "num": 11},
+ "12": {"nom": "Happy de Touchyvon", "driver": "Cl. Frecelle", "entraineur": "J.M. Babin", "musique": "0a9a8a7a6a0a5a5a7a6a", "cote": "—", "gains": "123 655 €", "num": 12},
+ "13": {"nom": "Happy Atout", "driver": "M. Abrivard", "entraineur": "J.M. Chaineux", "musique": "7a8a4aDa7a3a4a4a3a6a", "cote": "—", "gains": "180 116 €", "num": 13},
+ "14": {"nom": "Heaven d'Ecajeul", "driver": "G. Gelormini", "entraineur": "J.L. Dersoir", "musique": "2a3a5a7a2a4a0a5a3aDa", "cote": "—", "gains": "179 350 €", "num": 14},
+ "15": {"nom": "Helali de Montceau", "driver": "P.Y. Verva", "entraineur": "G.A. Pou Pou", "musique": "3a0a9a0aDa8a5a4a6a6a", "cote": "—", "gains": "178 015 €", "num": 15}
+}
