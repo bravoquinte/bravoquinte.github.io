@@ -1,5 +1,43 @@
 [
  {
+  "date_course": "2026-12-09",
+  "hippo": "Vincennes",
+  "course": "Prix de Portbail",
+  "date_proposition": "2026-12-08",
+  "scout_selection": null,
+  "scout_top5": null,
+  "scout_base": null,
+  "scout_confiance": null,
+  "utilisateur_selection": [
+   4,
+   9,
+   1,
+   3,
+   8,
+   2,
+   10,
+   12
+  ],
+  "utilisateur_top5": [
+   4,
+   9,
+   1,
+   3,
+   8
+  ],
+  "utilisateur_base": 4,
+  "decision": "utilisateur",
+  "cotes_source": "indisponibles J-1 (marche non forme)",
+  "communs": 5,
+  "alertes": [
+   "europeenne: 8 etrangeres (Suede, Italie, Allemagne, Malte)",
+   "9 Klass Haufor favorite presse mais corde 9 et faute au retour 27/11",
+   "1 Eltyme 0 victoire en 21 sorties mais meilleur chrono du plateau"
+  ],
+  "resultat_arrivee": null,
+  "note": "Juments 6 ans plafond 135 000 EUR, 2100 m autostart, 46 000 EUR. Base utilisateur 4 Kassiopée Dream (preparee pour la course, pieds nus), base scout 2 Karoline Caline. 5/8 communs; le scout prefere 5, 7 et 6, l'utilisateur monte 9 et 1."
+ },
+ {
   "date_course": "2026-12-08",
   "hippo": "Vincennes",
   "course": "Grand Prix de Mantes-la-Jolie",
@@ -50,8 +88,31 @@
    "3 Hello de Ligny seul ferre des 4 (11 deferes des 4)",
    "14 Heaven d'Ecajeul course rapprochee (2 quintes en 8 jours)"
   ],
-  "resultat_arrivee": null,
-  "note": "Course D 9-10 ans, plafond 199 000 EUR, autostart 2100 m. Base utilisateur 2 Horace d'Arthenay (Raffin), base scout 14 Heaven d'Ecajeul. 6/8 communs; le scout prefere 8 Herduno et 13 Happy Atout, l'utilisateur garde 15 et 1."
+  "resultat_arrivee": [
+   1,
+   6,
+   14,
+   5,
+   2
+  ],
+  "note": "Course D 9-10 ans, plafond 199 000 EUR, autostart 2100 m. Base utilisateur 2 Horace d'Arthenay (Raffin), base scout 14 Heaven d'Ecajeul. 6/8 communs; le scout prefere 8 Herduno et 13 Happy Atout, l'utilisateur garde 15 et 1.",
+  "noms_arrivee": {
+   "1": "Gisaro",
+   "6": "Hurlevent",
+   "14": "Heaven d'Ecajeul",
+   "5": "Hirius de Guez",
+   "2": "Horace d'Arthenay"
+  },
+  "scout_score": {
+   "base_in_top5": true,
+   "presence": 2,
+   "gagnant": false
+  },
+  "utilisateur_score": {
+   "base_in_top5": true,
+   "presence": 3,
+   "gagnant": false
+  }
  },
  {
   "date_course": "2026-12-07",
