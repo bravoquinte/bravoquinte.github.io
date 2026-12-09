@@ -1,5 +1,59 @@
 [
  {
+  "date_course": "2026-12-10",
+  "hippo": "Vincennes",
+  "course": "Prix Jean Boillereau (Prix de Blois)",
+  "date_proposition": "2026-12-09",
+  "scout_selection": [
+   12,
+   14,
+   3,
+   10,
+   9,
+   7,
+   6,
+   4
+  ],
+  "scout_top5": [
+   12,
+   14,
+   3,
+   10,
+   9
+  ],
+  "scout_base": 12,
+  "scout_confiance": 22,
+  "utilisateur_selection": [
+   3,
+   12,
+   9,
+   7,
+   10,
+   4,
+   6,
+   8
+  ],
+  "utilisateur_top5": [
+   3,
+   12,
+   9,
+   7,
+   10
+  ],
+  "utilisateur_base": 3,
+  "decision": "utilisateur",
+  "cotes_source": "indisponibles J-1 (marche non forme)",
+  "communs": 7,
+  "alertes": [
+   "VALUE 14 Iron du Gers (modele 2e, mais ferre des 4 pieds = course de transition)",
+   "SURCOTE 8 Hurricane Carter (utilisateur 8e, modele 13e)",
+   "12 Phantom Express 5 ans, 380 753 EUR, frais et deja 3e sur cette piste",
+   "plaquee des anterieurs: 1, 3, 6, 11, 13 (5 chevaux) contre 10 deferres des 4"
+  ],
+  "resultat_arrivee": null,
+  "note": "Course A europeenne, 2100 m autostart, 16 partants de 5 a 10 ans, gains entre 130 000 et 550 000 EUR, 90 000 EUR (40 500 au vainqueur). Base utilisateur 3 Jilord Viva (consensus presse le plus large), base scout 12 Phantom Express. 7/8 communs. Vent SO rafales 50 km/h, pluie faible : terrain technique pour les plaques des anterieurs."
+ },
+ {
   "date_course": "2026-12-09",
   "hippo": "Vincennes",
   "course": "Prix de Portbail",
@@ -34,8 +88,27 @@
    "9 Klass Haufor favorite presse mais corde 9 et faute au retour 27/11",
    "1 Eltyme 0 victoire en 21 sorties mais meilleur chrono du plateau"
   ],
-  "resultat_arrivee": null,
-  "note": "Juments 6 ans plafond 135 000 EUR, 2100 m autostart, 46 000 EUR. Base utilisateur 4 Kassiopée Dream (preparee pour la course, pieds nus), base scout 2 Karoline Caline. 5/8 communs; le scout prefere 5, 7 et 6, l'utilisateur monte 9 et 1."
+  "resultat_arrivee": [
+   9,
+   3,
+   10,
+   8,
+   14
+  ],
+  "note": "Juments 6 ans plafond 135 000 EUR, 2100 m autostart, 46 000 EUR. Base utilisateur 4 Kassiopée Dream (preparee pour la course, pieds nus), base scout 2 Karoline Caline. 5/8 communs; le scout prefere 5, 7 et 6, l'utilisateur monte 9 et 1.",
+  "noms_arrivee": {
+   "9": "Klass Haufor",
+   "3": "Kacey Bell",
+   "10": "Exmes As",
+   "8": "Ellen Ripley",
+   "14": "Ragazza du Chêne"
+  },
+  "utilisateur_score": {
+   "base_in_top5": false,
+   "presence": 3,
+   "gagnant": false
+  },
+  "scout_score": null
  },
  {
   "date_course": "2026-12-08",
