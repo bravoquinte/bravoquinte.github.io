@@ -1,5 +1,59 @@
 [
  {
+  "date_course": "2026-12-11",
+  "hippo": "Deauville",
+  "course": "Prix de Barneville",
+  "date_proposition": "2026-12-10",
+  "scout_selection": [
+   16,
+   7,
+   1,
+   2,
+   6,
+   5,
+   14,
+   10
+  ],
+  "scout_top5": [
+   16,
+   7,
+   1,
+   2,
+   6
+  ],
+  "scout_base": 16,
+  "scout_confiance": 22,
+  "utilisateur_selection": [
+   1,
+   7,
+   13,
+   6,
+   5,
+   15,
+   16,
+   11
+  ],
+  "utilisateur_top5": [
+   1,
+   7,
+   13,
+   6,
+   5
+  ],
+  "utilisateur_base": 1,
+  "decision": "utilisateur",
+  "cotes_source": "cotes PMU J-1 (ParisTurf/Equidia 10/12)",
+  "communs": 5,
+  "alertes": [
+   "VALUE 15 Bella d'Anjou (54 kg, 2e sur ce trace fin octobre, modele rang 11)",
+   "SURCOTE 13 Dempy (utilisateur 3e, modele 14e) - mais 9 places en 16 tentatives en gros handicap",
+   "MODELE 2 Zahyana (rang 4, 60,5 kg, cote 22/1) absent de la selection utilisateur",
+   "13 des 16 partants ont une cote >= 16/1: marche ouvert, le top-weight 1 est aussi le 2e choisi"
+  ],
+  "resultat_arrivee": null,
+  "note": "Marathon 3400 m PSF corde a droite, handicap divisé Classe 2, 50 900 EUR, R1C8, 20h15. Ecart de charge 61 -> 53,5 kg (7,5 kg). Base utilisateur 1 Don't Shut Me Down (top-weight, 2e au Prix Sagaro); base scout 16 Vendomya (poids plume 53,5 kg). 5/8 communs."
+ },
+ {
   "date_course": "2026-12-10",
   "hippo": "Vincennes",
   "course": "Prix Jean Boillereau (Prix de Blois)",
@@ -50,8 +104,32 @@
    "12 Phantom Express 5 ans, 380 753 EUR, frais et deja 3e sur cette piste",
    "plaquee des anterieurs: 1, 3, 6, 11, 13 (5 chevaux) contre 10 deferres des 4"
   ],
-  "resultat_arrivee": null,
-  "note": "Course A europeenne, 2100 m autostart, 16 partants de 5 a 10 ans, gains entre 130 000 et 550 000 EUR, 90 000 EUR (40 500 au vainqueur). Base utilisateur 3 Jilord Viva (consensus presse le plus large), base scout 12 Phantom Express. 7/8 communs. Vent SO rafales 50 km/h, pluie faible : terrain technique pour les plaques des anterieurs."
+  "resultat_arrivee": [
+   9,
+   8,
+   7,
+   10,
+   12
+  ],
+  "note": "Course A europeenne, 2100 m autostart, 16 partants de 5 a 10 ans, gains entre 130 000 et 550 000 EUR, 90 000 EUR (40 500 au vainqueur). Base utilisateur 3 Jilord Viva (consensus presse le plus large), base scout 12 Phantom Express. 7/8 communs. Vent SO rafales 50 km/h, pluie faible : terrain technique pour les plaques des anterieurs.",
+  "noms_arrivee": {
+   "9": "Kuiper",
+   "8": "Hurricane Carter",
+   "7": "Indy Rock",
+   "10": "Chitchat",
+   "12": "Phantom Express"
+  },
+  "scout_score": {
+   "base_in_top5": true,
+   "presence": 3,
+   "gagnant": false
+  },
+  "utilisateur_score": {
+   "base_in_top5": false,
+   "presence": 4,
+   "gagnant": false
+  },
+  "presentation_arrivee_presente": true
  },
  {
   "date_course": "2026-12-09",

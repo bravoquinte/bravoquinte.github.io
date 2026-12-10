@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-09T13:27:20.000Z",
+ "generated": "2026-12-10T16:21:14.000Z",
  "stats": {
-  "total_validated": 75,
-  "base_in_top5_rate": "38/75",
-  "base_wins_rate": "13/75",
+  "total_validated": 76,
+  "base_in_top5_rate": "38/76",
+  "base_wins_rate": "13/76",
   "selection_avg_in_top5": "3.3/5",
-  "winner_in_selection_rate": "59/75",
-  "top3_in_top5_rate": "59/75",
-  "desordre_rate": "0/75",
+  "winner_in_selection_rate": "60/76",
+  "top3_in_top5_rate": "60/76",
+  "desordre_rate": "0/76",
   "top5_avg_in_top5": "2.3/5"
  },
  "predictions": [
@@ -3656,6 +3656,52 @@
     8
    ],
    "base": 3,
+   "resultat": [
+    9,
+    8,
+    7,
+    10,
+    12
+   ],
+   "arrivee": [
+    9,
+    8,
+    7,
+    10,
+    12
+   ],
+   "metrics": {
+    "top5": [
+     9,
+     8,
+     7,
+     10,
+     12
+    ],
+    "selection_in_top5": 5,
+    "base_in_top5": false,
+    "exact_order": false
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2026-12-11",
+   "hippo": "",
+   "course": "",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-deauville-11-decembre",
+   "selection": [
+    1,
+    7,
+    13,
+    6,
+    5,
+    15,
+    16,
+    11
+   ],
+   "base": 1,
    "resultat": null,
    "arrivee": null,
    "metrics": {
