@@ -87,7 +87,7 @@ def update_index_html(repo, a):
 
     # static fallback: top5
     t5 = '\n'.join(f'<li><strong>{n}</strong> - {ch.get(n,ch.get(int(n),{})).get("nom","?")}</li>' for n in top)
-    c = re.sub(r"(<h2[^>]*>Top 5</h2>\s*<(?:ul|div) id='top5-list'>).*?(?:</ul>|</div>\s*</div>)", f'\\1\n{t5}\\2', c, flags=re.S)
+    c = re.sub(r"(<h2[^>]*>Top 5</h2>\s*<(?:ul|div) id='top5-list'>).*?(</ul>|</div>\s*</div>)", f'\\1\n{t5}\\2', c, flags=re.S)
 
     # static fallback: selection
     sl = '\n'.join(f'<li><strong>{n}</strong> - {ch.get(n,ch.get(int(n),{})).get("nom","?")}{" (BASE)" if int(n)==a.base else ""}</li>' for n in sel)
