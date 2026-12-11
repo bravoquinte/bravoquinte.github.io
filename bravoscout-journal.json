@@ -1,5 +1,58 @@
 [
  {
+  "date_course": "2026-12-12",
+  "hippo": "Vincennes",
+  "course": "Prix Octave Douesnel",
+  "date_proposition": "2026-12-11",
+  "scout_selection": [
+   15,
+   4,
+   8,
+   10,
+   11,
+   12,
+   9,
+   7
+  ],
+  "scout_top5": [
+   15,
+   4,
+   8,
+   10,
+   11
+  ],
+  "scout_base": 15,
+  "scout_confiance": 23,
+  "utilisateur_selection": [
+   16,
+   15,
+   10,
+   11,
+   14,
+   8,
+   7,
+   4
+  ],
+  "utilisateur_top5": [
+   16,
+   15,
+   10,
+   11,
+   14
+  ],
+  "utilisateur_base": 16,
+  "decision": "utilisateur",
+  "cotes_source": "ParisTurf J-1: Guglielmo Jet 8/1, Mack de Blary 13,3/1, Recycle Cash 22,8/1",
+  "communs": 6,
+  "alertes": [
+   "16 Mack de Blary rentree depuis fin septembre (modele: rang 13)",
+   "10 Recycle Cash debut sur la cendree (record 1'09''1)",
+   "tandem Blandin-Mentor de Play: vainqueur Prix Marcel Laurent sur le parcours"
+  ],
+  "resultat_arrivee": null,
+  "note": "Groupe II, 120 000 EUR, 2700 m volte, tremplin vers le Critérium Continental. Base utilisateur 16 Mack de Blary (classe pure), base scout 15 Guglielmo Jet. 6/8 communs; le scout prefere 4 Manhattan Emgé et 12 Maestro Vrie, l'utilisateur monte 16 et 14."
+ },
+ {
   "date_course": "2026-12-11",
   "hippo": "Deauville",
   "course": "Prix de Barneville",

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-10T16:21:14.000Z",
+ "generated": "2026-12-11T19:38:15.000Z",
  "stats": {
-  "total_validated": 76,
-  "base_in_top5_rate": "38/76",
-  "base_wins_rate": "13/76",
+  "total_validated": 77,
+  "base_in_top5_rate": "39/77",
+  "base_wins_rate": "14/77",
   "selection_avg_in_top5": "3.3/5",
-  "winner_in_selection_rate": "60/76",
-  "top3_in_top5_rate": "60/76",
-  "desordre_rate": "0/76",
+  "winner_in_selection_rate": "61/77",
+  "top3_in_top5_rate": "61/77",
+  "desordre_rate": "0/77",
   "top5_avg_in_top5": "2.3/5"
  },
  "predictions": [
@@ -3702,6 +3702,52 @@
     11
    ],
    "base": 1,
+   "resultat": [
+    1,
+    9,
+    14,
+    16,
+    6
+   ],
+   "arrivee": [
+    1,
+    9,
+    14,
+    16,
+    6
+   ],
+   "metrics": {
+    "top5": [
+     1,
+     9,
+     14,
+     16,
+     6
+    ],
+    "selection_in_top5": 3,
+    "base_in_top5": true,
+    "exact_order": false
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2026-12-12",
+   "hippo": "Vincennes",
+   "course": "Prix Octave Douesnel",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-12-decembre",
+   "selection": [
+    16,
+    15,
+    10,
+    11,
+    14,
+    8,
+    7,
+    4
+   ],
+   "base": 16,
    "resultat": null,
    "arrivee": null,
    "metrics": {
