@@ -1,5 +1,61 @@
 [
  {
+  "date_course": "2026-12-13",
+  "hippo": "Vincennes",
+  "course": "Prix du Bourbonnais (Prix d'Amerique Races Q2)",
+  "date_proposition": "2026-12-12",
+  "scout_selection": [
+   11,
+   14,
+   1,
+   12,
+   18,
+   5,
+   2,
+   3
+  ],
+  "scout_top5": [
+   11,
+   14,
+   1,
+   12,
+   18
+  ],
+  "scout_base": 11,
+  "scout_confiance": 24,
+  "utilisateur_selection": [
+   18,
+   10,
+   14,
+   15,
+   9,
+   13,
+   8,
+   5
+  ],
+  "utilisateur_top5": [
+   18,
+   10,
+   14,
+   15,
+   9
+  ],
+  "utilisateur_base": 18,
+  "decision": "utilisateur",
+  "cotes_source": "indisponibles J-1 (marche non forme)",
+  "communs": 3,
+  "alertes": [
+   "DESACCORD LARGE: 3/8 communs seulement (Groupe II, le modele ne voit ni gains, ni niveau Groupe)",
+   "VALUE 11 Krack Time Atout (base scout, 927 000 EUR, D4, Guarato-Collette)",
+   "TANDEM 11 Krack Time Atout P(top5) historique 70% - le plus fort de la base apprise",
+   "MODELE 1 Ready Star (rang 3, 5 places en 6 sorties, Westholm-Djuse) absent de la selection utilisateur",
+   "15 Koctel du Dain: modele rang 9 seulement (music Da Da 3a) mais rentre victorieux de Mons",
+   "18 Idao de Tillard: 3 352 985 EUR, record 1'08\"0 du lot, mais rentree annoncee 'pas affute'"
+  ],
+  "resultat_arrivee": null,
+  "note": "Groupe II europeen, 18 partants de 4 a 10 ans (hongres excludes), 2850 m grande piste, depart volte, 120 000 EUR, les 4 premiers qualifies pour le Prix d'Amerique. Base utilisateur 18 Idao de Tillard (classe), base scout 11 Krack Time Atout (forme + tandem). Le modele sous-pondere les cracks rentrees (15, 13, 16) car il ne lit pas les gains."
+ },
+ {
   "date_course": "2026-12-12",
   "hippo": "Vincennes",
   "course": "Prix Octave Douesnel",
@@ -49,8 +105,31 @@
    "10 Recycle Cash debut sur la cendree (record 1'09''1)",
    "tandem Blandin-Mentor de Play: vainqueur Prix Marcel Laurent sur le parcours"
   ],
-  "resultat_arrivee": null,
-  "note": "Groupe II, 120 000 EUR, 2700 m volte, tremplin vers le Critérium Continental. Base utilisateur 16 Mack de Blary (classe pure), base scout 15 Guglielmo Jet. 6/8 communs; le scout prefere 4 Manhattan Emgé et 12 Maestro Vrie, l'utilisateur monte 16 et 14."
+  "resultat_arrivee": [
+   14,
+   11,
+   15,
+   16,
+   8
+  ],
+  "note": "Groupe II, 120 000 EUR, 2700 m volte, tremplin vers le Critérium Continental. Base utilisateur 16 Mack de Blary (classe pure), base scout 15 Guglielmo Jet. 6/8 communs; le scout prefere 4 Manhattan Emgé et 12 Maestro Vrie, l'utilisateur monte 16 et 14.",
+  "noms_arrivee": {
+   "14": "Maître Jacques",
+   "11": "Mentor de Play",
+   "15": "Guglielmo Jet",
+   "16": "Mack de Blary",
+   "8": "Giotto Ek"
+  },
+  "scout_score": {
+   "base_in_top5": true,
+   "presence": 3,
+   "gagnant": false
+  },
+  "utilisateur_score": {
+   "base_in_top5": true,
+   "presence": 4,
+   "gagnant": false
+  }
  },
  {
   "date_course": "2026-12-11",
@@ -103,8 +182,32 @@
    "MODELE 2 Zahyana (rang 4, 60,5 kg, cote 22/1) absent de la selection utilisateur",
    "13 des 16 partants ont une cote >= 16/1: marche ouvert, le top-weight 1 est aussi le 2e choisi"
   ],
-  "resultat_arrivee": null,
-  "note": "Marathon 3400 m PSF corde a droite, handicap divisé Classe 2, 50 900 EUR, R1C8, 20h15. Ecart de charge 61 -> 53,5 kg (7,5 kg). Base utilisateur 1 Don't Shut Me Down (top-weight, 2e au Prix Sagaro); base scout 16 Vendomya (poids plume 53,5 kg). 5/8 communs."
+  "resultat_arrivee": [
+   1,
+   9,
+   14,
+   16,
+   6
+  ],
+  "note": "Marathon 3400 m PSF corde a droite, handicap divisé Classe 2, 50 900 EUR, R1C8, 20h15. Ecart de charge 61 -> 53,5 kg (7,5 kg). Base utilisateur 1 Don't Shut Me Down (top-weight, 2e au Prix Sagaro); base scout 16 Vendomya (poids plume 53,5 kg). 5/8 communs.",
+  "noms_arrivee": {
+   "1": "Don't Shut Me Down",
+   "9": "Misterwinner",
+   "14": "Black Ultra",
+   "16": "Vendomya",
+   "6": "Guiness Star"
+  },
+  "scout_score": {
+   "base_in_top5": true,
+   "presence": 3,
+   "gagnant": false
+  },
+  "utilisateur_score": {
+   "base_in_top5": true,
+   "presence": 2,
+   "gagnant": true
+  },
+  "presentation_arrivee_presente": true
  },
  {
   "date_course": "2026-12-10",

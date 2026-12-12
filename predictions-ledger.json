@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-11T19:38:15.000Z",
+ "generated": "2026-12-12T14:41:00.000Z",
  "stats": {
-  "total_validated": 77,
-  "base_in_top5_rate": "39/77",
-  "base_wins_rate": "14/77",
+  "total_validated": 78,
+  "base_in_top5_rate": "40/78",
+  "base_wins_rate": "14/78",
   "selection_avg_in_top5": "3.3/5",
-  "winner_in_selection_rate": "61/77",
-  "top3_in_top5_rate": "61/77",
-  "desordre_rate": "0/77",
+  "winner_in_selection_rate": "62/78",
+  "top3_in_top5_rate": "62/78",
+  "desordre_rate": "0/78",
   "top5_avg_in_top5": "2.3/5"
  },
  "predictions": [
@@ -3748,6 +3748,52 @@
     4
    ],
    "base": 16,
+   "resultat": [
+    14,
+    11,
+    15,
+    16,
+    8
+   ],
+   "arrivee": [
+    14,
+    11,
+    15,
+    16,
+    8
+   ],
+   "metrics": {
+    "top5": [
+     14,
+     11,
+     15,
+     16,
+     8
+    ],
+    "selection_in_top5": 5,
+    "base_in_top5": true,
+    "exact_order": false
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2026-12-13",
+   "hippo": "",
+   "course": "",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-13-decembre",
+   "selection": [
+    18,
+    10,
+    14,
+    15,
+    9,
+    13,
+    8,
+    5
+   ],
+   "base": 18,
    "resultat": null,
    "arrivee": null,
    "metrics": {
