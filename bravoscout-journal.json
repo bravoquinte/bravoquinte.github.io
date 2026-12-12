@@ -5,24 +5,24 @@
   "course": "Prix du Bourbonnais (Prix d'Amerique Races Q2)",
   "date_proposition": "2026-12-12",
   "scout_selection": [
-   11,
-   14,
-   1,
-   12,
    18,
+   1,
+   10,
+   14,
+   7,
    5,
-   2,
-   3
+   9,
+   17
   ],
   "scout_top5": [
-   11,
-   14,
+   18,
    1,
-   12,
-   18
+   10,
+   14,
+   7
   ],
-  "scout_base": 11,
-  "scout_confiance": 24,
+  "scout_base": 18,
+  "scout_confiance": 22,
   "utilisateur_selection": [
    18,
    10,
@@ -42,18 +42,18 @@
   ],
   "utilisateur_base": 18,
   "decision": "utilisateur",
-  "cotes_source": "indisponibles J-1 (marche non forme)",
-  "communs": 3,
+  "cotes_source": "cotes Genybet (tableau ParisTurf 12/12), ZEturf compare - TRJ 91,8 / 91,2%",
+  "communs": 5,
   "alertes": [
-   "DESACCORD LARGE: 3/8 communs seulement (Groupe II, le modele ne voit ni gains, ni niveau Groupe)",
-   "VALUE 11 Krack Time Atout (base scout, 927 000 EUR, D4, Guarato-Collette)",
-   "TANDEM 11 Krack Time Atout P(top5) historique 70% - le plus fort de la base apprise",
-   "MODELE 1 Ready Star (rang 3, 5 places en 6 sorties, Westholm-Djuse) absent de la selection utilisateur",
-   "15 Koctel du Dain: modele rang 9 seulement (music Da Da 3a) mais rentre victorieux de Mons",
-   "18 Idao de Tillard: 3 352 985 EUR, record 1'08\"0 du lot, mais rentree annoncee 'pas affute'"
+   "VALUE 13 Josh Power (marche 67,7, 2e du dernier Amerique, D4 DA 1ere fois, modele 18e avant cotes puis 14e)",
+   "SURCOTE 17 Hooker Berry (marche 3e a 7,7, modele rang 8) - 8a 3a 6a 6a: placeur, pas gagneur",
+   "DESACCORD OPERATEURS: 15 Koctel du Dain 34,2 Geny vs 66,5 ZEturf; 11 Krack 72,2 vs 110; 13 Josh 67,7 vs 99,2",
+   "REJET MARCHE 11 Krack Time Atout (72,2) alors qu'il etait la base du scout sans cotes (tandem Guarato-Collette 70%)",
+   "FAVORIS DU MARCHE: 10 Lombok Jiel 4,12 / 7 Harley Gema 5,93 / 17 Hooker Berry 7,7 / 18 Idao 11,2",
+   "top5 utilisateur = ~44% des probabilites implicites; selection 8 = ~53%"
   ],
   "resultat_arrivee": null,
-  "note": "Groupe II europeen, 18 partants de 4 a 10 ans (hongres excludes), 2850 m grande piste, depart volte, 120 000 EUR, les 4 premiers qualifies pour le Prix d'Amerique. Base utilisateur 18 Idao de Tillard (classe), base scout 11 Krack Time Atout (forme + tandem). Le modele sous-pondere les cracks rentrees (15, 13, 16) car il ne lit pas les gains."
+  "note": "Groupe II europeen, 18 partants de 4 a 10 ans (hongres excludes), 2850 m grande piste, depart volte, 120 000 EUR, les 4 premiers qualifies pour le Prix d'Amerique. Base utilisateur 18 Idao de Tillard (classe), base scout 11 Krack Time Atout (forme + tandem). Le modele sous-pondere les cracks rentrees (15, 13, 16) car il ne lit pas les gains. AVANT cotes: scout 11-14-1-12-18 (base 11). APRES cotes (12/12 soir): scout 18-1-10-14-7, base 18 comme l'utilisateur, 5/8 communs. Le marche sanctionne 15 (34,2), 13 (67,7), 8 (53,9) que l'utilisateur garde; il retient 7 et 17 que l'utilisateur laisse dehors."
  },
  {
   "date_course": "2026-12-12",

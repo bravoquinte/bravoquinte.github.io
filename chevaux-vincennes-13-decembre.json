@@ -5,11 +5,12 @@
   "driver": "M.E. Djuse",
   "entraineur": "J. Westholm",
   "musique": "1a1a1a2a1a2a3a2a2a1a",
-  "cote": "—",
+  "cote": "14,5",
   "gains": "295 348 €",
   "age": "7",
   "sexe": "M",
-  "ferrure": "D4"
+  "ferrure": "D4",
+  "cote_zeturf": "15,7"
  },
  "2": {
   "num": 2,
@@ -17,11 +18,12 @@
   "driver": "Ph. Daugeard",
   "entraineur": "Ph. Daugeard",
   "musique": "Da2a2a2a2a1a1a4a5a2a",
-  "cote": "—",
+  "cote": "32,1",
   "gains": "414 050 €",
   "age": "7",
   "sexe": "M",
-  "ferrure": "DA"
+  "ferrure": "DA",
+  "cote_zeturf": "33,1"
  },
  "3": {
   "num": 3,
@@ -29,11 +31,12 @@
   "driver": "T. Le Beller",
   "entraineur": "T. Le Beller",
   "musique": "0a3a4a1aDa2m1a2aDaDa",
-  "cote": "—",
+  "cote": "64,4",
   "gains": "503 290 €",
   "age": "7",
   "sexe": "F",
-  "ferrure": "D4"
+  "ferrure": "D4",
+  "cote_zeturf": "91,5"
  },
  "4": {
   "num": 4,
@@ -41,11 +44,12 @@
   "driver": "W. Bigeon",
   "entraineur": "W. Bigeon",
   "musique": "0a6aDa3aDa2a1a1a3a2a",
-  "cote": "—",
+  "cote": "31,3",
   "gains": "568 960 €",
   "age": "6",
   "sexe": "M",
-  "ferrure": "D4 (DA 1ere fois)"
+  "ferrure": "D4 (DA 1ere fois)",
+  "cote_zeturf": "30,3"
  },
  "5": {
   "num": 5,
@@ -53,11 +57,12 @@
   "driver": "B. Rochard",
   "entraineur": "M. Sassier",
   "musique": "6a1a1a5a4a1a1a3a0aDa",
-  "cote": "—",
+  "cote": "17",
   "gains": "589 160 €",
   "age": "6",
   "sexe": "M",
-  "ferrure": "D4 (DA 1ere fois)"
+  "ferrure": "D4 (DA 1ere fois)",
+  "cote_zeturf": "16,2"
  },
  "6": {
   "num": 6,
@@ -65,11 +70,12 @@
   "driver": "D. Bonne",
   "entraineur": "F. Giard",
   "musique": "Da7a5a3a4a5a5a2aDa6a",
-  "cote": "—",
+  "cote": "42,9",
   "gains": "616 275 €",
   "age": "9",
   "sexe": "F",
-  "ferrure": "D4"
+  "ferrure": "D4",
+  "cote_zeturf": "49,4"
  },
  "7": {
   "num": 7,
@@ -77,11 +83,12 @@
   "driver": "E. Raffin",
   "entraineur": "M. Sassier",
   "musique": "Da2aDa6a5a6a4a3a7a0a",
-  "cote": "—",
+  "cote": "5,93",
   "gains": "733 127 €",
   "age": "9",
   "sexe": "F",
-  "ferrure": "D4"
+  "ferrure": "D4",
+  "cote_zeturf": "5,2"
  },
  "8": {
   "num": 8,
@@ -89,23 +96,25 @@
   "driver": "M. Mottier",
   "entraineur": "M. Mottier",
   "musique": "3a8a3a2a6a0a8a3a0a0a",
-  "cote": "—",
+  "cote": "53,9",
   "gains": "776 050 €",
   "age": "6",
   "sexe": "M",
-  "ferrure": "D4"
+  "ferrure": "D4",
+  "cote_zeturf": "69,9"
  },
  "9": {
   "num": 9,
-  "nom": "Ideal Ligneries",
+  "nom": "Idéal Ligneries",
   "driver": "A. Barrier",
   "entraineur": "J.P. Monclin",
   "musique": "7a11a4a2a2a7a7a2aDa2a",
-  "cote": "—",
+  "cote": "16,3",
   "gains": "866 491 €",
   "age": "8",
   "sexe": "M",
-  "ferrure": "D4"
+  "ferrure": "D4",
+  "cote_zeturf": "15,6"
  },
  "10": {
   "num": 10,
@@ -113,11 +122,12 @@
   "driver": "P.Y. Verva",
   "entraineur": "J.L. Dersoir",
   "musique": "Da2a0a5a6a7a5aDa1a6a",
-  "cote": "—",
+  "cote": "4,12",
   "gains": "918 175 €",
   "age": "5",
   "sexe": "M",
-  "ferrure": "D4 (DA 1ere fois)"
+  "ferrure": "D4 (DA 1ere fois)",
+  "cote_zeturf": "4,2"
  },
  "11": {
   "num": 11,
@@ -125,11 +135,12 @@
   "driver": "A. Collette",
   "entraineur": "S. Guarato",
   "musique": "0a5a5a3a1a4a7aDa0a7a",
-  "cote": "—",
+  "cote": "72,2",
   "gains": "927 187 €",
   "age": "6",
   "sexe": "M",
-  "ferrure": "D4"
+  "ferrure": "D4",
+  "cote_zeturf": "110"
  },
  "12": {
   "num": 12,
@@ -137,11 +148,12 @@
   "driver": "M. Abrivard",
   "entraineur": "M. Abrivard",
   "musique": "5aDa1a5a1m5a3m5a1a6a",
-  "cote": "—",
+  "cote": "64,8",
   "gains": "1 138 280 €",
   "age": "8",
   "sexe": "M",
-  "ferrure": "DA"
+  "ferrure": "DA",
+  "cote_zeturf": "78,7"
  },
  "13": {
   "num": 13,
@@ -149,11 +161,12 @@
   "driver": "S. Ernault",
   "entraineur": "S. Ernault",
   "musique": "4aDa9aDa2a0a0a1a4a2a",
-  "cote": "—",
+  "cote": "67,7",
   "gains": "1 151 850 €",
   "age": "7",
   "sexe": "M",
-  "ferrure": "D4 (DA 1ere fois)"
+  "ferrure": "D4 (DA 1ere fois)",
+  "cote_zeturf": "99,2"
  },
  "14": {
   "num": 14,
@@ -161,11 +174,12 @@
   "driver": "J.M. Bazire",
   "entraineur": "N. Bazire",
   "musique": "2a1a2a1aDaDa1a1a2a1a",
-  "cote": "—",
+  "cote": "17,1",
   "gains": "1 152 590 €",
   "age": "7",
   "sexe": "M",
-  "ferrure": "D4"
+  "ferrure": "D4",
+  "cote_zeturf": "16,8"
  },
  "15": {
   "num": 15,
@@ -173,11 +187,12 @@
   "driver": "D. Thomain",
   "entraineur": "Ph. Allaire",
   "musique": "1aDaDa3a3aDa0aDa8aDa",
-  "cote": "—",
+  "cote": "34,2",
   "gains": "1 357 930 €",
   "age": "6",
   "sexe": "M",
-  "ferrure": "D4 (DA 1ere fois)"
+  "ferrure": "D4 (DA 1ere fois)",
+  "cote_zeturf": "66,5"
  },
  "16": {
   "num": 16,
@@ -185,11 +200,12 @@
   "driver": "F. Nivard",
   "entraineur": "J.L. Dersoir",
   "musique": "Da2a7aDaDa8a1a4a6a6a",
-  "cote": "—",
+  "cote": "58,3",
   "gains": "1 507 720 €",
   "age": "9",
   "sexe": "M",
-  "ferrure": "DA"
+  "ferrure": "DA",
+  "cote_zeturf": "78,6"
  },
  "17": {
   "num": 17,
@@ -197,11 +213,12 @@
   "driver": "A. Lherete",
   "entraineur": "A. Lherete",
   "musique": "8a3a6a6a6a6a5a5a9a6a",
-  "cote": "—",
+  "cote": "7,7",
   "gains": "1 991 499 €",
   "age": "9",
   "sexe": "M",
-  "ferrure": "D4"
+  "ferrure": "D4",
+  "cote_zeturf": "6,9"
  },
  "18": {
   "num": 18,
@@ -209,10 +226,11 @@
   "driver": "Cl. Duvaldestin",
   "entraineur": "Th. Duvaldestin",
   "musique": "2a1a1a1a1a0a4a5a1a7a",
-  "cote": "—",
+  "cote": "11,2",
   "gains": "3 352 985 €",
   "age": "8",
   "sexe": "M",
-  "ferrure": "D4 (DA 1ere fois)"
+  "ferrure": "D4 (DA 1ere fois)",
+  "cote_zeturf": "9,6"
  }
 }
