@@ -108,8 +108,34 @@
    "FAVORIS DU MARCHE: 10 Lombok Jiel 4,12 / 7 Harley Gema 5,93 / 17 Hooker Berry 7,7 / 18 Idao 11,2",
    "top5 utilisateur = ~44% des probabilites implicites; selection 8 = ~53%"
   ],
-  "resultat_arrivee": null,
-  "note": "Groupe II europeen, 18 partants de 4 a 10 ans (hongres excludes), 2850 m grande piste, depart volte, 120 000 EUR, les 4 premiers qualifies pour le Prix d'Amerique. Base utilisateur 18 Idao de Tillard (classe), base scout 11 Krack Time Atout (forme + tandem). Le modele sous-pondere les cracks rentrees (15, 13, 16) car il ne lit pas les gains. AVANT cotes: scout 11-14-1-12-18 (base 11). APRES cotes (12/12 soir): scout 18-1-10-14-7, base 18 comme l'utilisateur, 5/8 communs. Le marche sanctionne 15 (34,2), 13 (67,7), 8 (53,9) que l'utilisateur garde; il retient 7 et 17 que l'utilisateur laisse dehors."
+  "resultat_arrivee": [
+   18,
+   10,
+   3,
+   7,
+   2
+  ],
+  "note": "Groupe II europeen, 18 partants de 4 a 10 ans (hongres excludes), 2850 m grande piste, depart volte, 120 000 EUR, les 4 premiers qualifies pour le Prix d'Amerique. Base utilisateur 18 Idao de Tillard (classe), base scout 11 Krack Time Atout (forme + tandem). Le modele sous-pondere les cracks rentrees (15, 13, 16) car il ne lit pas les gains. AVANT cotes: scout 11-14-1-12-18 (base 11). APRES cotes (12/12 soir): scout 18-1-10-14-7, base 18 comme l'utilisateur, 5/8 communs. Le marche sanctionne 15 (34,2), 13 (67,7), 8 (53,9) que l'utilisateur garde; il retient 7 et 17 que l'utilisateur laisse dehors.",
+  "noms_arrivee": {
+   "18": "Idao de Tillard",
+   "10": "Lombok Jiel",
+   "3": "Jeannette Priory",
+   "7": "Harley Gema",
+   "2": "Jet Express"
+  },
+  "scout_score": {
+   "base_in_top5": true,
+   "presence": 3,
+   "presence8": 3,
+   "gagnant": true
+  },
+  "utilisateur_score": {
+   "base_in_top5": true,
+   "presence": 2,
+   "presence8": 2,
+   "gagnant": true
+  },
+  "note_resultat": "Base 18 Idao de Tillard = vainqueur du Groupe II. Arrivée 18-10-3-7-2 : 18 et 10 dans notre top 5, 7 dans la selection du scout, 3 (Jeannette Priory, 64,4) personne. 2/5 top5, 3/8 selection."
  },
  {
   "date_course": "2026-12-12",

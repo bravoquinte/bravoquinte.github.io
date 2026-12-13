@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-12T14:41:00.000Z",
+ "generated": "2026-12-13T19:47:22.000Z",
  "stats": {
-  "total_validated": 78,
-  "base_in_top5_rate": "40/78",
-  "base_wins_rate": "14/78",
+  "total_validated": 79,
+  "base_in_top5_rate": "41/79",
+  "base_wins_rate": "15/79",
   "selection_avg_in_top5": "3.3/5",
-  "winner_in_selection_rate": "62/78",
-  "top3_in_top5_rate": "62/78",
-  "desordre_rate": "0/78",
+  "winner_in_selection_rate": "63/79",
+  "top3_in_top5_rate": "62/79",
+  "desordre_rate": "0/79",
   "top5_avg_in_top5": "2.3/5"
  },
  "predictions": [
@@ -3794,6 +3794,52 @@
     5
    ],
    "base": 18,
+   "resultat": [
+    18,
+    10,
+    3,
+    7,
+    2
+   ],
+   "arrivee": [
+    18,
+    10,
+    3,
+    7,
+    2
+   ],
+   "metrics": {
+    "top5": [
+     18,
+     10,
+     3,
+     7,
+     2
+    ],
+    "selection_in_top5": 2,
+    "base_in_top5": true,
+    "exact_order": false
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2026-12-14",
+   "hippo": "",
+   "course": "",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-chantilly-14-decembre",
+   "selection": [
+    1,
+    3,
+    4,
+    6,
+    11,
+    16,
+    7,
+    5
+   ],
+   "base": 1,
    "resultat": null,
    "arrivee": null,
    "metrics": {
