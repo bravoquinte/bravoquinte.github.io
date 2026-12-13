@@ -308,8 +308,8 @@ def build(c, meta, voisins):
         arr = ' - '.join(str(x) for x in arrivee)
         nom = html.escape(c['resultat'].get('course') or c['course'] or 'La course')
         if base:
-            jugement = ('notre base annoncait le %d : %s des cinq' %
-                        (base, 'dans les' if base in arrivee else 'hors des'))
+            jugement = ('notre base annonçait le %d : %s les cinq' %
+                        (base, 'dans' if base in arrivee else 'hors de'))
         else:
             jugement = 'arrivée officielle validée'
         resu_html = ('<h2>L\'arrivée réelle</h2><div class="card">'
