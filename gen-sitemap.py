@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Regenere sitemap.xml a partir des pages HTML du depot.
 
-Exclut 404.html, mappe index.html sur la racine, dedoublonne les <loc> et
-pose un <lastmod> date du dernier commit touchant le fichier.
+Exclut 404.html, mappe index.html sur la racine, inclut les watch pages du
+dossier videos/, dedoublonne les <loc> et pose un <lastmod> date du dernier
+commit touchant le fichier.
 """
 import glob
 import os
@@ -33,6 +34,8 @@ def last_commit_dates():
         if re.fullmatch(r'\d{4}-\d{2}-\d{2}', ligne):
             courant = ligne
         elif courant:
+            # indexe par chemin relatif (videos/x.html) ET par nom seul (x.html)
+            dates.setdefault(ligne.replace(os.sep, '/'), courant)
             dates.setdefault(os.path.basename(ligne), courant)
     return dates
 
@@ -42,12 +45,17 @@ def main():
     aujourdhui = date.today().isoformat()
 
     urls = []
-    for path in sorted(glob.glob(os.path.join(REPO, '*.html'))):
-        name = os.path.basename(path)
-        if name in EXCLUDED:
+    chemins = (sorted(glob.glob(os.path.join(REPO, '*.html')))
+               + sorted(glob.glob(os.path.join(REPO, 'videos', '*.html'))))
+    for path in chemins:
+        rel = os.path.relpath(path, REPO).replace(os.sep, '/')
+        if rel in EXCLUDED:
             continue
-        loc = BASE if name == 'index.html' else BASE + name
-        lastmod = commits.get(name)
+        if rel == 'index.html':
+            loc = BASE
+        else:
+            loc = BASE + rel
+        lastmod = commits.get(rel) or commits.get(os.path.basename(rel))
         if not lastmod:
             lastmod = date.fromtimestamp(os.path.getmtime(path)).isoformat()
         urls.append((loc, lastmod))

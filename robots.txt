@@ -37,3 +37,4 @@ User-agent: Bytespider
 Allow: /
 
 Sitemap: https://bravoquinte.github.io/sitemap.xml
+Sitemap: https://bravoquinte.github.io/sitemap-video.xml

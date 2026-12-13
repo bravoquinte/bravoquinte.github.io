@@ -340,6 +340,12 @@ def main():
         subprocess.run([sys.executable, rr], check=True)
         print("  track record: régénéré")
 
+    # watch page de la video du jour (videos/*.html + sitemap-video.xml)
+    gv = os.path.join(a.repo, 'gen-videos.py')
+    if os.path.exists(gv):
+        subprocess.run([sys.executable, gv], check=False)
+        print("  watch page: gen-videos.py execute")
+
     if a.commit:
         subprocess.run(['git', '-C', a.repo, 'add', '-A'], check=True)
         msg = f"Daily {a.date}: {a.hippo} {a.course} - video + pronostics + post"

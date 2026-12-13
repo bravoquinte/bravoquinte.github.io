@@ -30,6 +30,11 @@ article, archives, push — sans redemander le push).**
    ```
    puis l'article blog (ton selon le jour), puis PUSH IMMEDIAT sans demander
    (regle utilisateur), puis verification live.
+6. Apres l'article definitif : `py -3.13 gen-videos.py` (watch page de la
+   video du jour + videos.html + sitemap-video.xml + back-link dans l'article).
+   Le script est idempotent et ne touche que les pages qui passent son filtre
+   qualite (>= 900 mots, pronostic chiffre, partants ou sections, metadonnees
+   YouTube). Penser a soumettre sitemap-video.xml dans Search Console.
 
 ## Regles du score
 
