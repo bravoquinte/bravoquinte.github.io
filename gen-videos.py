@@ -25,6 +25,8 @@ import html
 import io
 import json
 import os
+import subprocess
+import sys
 import re
 import sys
 from datetime import date, datetime
@@ -585,6 +587,8 @@ def main():
           f'back-links en anomalie : {alt}')
     print('avec chapitres :', sum(1 for p in pages if p['nb_chapitres']),
           '| avec arrivee connue :', sum(1 for p in pages if p['resultat']))
+    # les watch pages sont reecrites en entier : on remet le bouton « retour a l'accueil »
+    subprocess.run([sys.executable, os.path.join(REPO, 'add-home-buttons.py')], check=False)
     return 0
 
 

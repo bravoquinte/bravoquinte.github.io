@@ -429,3 +429,8 @@ if os.path.exists(_sp):
 else:
 
     print('ATTENTION : gen-sitemap.py introuvable')
+
+# --- bouton « retour a l'accueil » en haut et en bas de toutes les pages (idempotent)
+_hb = os.path.join(REPO, 'add-home-buttons.py')
+if os.path.exists(_hb):
+    subprocess.run([_sys.executable, _hb], check=False)

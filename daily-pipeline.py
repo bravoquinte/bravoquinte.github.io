@@ -376,6 +376,12 @@ def main():
         subprocess.run([sys.executable, gv], check=False)
         print("  watch page: gen-videos.py execute")
 
+    # bouton « retour a l'accueil » en haut et en bas de toutes les pages
+    hb = os.path.join(a.repo, 'add-home-buttons.py')
+    if os.path.exists(hb):
+        subprocess.run([sys.executable, hb], check=False)
+        print("  home buttons: verifie")
+
     if a.commit:
         subprocess.run(['git', '-C', a.repo, 'add', '-A'], check=True)
         msg = f"Daily {a.date}: {a.hippo} {a.course} - video + pronostics + post"
