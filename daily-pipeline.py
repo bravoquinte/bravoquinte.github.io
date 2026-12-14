@@ -3,6 +3,33 @@
 import argparse, json, os, re, sys, subprocess
 from datetime import datetime
 
+def refresh_thumbs(repo, video, date):
+    """Miniature YouTube du jour -> images/quinte-<date>.webp (article + og:image)
+    ET images/video-hero.webp (vignette « video du jour » de l'accueil).
+    Sans le second fichier, l'accueil garde la vignette d'il y a plusieurs jours."""
+    import urllib.request
+    url = f'https://img.youtube.com/vi/{video}/maxresdefault.jpg'
+    tmp = os.path.join(os.environ.get('TEMP', '/tmp'), f'yt-thumb-{video}.jpg')
+    try:
+        urllib.request.urlretrieve(url, tmp)
+    except Exception as e:
+        print(f'  [warn] miniature indisponible ({e})')
+        return
+    try:
+        from PIL import Image
+    except ImportError:
+        print('  [warn] Pillow absent - miniatures non converties')
+        return
+    img = Image.open(tmp).convert('RGB')
+    if img.size != (1280, 720):
+        img = img.resize((1280, 720), Image.LANCZOS)
+    for dest in (os.path.join(repo, 'images', f'quinte-{date}.webp'),
+                 os.path.join(repo, 'images', 'video-hero.webp')):
+        img.save(dest, 'WEBP', quality=84, method=6)
+    os.remove(tmp)
+    print(f'  miniatures: quinte-{date}.webp + video-hero.webp')
+
+
 def load_chevaux(raw):
     if raw.startswith('@'):
         with open(raw[1:], encoding='utf-8') as f: return json.load(f)
@@ -17,6 +44,8 @@ def update_index_html(repo, a):
     # video
     c = re.sub(r'youtu\.be/[A-Za-z0-9_-]{11}', f'youtu.be/{a.video}', c)
     c = re.sub(r'img\.youtube\.com/vi/[A-Za-z0-9_-]{11}', f'img.youtube.com/vi/{a.video}', c)
+    # vignette hero de l'accueil : forcer le rechargement (sinon ?v= reste fige)
+    c = re.sub(r'images/video-hero\.webp(\?v=[0-9-]+)?', f'images/video-hero.webp?v={a.date}', c)
 
     # chevaux JS
     parts = []
@@ -313,6 +342,7 @@ def main():
     p.add_argument('--chevaux-prev', default=None, help='JSON chevaux du quinté precedent')
     a = p.parse_args()
     a.image = f'images/quinte-{a.date}.webp'  # thumbnail YouTube du jour comme image stable de l'article
+    refresh_thumbs(a.repo, a.video, a.date)
 
     months = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre']
     dt = datetime.strptime(a.date, '%Y-%m-%d')
