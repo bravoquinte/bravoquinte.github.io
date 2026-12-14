@@ -108,7 +108,8 @@ def main():
     og_img = 'images/' + first_img if os.path.exists(os.path.join(IMAGES, first_img)) else 'images/video-hero.webp'
 
     # --- habillage SEO standard
-    bodytext = strip_tags(content)
+    # un bloc <style> eventuel dans l'export n'est pas du texte : on l'exclut du resume SEO
+    bodytext = strip_tags(re.sub(r'<style.*?</style>', '', content, flags=re.S | re.I))
     desc = bodytext[:150] + '...'
     esc = lambda s: s.replace('"', '&quot;')
     ld_bc = json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
