@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://bravoquinte.github.io/videos/pronostic-quinte-pau-15-decembre.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://bravoquinte.github.io/images/quinte-2026-12-15.webp</video:thumbnail_loc>
+      <video:title>POURRAIENT-ILS GAGNER ? Analyse exclusive du Quinté du 15 Décembre</video:title>
+      <video:description>Prix Auguste de Castelbajacq, à Pau ; analyse vidéo du 15 décembre 2026 ; sélection retenue : 8 - 4 - 15 - 2 - 1 - 13 - 9 - 3. Gros handicap divisé (référence + 12,5) réservé à des chevaux de 5 ans et plus, ayant couru depuis le 1 er janvier de l'année précédente. Seize concurrents sont déclarés partants, aucun non-partant au moment où nous écrivons.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ssYQozXO8Fk</video:player_loc>
+      <video:duration>909</video:duration>
+      <video:publication_date>2026-12-14T04:55:15-08:00</video:publication_date>
+      <video:uploader info="https://www.youtube.com/@bravoturf">Bravoturf</video:uploader>
+      <video:live>no</video:live>
+      <video:tag>Quinté</video:tag>
+      <video:tag>Pau</video:tag>
+      <video:tag>Prix Auguste de Castelbajacq</video:tag>
+      <video:tag>décembre</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://bravoquinte.github.io/videos/pronostic-quinte-chantilly-14-decembre.html</loc>
     <lastmod>2026-12-13</lastmod>
     <video:video>

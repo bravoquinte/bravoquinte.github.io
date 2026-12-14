@@ -371,7 +371,7 @@ def build(c, meta, voisins):
              'paris doivent rester un loisir. Ne misez que ce que vous pouvez perdre et n\'augmentez jamais une mise '
              'pour récupérer une perte. <a href="https://www.joueurs-info-service.fr" target="_blank" rel="noopener">'
              'Joueurs Info Service</a> : 09 74 75 13 13.</p></div>\n'
-             '<p style="text-align:center;margin:2rem 0"><a href="videos.html" class="btn">Toutes les vidéos</a>'
+             '<p style="text-align:center;margin:2rem 0"><a href="videos.html" class="btn">Toutes les vidéos</a> '
              '<a href="../index.html" class="btn">Retour à l\'accueil</a></p>\n'
              '<footer style="text-align:center;padding:2rem;color:var(--gray);font-size:.85rem;border-top:1px solid var(--border);'
              'margin-top:2rem"><p><strong>Bravo Quinté</strong> &#8212; Pronostics gratuits</p><p>'
@@ -456,11 +456,14 @@ def backlink(page, slug, titre):
     if '<!-- BEGIN:watch-page -->' in c:
         c = re.sub(r'<!-- BEGIN:watch-page -->.*?<!-- END:watch-page -->', bloc, c, flags=re.S)
     else:
-        m = re.search(r'(<h2[^>]*>.*?Vid[ée]o.*?</h2>)(\s*<div class="(?:video-container|card)")', c, re.S)
+        m = (re.search(r'(<h2[^>]*>.*?Vid[ée]o.*?</h2>)(\s*<(?:div|p)[^>]*class="(?:video-container|card)")', c, re.S)
+             or re.search(r'(<h2[^>]*>[^<]*Vid[ée]o[^<]*</h2>)(\s*<p)', c))
         if m:
             c = c[:m.end(1)] + '\n' + bloc + c[m.end(1):]
         else:
             i = c.rfind('</div>\n</body>')
+            if i < 0:
+                i = c.rfind('<footer')
             if i < 0:
                 return c, 'ancre introuvable'
             c = c[:i] + bloc + '\n' + c[i:]
