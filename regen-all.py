@@ -434,3 +434,8 @@ else:
 _hb = os.path.join(REPO, 'add-home-buttons.py')
 if os.path.exists(_hb):
     subprocess.run([_sys.executable, _hb], check=False)
+
+# --- schema markup : complete les blocs JSON-LD (dateModified, image, listings)
+_sf = os.path.join(REPO, 'add-schema-fixes.py')
+if os.path.exists(_sf):
+    subprocess.run([_sys.executable, _sf], check=False)

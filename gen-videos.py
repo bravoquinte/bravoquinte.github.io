@@ -589,6 +589,8 @@ def main():
           '| avec arrivee connue :', sum(1 for p in pages if p['resultat']))
     # les watch pages sont reecrites en entier : on remet le bouton « retour a l'accueil »
     subprocess.run([sys.executable, os.path.join(REPO, 'add-home-buttons.py')], check=False)
+    # complete aussi le JSON-LD des pages touchees
+    subprocess.run([sys.executable, os.path.join(REPO, 'add-schema-fixes.py')], check=False)
     return 0
 
 

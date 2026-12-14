@@ -382,6 +382,12 @@ def main():
         subprocess.run([sys.executable, hb], check=False)
         print("  home buttons: verifie")
 
+    # schema markup : complete les blocs JSON-LD (dateModified, image, pages de listing)
+    sf = os.path.join(a.repo, 'add-schema-fixes.py')
+    if os.path.exists(sf):
+        subprocess.run([sys.executable, sf, '--bump', f'{a.slug}.html'], check=False)
+        print("  schema: verifie")
+
     if a.commit:
         subprocess.run(['git', '-C', a.repo, 'add', '-A'], check=True)
         msg = f"Daily {a.date}: {a.hippo} {a.course} - video + pronostics + post"
