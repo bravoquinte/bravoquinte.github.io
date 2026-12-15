@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://bravoquinte.github.io/videos/pronostic-quinte-vincennes-16-decembre.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://bravoquinte.github.io/images/quinte-2026-12-16.webp</video:thumbnail_loc>
+      <video:title>Le secret du recul à Vincennes : nos conseils pour le Quinté+</video:title>
+      <video:description>Prix Poitou-Charentes, à Vincennes ; analyse vidéo du 16 décembre 2026 ; sélection retenue : 9 - 12 - 3 - 4 - 5 - 14 - 7 - 6. Épreuve : Prix Poitou-Charentes — Course B (mâchefer), trot attelé sur la Grande Piste, corde à gauche, pour chevaux de 7 à 10 ans inclus n'ayant pas gagné 450 000 €, avec recul de 25 m à 285 000 € de gains. Quatorze partants, dont cinq qui s'élancent du secon</video:description>
+      <video:player_loc>https://www.youtube.com/embed/FReEYkLijPg</video:player_loc>
+      <video:duration>967</video:duration>
+      <video:publication_date>2026-12-15T05:05:19-08:00</video:publication_date>
+      <video:uploader info="https://www.youtube.com/@bravoturf">Bravoturf</video:uploader>
+      <video:live>no</video:live>
+      <video:tag>Quinté</video:tag>
+      <video:tag>Vincennes</video:tag>
+      <video:tag>Prix Poitou-Charentes</video:tag>
+      <video:tag>décembre</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://bravoquinte.github.io/videos/pronostic-quinte-pau-15-decembre.html</loc>
     <lastmod>2026-12-14</lastmod>
     <video:video>
