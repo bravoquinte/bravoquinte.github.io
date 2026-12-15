@@ -370,6 +370,12 @@ def main():
         subprocess.run([sys.executable, rr], check=True)
         print("  track record: régénéré")
 
+    # pages listing : blog.html + archives.html + track-record (depuis BLOG_POSTS)
+    ra = os.path.join(a.repo, 'regen-all.py')
+    if os.path.exists(ra):
+        r = subprocess.run([sys.executable, ra], capture_output=True, text=True)
+        print("  regen-all:", (r.stdout.strip() or r.stderr.strip()).splitlines()[-1] if (r.stdout.strip() or r.stderr.strip()) else 'ok')
+
     # watch page de la video du jour (videos/*.html + sitemap-video.xml)
     gv = os.path.join(a.repo, 'gen-videos.py')
     if os.path.exists(gv):
