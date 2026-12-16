@@ -370,6 +370,16 @@ def main():
         subprocess.run([sys.executable, rr], check=True)
         print("  track record: régénéré")
 
+    # scoring : valider les arrivées dans le ledger puis maj track record
+    sl = os.path.join(a.repo, 'sync-ledger.py')
+    if os.path.exists(sl):
+        subprocess.run([sys.executable, sl], check=False)
+        print("  ledger: sync-ledger.py execute")
+    tr = os.path.join(a.repo, 'update-track-record.py')
+    if os.path.exists(tr):
+        subprocess.run([sys.executable, tr], check=False)
+        print("  track-record: maj")
+
     # pages listing : blog.html + archives.html + track-record (depuis BLOG_POSTS)
     ra = os.path.join(a.repo, 'regen-all.py')
     if os.path.exists(ra):
