@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
+    <loc>https://bravoquinte.github.io/videos/pronostic-quinte-deauville-18-decembre.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://bravoquinte.github.io/images/quinte-2026-12-18.webp</video:thumbnail_loc>
+      <video:title>Analyse Quinté : La vérité sur la course du 18 Décembre</video:title>
+      <video:description>Prix de Sainte-Mère-Église, à Deauville ; analyse vidéo du 18 décembre 2026 ; sélection retenue : 11 - 1 - 2 - 3 - 4 - 16 - 6 - 8. Épreuve : Prix de Sainte-Mère-Église — 1re épreuve, handicap divisé, référence +18, plat sur la piste en sable fibré (parcours Z4), corde à droite, pour poulains entiers, hongres et pouliches de 3 ans. Quinze partants (Memory, 13, déclaré non-partant), valeurs</video:description>
+      <video:player_loc>https://www.youtube.com/embed/0a439hCGUeo</video:player_loc>
+      <video:duration>1002</video:duration>
+      <video:publication_date>2026-12-17T04:53:05-08:00</video:publication_date>
+      <video:uploader info="https://www.youtube.com/@bravoturf">Bravoturf</video:uploader>
+      <video:live>no</video:live>
+      <video:tag>Quinté</video:tag>
+      <video:tag>Deauville</video:tag>
+      <video:tag>Prix de Sainte-Mère-Église</video:tag>
+      <video:tag>décembre</video:tag>
+    </video:video>
+  </url>
+  <url>
     <loc>https://bravoquinte.github.io/videos/pronostic-quinte-vincennes-17-decembre.html</loc>
     <lastmod>2026-12-16</lastmod>
     <video:video>
