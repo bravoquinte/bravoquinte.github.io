@@ -1,0 +1,65 @@
+======================================================================
+COMPLETE DATA GATHERING: PRIX D'EVRECY - VINCENNES 19/12/2026
+======================================================================
+
+1. TABLEAU OFFICIEL (16 partantes):
+----------------------------------------------------------------------
+   N°  Cheval                  Conducteur          Entraîneur       Musique           Cote  Gains  Age Sex Ferr
+----------------------------------------------------------------------
+   1. MA BELLE ATTAQUE         F. LAGADEUC         F. HAREL         DaDa1a1aDaDa4aDa1a(25)  2,05  47505    4  F  F4
+   2. MISS DE LA FERME         M. ABRIVARD         Sté Ent. Grégory THOREL  Da3a9a0aDa4a0aDa4aDa  1,57  50620    4  F  F4
+   3. MELOPE DU GOUTIER        P.PH. PLOQUIN       Sté Ent. Christophe CLIN DaDa7a7aDa3a1a1a1a3a  2,81  51010    4  F  F4
+   4. MERYTATON                A. MENAGER          A. MENAGER         4aDaDa1a8aDm(25)8a5aDa  3,00  52250    4  F  F4
+   5. MY HAPPY STORY           D. BONNE            D. BONNE                 0a0aDa0aDa0a0aDa6a4a  0     52870    4  F  D4
+   6. MONA D'AVRIL             N. BAZIRE / L. ABRIVARD -                  0aDaDa8aDaDa1a(25)3a9a  2,99  54295    4  F  F4
+   7. MALVINA MADRIK           M. MOTTIER          M. MOTTIER             DaDaDaDaDa9a9a3aDaDa  3,04  54575    4  F  F4
+   8. MAMAMIA DES ARRIS        A. REBECHE          V. LEBARQUE            3aDa4a9a2a1a0a3a2a7a  1,70  55405    4  F  F4
+   9. MARVA CALENDES           E. RAFFIN           A. CHAVATTE            Da3a1a0aDaDa2a(25)7a7a  3,04  58010    4  F  F4
+   10. MEXICA BELLA            D. THOMAIN          F.PH. BERTHAULT      2a6a5a1a4a2aDa0a2a4a  0     58750    4  F  F4
+   11. MISS MOCCA              R. LAMY             CL. THOMAIN            0aDa4a1aDa3a1a(25)3a9a  1,83  59555    4  F  F4
+   12. MOANA MESLOISE          P. BELLOCHE         P. BELLOCHE            1a6aDaDmDa0aDaDa0a(25)  0     59920    4  F  D4
+   13. MAGIE DE CHAHAINS       A. COLLETTE         ST. MEUNIER            8a4a7a4a4a2a3a0a0a6a  2,25  60870    4  F  D4
+   14. MUSIQUE CLASSIQUE       F. NIVARD           J.PH. DUBOIS           8a2a5a6a0a5a0a7a3a2a  2,64  62765    4  F  F4
+   15. MOONSTAR JYL              B. ROCHARD          H.E. BONDO             6a2a4a5a7a0a5a6aAaDa  0     62835    4  F  F4
+   16. METALLICA SMART         A. ABRIVARD         J.PH. RAFFEGEAU        2aDa1aDa4a2a3a2aGa(25)  2,64  63055    4  F  D4
+
+2. BASES ET SELECTIONS DES EXPERTS:
+----------------------------------------------------------------------
+   Equidia (Freddy Boersch):
+   Bases: 12 - 9 - 16
+   Outsiders: 4 - 7 - 5 - 3 - 1 - 14
+   Meilleur: MOANA MESLOISE (12)
+
+   Equidia article (samedi 19 dec):
+   Base 409: Marva Calendes (Laval, Eric Raffin)
+   Base 410: Mexica Bella (Vincennes, David Thomain)
+   Base 412: Moana Mesloise (retour avec victoire déferrée)
+
+   Turfin ranking:
+   1. METALLICA SMART (85.1)
+   2. MAMAMIA DES ARRIS (75.8)
+   3. MARVA CALENDES (72.7)
+   4. MOONSTAR JYL (66.1)
+   5. MEXICA BELLA (68.0)
+   7. MELOPE DU GOUTIER (63.3)
+
+   analyse-quinte.fr:
+   Forme récente: bonne/moyenne/faible/inconnue
+
+3. POSTIONS DE DEPART (barrierres):
+----------------------------------------------------------------------
+   - Données non trouvées directement sur Equidia/esturf pages analysées
+   - Les positions de départ (stalls) sont généralement affichées sur
+     la page de la course mais format non extrait automatiquement
+   - À vérifier sur le programme officiel PMU ou France Galop
+
+4. INFORMATIONS COMPLÉMENTAIRES:
+----------------------------------------------------------------------
+   Hippodrome: Vincennes (Grande Piste, 2175m, départ volté)
+   Allocation: 40 000€
+   Partants: 16 pouliches de 4 ans
+   Discipline: Trot attelé
+   Date: Samedi 19 décembre 2026, départ 15h15
+   Source Turfoo: cotes pour 11 des 16 chevaux
+   Source Equidia: analyse Freddy Boersch avec bases 12-9-16
+======================================================================

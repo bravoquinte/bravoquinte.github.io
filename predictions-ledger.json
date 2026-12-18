@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-17T13:14:37.000Z",
+ "generated": "2026-12-18T19:40:06.000Z",
  "stats": {
-  "total_validated": 83,
-  "base_in_top5_rate": "45/83",
-  "base_wins_rate": "16/83",
+  "total_validated": 84,
+  "base_in_top5_rate": "46/84",
+  "base_wins_rate": "17/84",
   "selection_avg_in_top5": "3.4/5",
-  "winner_in_selection_rate": "66/83",
-  "top3_in_top5_rate": "66/83",
-  "desordre_rate": "0/83",
+  "winner_in_selection_rate": "67/84",
+  "top3_in_top5_rate": "67/84",
+  "desordre_rate": "0/84",
   "top5_avg_in_top5": "2.3/5"
  },
  "predictions": [
@@ -4000,6 +4000,52 @@
      7
     ],
     "selection_in_top5": 4,
+    "base_in_top5": true,
+    "exact_order": false
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2026-12-18",
+   "hippo": "Deauville",
+   "course": "Prix de Roanne",
+   "discipline": "Trot attelé",
+   "dist": "2700m",
+   "slug": "pronostic-quinte-deauville-18-decembre",
+   "selection": [
+    11,
+    1,
+    2,
+    3,
+    4,
+    16,
+    6,
+    8
+   ],
+   "base": 11,
+   "resultat": [
+    11,
+    3,
+    6,
+    7,
+    10
+   ],
+   "arrivee": [
+    11,
+    3,
+    6,
+    7,
+    10
+   ],
+   "metrics": {
+    "top5": [
+     11,
+     3,
+     6,
+     7,
+     10
+    ],
+    "selection_in_top5": 3,
     "base_in_top5": true,
     "exact_order": false
    },
