@@ -1,0 +1,19 @@
+{
+ "1": {"num":1,"nom":"In Love de Jiel","driver":"G. Gelormini","entraineur":"J.L. Dersoir","musique":"0a0a5a0a(25)8m0a7a1a7a","cote":"--","corde":"--","sexe":"G","gains":"240 340"},
+ "2": {"num":2,"nom":"Jerzhinho Sport","driver":"D. Thomain","entraineur":"Mme Cl. Desmontils","musique":"6a3aDa0a7a3aDa4aDa2a","cote":"--","corde":"--","sexe":"M","gains":"244 345"},
+ "3": {"num":3,"nom":"In Love Reggisse","driver":"B. Robert","entraineur":"D. de Jesus Reis","musique":"8m3a2a5a1a5a5m0m5a0a","cote":"--","corde":"--","sexe":"M","gains":"246 290"},
+ "4": {"num":4,"nom":"Jalimede","driver":"M. Verval","entraineur":"Ch. Mirandel","musique":"6aDa5a5a3aDa4aDa3a0a","cote":"--","corde":"--","sexe":"M","gains":"248 540"},
+ "5": {"num":5,"nom":"Ivoire Dairpet","driver":"P.Y. Verva","entraineur":"Alexis Popot","musique":"2a0aDa4a9a5a0aDa8a1a","cote":"--","corde":"--","sexe":"M","gains":"248 565"},
+ "6": {"num":6,"nom":"Iseria Griff","driver":"R. Hue","entraineur":"Sté Ent. R. et D. Hue","musique":"9a3a0a6a7a3a8a7a5a9a","cote":"--","corde":"--","sexe":"M","gains":"251 920"},
+ "7": {"num":7,"nom":"Idole Eldé","driver":"M. Motier","entraineur":"N. Lemetayer","musique":"4a2a4a9a2a1a1a3a4a1a","cote":"--","corde":"--","sexe":"M","gains":"252 735"},
+ "8": {"num":8,"nom":"Jibi du Fruitier","driver":"P.Ph. Plouvin","entraineur":"Ch. Bruneau","musique":"3a2a8a7a8a6a6a4a3a2a","cote":"--","corde":"--","sexe":"M","gains":"253 185"},
+ "9": {"num":9,"nom":"Impératrice Vitela","driver":"E. Raffin","entraineur":"J.M. Roubaud","musique":"0a0a4a7a4a1a6a3a6a2a","cote":"--","corde":"--","sexe":"M","gains":"253 960"},
+ "10": {"num":10,"nom":"If I Tell You","driver":"M. Abrivard","entraineur":"Ch. Mirandel","musique":"--","cote":"--","corde":"--","sexe":"H","gains":"248 565"},
+ "11": {"num":11,"nom":"Idole de Meat","driver":"F. Guinhut","entraineur":"Guinhut F.","musique":"--","cote":"--","corde":"--","sexe":"F","gains":"--"},
+ "12": {"num":12,"nom":"Hercule de Léau","driver":"R. Congard","entraineur":"de Jesus A.","musique":"0a0a0a0a8a3a9a0a","cote":"--","corde":"--","sexe":"H","gains":"--"},
+ "13": {"num":13,"nom":"Image d'Atalante","driver":"A. Collette","entraineur":"D. Cherbonnel","musique":"--","cote":"--","corde":"--","sexe":"M","gains":"--"},
+ "14": {"num":14,"nom":"Hold Up Rânais","driver":"MA. Bovay","entraineur":"--","musique":"--","cote":"--","corde":"--","sexe":"M","gains":"--"},
+ "15": {"num":15,"nom":"Général du Nord","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":"--","sexe":"H","gains":"--"},
+ "16": {"num":16,"nom":"Joyeux du Landret","driver":"B. Robin","entraineur":"B.","musique":"--","cote":"--","corde":"--","sexe":"M","gains":"--"},
+ "17": {"num":17,"nom":"Hydromel","driver":"F. Ouvrie","entraineur":"C. Mirandel","musique":"--","cote":"--","corde":"--","sexe":"M","gains":"--"}
+}
