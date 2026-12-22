@@ -1,0 +1,15 @@
+{
+ "1": {"num":1,"nom":"AZ ZEIVA","driver":"T. Trullier","entraineur":"S. Nigge","musique":"1p6p7p9p6p4p0p(25)2p2p","cote":"","corde":59,"sexe":"H","age":4,"gains":""},
+ "2": {"num":2,"nom":"OCEAN","driver":"T. Morisson","entraineur":"D. da Costa Pedrosa","musique":"7p0p1p2p3p1p0p0p6p9p","cote":"","corde":59,"sexe":"H","age":8,"gains":""},
+ "3": {"num":3,"nom":"SWIFT FLIGHT","driver":"S. Pasquier","entraineur":"S. Cerulis","musique":"6p6p9p6p4p1p3p5p4p0p","cote":"","corde":59,"sexe":"H","age":8,"gains":""},
+ "4": {"num":4,"nom":"TRUE VALUE","driver":"F. Valle Skar","entraineur":"Mme C. barande Barbe","musique":"7p1p4p1p2p4p2p2p7p0p","cote":"","corde":57.5,"sexe":"F","age":5,"gains":""},
+ "5": {"num":5,"nom":"LILAS TREZY","driver":"A. Molins","entraineur":"Ld. racco","musique":"1p5p2p6p0p9p0p8p0p0p","cote":"","corde":57.5,"sexe":"F","age":4,"gains":""},
+ "6": {"num":6,"nom":"ANTICIPATION ZERO","driver":"K. Shoemark","entraineur":"Mme Vc. wilde","musique":"5p8p1p0p0p1p0p0p(25)0p","cote":"","corde":57.5,"sexe":"F","age":4,"gains":""},
+ "7": {"num":7,"nom":"AURORA BOREALIS","driver":"M. Favriaux","entraineur":"Mme A. wattel","musique":"0p6p4p5p2p6p5p2p9p","cote":"","corde":57,"sexe":"H","age":4,"gains":""},
+ "8": {"num":8,"nom":"OUT OF THE BLUE","driver":"H. Boutin","entraineur":"M. Boutin (S)","musique":"4p3p5p5p2p5p6p6p9p8p","cote":"","corde":56,"sexe":"H","age":4,"gains":""},
+ "9": {"num":9,"nom":"PAINT IT BLACK","driver":"A. Hamelin","entraineur":"L. Cendra","musique":"3p0p0p6p8p0p9p5p0p","cote":"","corde":56,"sexe":"H","age":8,"gains":""},
+ "10": {"num":10,"nom":"ZENBATI","driver":"E. Crublet","entraineur":"Jm. beguigne","musique":"7p9p(25)1p2p2p8p8p4p6p","cote":"","corde":56,"sexe":"H","age":4,"gains":""},
+ "11": {"num":11,"nom":"PLACEHOLDER","driver":"A. Madamet","entraineur":"G. Herron (S)","musique":"3p4p6p8p8p0p7p4p5p0p","cote":"","corde":54.5,"sexe":"F","age":5,"gains":""},
+ "12": {"num":12,"nom":"ECLAIRE LA VIE","driver":"F. Veron","entraineur":"Mme S. gavilan","musique":"2p5p4p7p0p6p0p3p2p6p","cote":"","corde":54.5,"sexe":"F","age":5,"gains":""},
+ "13": {"num":13,"nom":"MA MOME","driver":"D. Santiago","entraineur":"Ch. Plisson (S)","musique":"0p6p5p7p8p2p9p3p8p1p","cote":"","corde":54.5,"sexe":"F","age":5,"gains":""}
+}
