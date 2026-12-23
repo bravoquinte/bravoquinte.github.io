@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-22T17:33:26.000Z",
+ "generated": "2026-12-23T17:20:21.000Z",
  "stats": {
-  "total_validated": 85,
-  "base_in_top5_rate": "47/85",
-  "base_wins_rate": "17/85",
+  "total_validated": 86,
+  "base_in_top5_rate": "48/86",
+  "base_wins_rate": "18/86",
   "selection_avg_in_top5": "3.4/5",
-  "winner_in_selection_rate": "68/85",
-  "top3_in_top5_rate": "68/85",
-  "desordre_rate": "0/85",
+  "winner_in_selection_rate": "69/86",
+  "top3_in_top5_rate": "69/86",
+  "desordre_rate": "0/86",
   "top5_avg_in_top5": "2.4/5"
  },
  "predictions": [
@@ -4094,6 +4094,58 @@
     "selection_in_top5": 4,
     "base_in_top5": true,
     "exact_order": false
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2026-12-23",
+   "hippo": "Deauville",
+   "course": "Prix de la Suisse Normande",
+   "discipline": "Plat",
+   "dist": "1300m",
+   "slug": "pronostic-quintes-deauville-23-decembre",
+   "selection": [
+    1,
+    9,
+    3,
+    11,
+    14
+   ],
+   "base": 1,
+   "resultat": "1-9-3-11-14",
+   "arrivee": [
+    [
+     1,
+     "Sweet Chop"
+    ],
+    [
+     9,
+     "Omicrone"
+    ],
+    [
+     3,
+     "Tissimo"
+    ],
+    [
+     11,
+     "Wadi"
+    ],
+    [
+     14,
+     "Paintello"
+    ]
+   ],
+   "metrics": {
+    "top5": [
+     1,
+     9,
+     3,
+     11,
+     14
+    ],
+    "selection_in_top5": 5,
+    "base_in_top5": true,
+    "exact_order": true
    },
    "statut": "valide"
   }
