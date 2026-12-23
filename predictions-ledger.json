@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-22T17:33:26.000Z",
+ "generated": "2026-12-23T15:46:28.000Z",
  "stats": {
-  "total_validated": 85,
-  "base_in_top5_rate": "47/85",
-  "base_wins_rate": "17/85",
-  "selection_avg_in_top5": "3.4/5",
-  "winner_in_selection_rate": "68/85",
-  "top3_in_top5_rate": "68/85",
-  "desordre_rate": "0/85",
-  "top5_avg_in_top5": "2.4/5"
+  "total_validated": 86,
+  "base_in_top5_rate": "47/86",
+  "base_wins_rate": "17/86",
+  "selection_avg_in_top5": "3.3/5",
+  "winner_in_selection_rate": "69/86",
+  "top3_in_top5_rate": "68/86",
+  "desordre_rate": "0/86",
+  "top5_avg_in_top5": "2.3/5"
  },
  "predictions": [
   {
@@ -4096,6 +4096,51 @@
     "exact_order": false
    },
    "statut": "valide"
+  },
+  {
+   "date": "2026-12-23",
+   "slug": "pronostic-quinte-deauville-23-decembre",
+   "race": "Prix de la Suisse Normande",
+   "hippodrome": "Deauville",
+   "discipline": "Plat",
+   "distance": "1300m",
+   "base": 6,
+   "selection": [
+    6,
+    7,
+    3,
+    12,
+    2,
+    1,
+    15,
+    4
+   ],
+   "top5": [
+    6,
+    7,
+    3,
+    12,
+    2
+   ],
+   "resultat": "1-9-3-11-14",
+   "resultat_order": [
+    1,
+    9,
+    3,
+    11,
+    14
+   ],
+   "metrics": {
+    "base_in_top5": false,
+    "base_wins": false,
+    "selection_in_top5": 1,
+    "top5_in_top5": 1,
+    "winner_in_selection": true,
+    "top3_in_top5": 1,
+    "desordre_rate": 0,
+    "top5_avg_in_top5": 1.0,
+    "exact_order": false
+   }
   }
  ]
 }

@@ -1,0 +1,18 @@
+{
+ "1": {"num":1,"nom":"Cheval1","driver":"J.Moutard","entraineur":"B. Audouin","musique":"1p2p1p2p","cote":"--","corde":59,"sexe":"H","gains":"--"},
+ "2": {"num":2,"nom":"Cheval2","driver":"T. Trullier","entraineur":"P&J Brandt","musique":"12p3p2p6p4p7p1p","cote":"--","corde":59,"sexe":"H","gains":"--"},
+ "3": {"num":3,"nom":"Cheval3","driver":"H. Besnier","entraineur":"S. Wattel","musique":"3p0p6p(25)3p4p2p7p5p1p","cote":"--","corde":59,"sexe":"F","gains":"--"},
+ "4": {"num":4,"nom":"Cheval4","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":57.5,"sexe":"F","gains":"--"},
+ "5": {"num":5,"nom":"Cheval5","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":57.5,"sexe":"F","gains":"--"},
+ "6": {"num":6,"nom":"Cheval6","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":57.5,"sexe":"--","gains":"--"},
+ "7": {"num":7,"nom":"Cheval7","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":57,"sexe":"H","gains":"--"},
+ "8": {"num":8,"nom":"Cheval8","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":56,"sexe":"H","gains":"--"},
+ "9": {"num":9,"nom":"Cheval9","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":56,"sexe":"F","gains":"--"},
+ "10": {"num":10,"nom":"Cheval10","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":56,"sexe":"--","gains":"--"},
+ "11": {"num":11,"nom":"Cheval11","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":54.5,"sexe":"F","gains":"--"},
+ "12": {"num":12,"nom":"Cheval12","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":54.5,"sexe":"--","gains":"--"},
+ "13": {"num":13,"nom":"Cheval13","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":54.5,"sexe":"--","gains":"--"},
+ "14": {"num":14,"nom":"Cheval14","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":54.5,"sexe":"--","gains":"--"},
+ "15": {"num":15,"nom":"Cheval15","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":"--","sexe":"--","gains":"--"},
+ "16": {"num":16,"nom":"Cheval16","driver":"--","entraineur":"--","musique":"--","cote":"--","corde":"--","sexe":"--","gains":"--"}
+}
