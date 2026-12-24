@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Prono Express - Turf Virtuel</title>
+    <style>
+        :root {
+            --bg-dark: #071912;
+            --turf-deep: #0b3d28;
+            --turf-mid: #11573a;
+            --turf-light: #19744d;
+            --cream: #fcf8ee;
+            --cream-dim: #ebe2ce;
+            --gold: #e5b241;
+            --gold-bright: #f7cf68;
+            --gold-dark: #9e7114;
+            --emerald: #10b981;
+            --danger: #ef4444;
+            --ink: #13221b;
+            --muted: #4b6156;
+            --radius: 14px;
+            --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at top, #123828 0%, #05110c 100%);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            color: var(--ink);
+        }
+
+        /* Conteneur Portrait 9:16 responsive */
+        #app {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            max-width: 460px;
+            max-height: 860px;
+            background: linear-gradient(180deg, var(--turf-deep) 0%, #08291b 100%);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+        }
+
+        @media (min-width: 500px) {
+            #app {
+                height: 94vh;
+                border-radius: 26px;
+                border: 3px solid rgba(229, 178, 65, 0.35);
+            }
+        }
+
+        /* Barre supérieure (HUD) */
+        .topbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 14px;
+            background: rgba(6, 26, 18, 0.92);
+            border-bottom: 2px solid rgba(229, 178, 65, 0.35);
+            color: var(--cream);
+            z-index: 20;
+            flex-shrink: 0;
+        }
+
+        .brand {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.05;
+        }
+        .brand-title {
+            font-size: 16px;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            color: var(--gold-bright);
+            text-transform: uppercase;
+        }
+        .brand-sub {
+            font-size: 10px;
+            color: #a7c4b5;
+            font-weight: 600;
+        }
+
+        .stats-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .pill {
+            background: rgba(252, 248, 238, 0.1);
+            border: 1px solid rgba(229, 178, 65, 0.35);
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 12px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            color: var(--cream);
+        }
+        .pill-gold {
+            background: linear-gradient(180deg, rgba(229,178,65,0.22), rgba(158,113,20,0.22));
+            color: var(--gold-bright);
+        }
+
+        .icon-btn {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            border: 1px solid rgba(229, 178, 65, 0.4);
+            background: rgba(252, 248, 238, 0.1);
+            color: var(--cream);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .icon-btn:active { transform: scale(0.92); }
+
+        /* Écrans superposés / vues */
+        .screen {
+            flex: 1;
+            display: none;
+            flex-direction: column;
+            overflow-y: auto;
+            padding: 12px;
+            gap: 10px;
+        }
+        .screen.active {
+            display: flex;
+        }
+
+        /* Écran d'accueil */
+        #screen-title {
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 24px 20px;
+            background: radial-gradient(circle at center, rgba(25, 116, 77, 0.55) 0%, rgba(7, 25, 18, 0.96) 80%);
+        }
+
+        .logo-badge {
+            display: inline-block;
+            background: var(--gold);
+            color: #241602;
+            font-size: 11px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            padding: 5px 14px;
+            border-radius: 999px;
+            margin-bottom: 12px;
+            box-shadow: 0 4px 12px rgba(229, 178, 65, 0.35);
+        }
+
+        .hero-title {
+            font-size: 42px;
+            font-weight: 900;
+            color: var(--cream);
+            line-height: 0.98;
+            text-shadow: 0 4px 0 #04120c;
+            margin-bottom: 14px;
+        }
+        .hero-title span {
+            color: var(--gold-bright);
+        }
+
+        .hero-card {
+            background: var(--cream);
+            color: var(--ink);
+            border-radius: 20px;
+            padding: 16px;
+            width: 100%;
+            max-width: 340px;
+            border: 3px solid var(--gold);
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+        .hero-card p {
+            font-size: 13px;
+            line-height: 1.45;
+            color: var(--muted);
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+        .record-row {
+            display: flex;
+            justify-content: space-around;
+            background: var(--cream-dim);
+            border-radius: 12px;
+            padding: 10px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+        .record-val {
+            display: block;
+            font-size: 18px;
+            font-weight: 900;
+            color: var(--turf-deep);
+        }
+
+        .disclaimer {
+            font-size: 10px;
+            color: #9ec0b0;
+            margin-top: 14px;
+        }
+
+        /* Boutons principaux */
+        .btn-gold {
+            background: linear-gradient(180deg, var(--gold-bright) 0%, var(--gold) 100%);
+            color: #241602;
+            border: 2px solid #fff3c4;
+            border-radius: 999px;
+            font-weight: 900;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 14px 32px;
+            font-size: 17px;
+            cursor: pointer;
+            box-shadow: 0 5px 0 var(--gold-dark), 0 10px 20px rgba(0, 0, 0, 0.35);
+            transition: transform 0.08s, box-shadow 0.08s;
+        }
+        .btn-gold:active {
+            transform: translateY(3px);
+            box-shadow: 0 2px 0 var(--gold-dark);
+        }
+        .btn-gold:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+        }
+
+        .btn-emerald {
+            background: linear-gradient(180deg, #34d399 0%, #059669 100%);
+            color: #ffffff;
+            border: 2px solid #a7f3d0;
+            border-radius: 14px;
+            font-weight: 900;
+            text-transform: uppercase;
+            padding: 12px 16px;
+            font-size: 15px;
+            cursor: pointer;
+            box-shadow: 0 4px 0 #065f46;
+            transition: transform 0.08s;
+        }
+        .btn-emerald:active { transform: translateY(2px); box-shadow: 0 2px 0 #065f46; }
+
+        /* Phase 1 : Analyse & Pari */
+        .phase-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(252, 248, 238, 0.12);
+            border: 1px solid rgba(252, 248, 238, 0.2);
+            border-radius: 12px;
+            padding: 7px 12px;
+            color: var(--cream);
+            flex-shrink: 0;
+        }
+        .race-meta {
+            font-size: 12px;
+            font-weight: 800;
+        }
+        .race-meta span {
+            color: var(--gold-bright);
+        }
+        .countdown-badge {
+            background: var(--gold);
+            color: #241602;
+            font-weight: 900;
+            font-size: 13px;
+            padding: 3px 10px;
+            border-radius: 999px;
+            min-width: 48px;
+            text-align: center;
+        }
+        .countdown-badge.urgent {
+            background: var(--danger);
+            color: #fff;
+            animation: pulse 0.7s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+        }
+
+        .runners-list {
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+            flex: 1;
+            min-height: 0;
+        }
+
+        .runner-card {
+            background: var(--cream);
+            border: 2.5px solid transparent;
+            border-radius: 13px;
+            padding: 8px 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            cursor: pointer;
+            transition: transform 0.1s, border-color 0.12s, background 0.12s;
+            box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+        }
+        .runner-card:active { transform: scale(0.985); }
+        .runner-card.selected {
+            border-color: var(--gold-bright);
+            background: #fffbeb;
+            box-shadow: 0 0 0 2px rgba(247, 207, 104, 0.45), 0 6px 14px rgba(0, 0, 0, 0.25);
+        }
+
+        .runner-num {
+            width: 30px;
+            height: 30px;
+            border-radius: 9px;
+            color: #fff;
+            font-weight: 900;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            box-shadow: inset 0 -2px 0 rgba(0,0,0,0.25);
+        }
+
+        .runner-info {
+            flex: 1;
+            min-width: 0;
+        }
+        .runner-name {
+            font-size: 13.5px;
+            font-weight: 800;
+            color: var(--ink);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .runner-tip {
+            font-size: 10.5px;
+            color: var(--muted);
+            font-weight: 600;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .form-bar {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 2px;
+        }
+        .stars {
+            font-size: 10px;
+            letter-spacing: 1px;
+            color: #d97706;
+        }
+        .form-track {
+            flex: 1;
+            max-width: 72px;
+            height: 5px;
+            background: #dfd6c1;
+            border-radius: 99px;
+            overflow: hidden;
+        }
+        .form-fill {
+            height: 100%;
+            border-radius: 99px;
+            background: linear-gradient(90deg, #10b981, #eab308);
+        }
+
+        .runner-odds {
+            background: var(--turf-deep);
+            color: var(--gold-bright);
+            font-weight: 900;
+            font-size: 14px;
+            padding: 6px 9px;
+            border-radius: 10px;
+            min-width: 52px;
+            text-align: center;
+            border: 1px solid rgba(229, 178, 65, 0.4);
+        }
+
+        /* Panneau de mise en bas de la phase 1 */
+        .bet-panel {
+            background: rgba(6, 26, 18, 0.92);
+            border: 1.5px solid rgba(229, 178, 65, 0.4);
+            border-radius: 16px;
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex-shrink: 0;
+        }
+
+        .toggle-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px;
+        }
+        .chip-btn {
+            background: rgba(252, 248, 238, 0.12);
+            color: var(--cream);
+            border: 1.5px solid rgba(252, 248, 238, 0.22);
+            border-radius: 10px;
+            padding: 7px 6px;
+            font-size: 11.5px;
+            font-weight: 800;
+            cursor: pointer;
+            text-align: center;
+        }
+        .chip-btn.active {
+            background: var(--gold);
+            color: #241602;
+            border-color: #fff3c4;
+        }
+
+        .stake-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 6px;
+        }
+        .stake-btn {
+            background: rgba(252, 248, 238, 0.1);
+            color: var(--cream);
+            border: 1.5px solid rgba(252, 248, 238, 0.2);
+            border-radius: 9px;
+            padding: 7px 2px;
+            font-size: 12px;
+            font-weight: 800;
+            cursor: pointer;
+        }
+        .stake-btn.active {
+            background: var(--emerald);
+            color: #fff;
+            border-color: #a7f3d0;
+        }
+
+        .launch-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+        }
+        .potential-win {
+            color: var(--cream);
+            font-size: 11px;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        .potential-win strong {
+            display: block;
+            color: var(--gold-bright);
+            font-size: 15px;
+            font-weight: 900;
+        }
+
+        /* Phase 2 : Course Canvas */
+        #screen-race {
+            padding: 8px 10px 10px;
+            gap: 8px;
+        }
+        .commentary-box {
+            background: linear-gradient(90deg, #062116, #0f452f, #062116);
+            border: 2px solid var(--gold);
+            border-radius: 12px;
+            padding: 8px 12px;
+            color: var(--gold-bright);
+            font-size: 13.5px;
+            font-weight: 900;
+            text-align: center;
+            letter-spacing: 0.2px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            flex-shrink: 0;
+        }
+        .canvas-wrap {
+            flex: 1;
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 3px solid var(--gold);
+            background: #14532d;
+            min-height: 300px;
+        }
+        #raceCanvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+        .race-progress-bar {
+            height: 8px;
+            background: rgba(0, 0, 0, 0.35);
+            border-radius: 99px;
+            overflow: hidden;
+            border: 1px solid rgba(229, 178, 65, 0.4);
+            flex-shrink: 0;
+        }
+        .race-progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #10b981, #f7cf68);
+        }
+
+        /* Phase 3 : Résultat */
+        #screen-result {
+            justify-content: center;
+            align-items: center;
+            padding: 18px 16px;
+        }
+        .result-card {
+            width: 100%;
+            background: var(--cream);
+            border: 3px solid var(--gold);
+            border-radius: 22px;
+            padding: 18px 16px;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        .result-badge {
+            display: inline-block;
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 900;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+        .badge-win { background: #d1fae5; color: #065f46; }
+        .badge-lose { background: #fee2e2; color: #991b1b; }
+
+        .result-gain {
+            font-size: 32px;
+            font-weight: 900;
+            margin: 4px 0 12px;
+        }
+        .gain-pos { color: #059669; }
+        .gain-neg { color: #dc2626; }
+
+        .podium-list {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            margin-bottom: 14px;
+            text-align: left;
+        }
+        .podium-item {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--cream-dim);
+            border-radius: 10px;
+            padding: 8px 10px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .podium-item.is-pick {
+            border: 2px solid var(--emerald);
+            background: #ecfdf5;
+        }
+        .podium-rank {
+            width: 26px;
+            font-size: 15px;
+        }
+        .result-stats {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+        .stat-box {
+            background: #f0ead9;
+            border-radius: 12px;
+            padding: 8px;
+            font-size: 11px;
+            color: var(--muted);
+            font-weight: 700;
+        }
+        .stat-box strong {
+            display: block;
+            font-size: 17px;
+            color: var(--turf-deep);
+            font-weight: 900;
+        }
+    </style>
+</head>
+<body>
+    <div id="app">
+        <!-- Barre supérieure permanente -->
+        <header class="topbar">
+            <div class="brand">
+                <span class="brand-title">Prono Express</span>
+                <span class="brand-sub">Turf Virtuel • Jetons Fictifs</span>
+            </div>
+            <div class="stats-group">
+                <div class="pill" title="Série de victoires">🔥 <span id="hudStreak">0</span></div>
+                <div class="pill pill-gold" title="Banque fictive">🪙 <span id="hudBank">1 000</span></div>
+                <button id="muteBtn" class="icon-btn" aria-label="Son">🔊</button>
+            </div>
+        </header>
+
+        <!-- Écran Accueil -->
+        <section id="screen-title" class="screen active">
+            <span class="logo-badge">Édition Hippodrome</span>
+            <h1 class="hero-title">PRONO<br><span>EXPRESS</span></h1>
+            <div class="hero-card">
+                <p>
+                    Analyse les 5 partants, choisis ton favori ou un outsider en <strong>Simple Gagnant</strong> ou <strong>Top 2</strong>, puis vibre pendant la course !
+                </p>
+                <div class="record-row">
+                    <div>
+                        Record Capital
+                        <span id="titleBestBank" class="record-val">1 000</span>
+                    </div>
+                    <div>
+                        Meilleure Série
+                        <span id="titleBestStreak" class="record-val">0</span>
+                    </div>
+                </div>
+            </div>
+            <button id="startGameBtn" class="btn-gold">Entrer en Piste</button>
+            <p class="disclaimer">Jeu 100% arcade avec crédits fictifs — aucun argent réel.</p>
+        </section>
+
+        <!-- Phase 1 : Analyse & Pari -->
+        <section id="screen-bet" class="screen">
+            <div class="phase-header">
+                <div class="race-meta">Course #<span id="raceNumber">1</span> • <span>800m Sable</span></div>
+                <div id="countdownBadge" class="countdown-badge">12s</div>
+            </div>
+
+            <div id="runnersList" class="runners-list"></div>
+
+            <div class="bet-panel">
+                <div class="toggle-row">
+                    <button id="betTypeWin" class="chip-btn active" type="button">🏆 Gagnant (1er)</button>
+                    <button id="betTypePlace" class="chip-btn" type="button">🥈 Placé (Top 2)</button>
+                </div>
+                <div class="stake-row">
+                    <button class="stake-btn" data-stake="50" type="button">50</button>
+                    <button class="stake-btn active" data-stake="100" type="button">100</button>
+                    <button class="stake-btn" data-stake="250" type="button">250</button>
+                    <button class="stake-btn" data-stake="ALL" type="button">ALL-IN</button>
+                </div>
+                <div class="launch-row">
+                    <div class="potential-win">
+                        Gain potentiel
+                        <strong id="potentialWinDisplay">0 pts</strong>
+                    </div>
+                    <button id="launchRaceBtn" class="btn-emerald" type="button">Lancer 🚀</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 2 : La Course -->
+        <section id="screen-race" class="screen">
+            <div id="commentaryBox" class="commentary-box">Départ imminent...</div>
+            <div class="canvas-wrap">
+                <canvas id="raceCanvas"></canvas>
+            </div>
+            <div class="race-progress-bar">
+                <div id="raceProgressFill" class="race-progress-fill"></div>
+            </div>
+        </section>
+
+        <!-- Phase 3 : Résultat -->
+        <section id="screen-result" class="screen">
+            <div class="result-card">
+                <span id="resultBadge" class="result-badge badge-win">Victoire !</span>
+                <div id="resultGain" class="result-gain gain-pos">+250 pts</div>
+
+                <div id="podiumList" class="podium-list"></div>
+
+                <div class="result-stats">
+                    <div class="stat-box">
+                        Banque
+                        <strong id="resBank">1 000</strong>
+                    </div>
+                    <div class="stat-box">
+                        Record
+                        <strong id="resBestBank">1 000</strong>
+                    </div>
+                </div>
+
+                <button id="nextRaceBtn" class="btn-gold" style="width:100%;">Course Suivante</button>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        /**
+         * Moteur Audio Web Audio API (zéro fichier externe)
+         */
+        class AudioEngine {
+            constructor() {
+                this.ctx = null;
+                this.muted = false;
+            }
+            init() {
+                if (!this.ctx) {
+                    const AC = window.AudioContext || window.webkitAudioContext;
+                    this.ctx = new AC();
+                }
+                if (this.ctx.state === 'suspended') {
+                    this.ctx.resume();
+                }
+            }
+            toggle() {
+                this.muted = !this.muted;
+                return this.muted;
+            }
+            tone(freqStart, freqEnd, dur, type = 'sine', vol = 0.14) {
+                if (this.muted || !this.ctx) return;
+                const now = this.ctx.currentTime;
+                const osc = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(freqStart, now);
+                osc.frequency.exponentialRampToValueAtTime(freqEnd, now + dur);
+                gain.gain.setValueAtTime(vol, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+                osc.connect(gain);
+                gain.connect(this.ctx.destination);
+                osc.start(now);
+                osc.stop(now + dur + 0.02);
+            }
+            click() { this.tone(520, 420, 0.055, 'triangle', 0.1); }
+            bell() {
+                this.tone(880, 880, 0.35, 'sine', 0.16);
+                setTimeout(() => this.tone(1174, 1174, 0.4, 'sine', 0.14), 120);
+            }
+            hoof() { this.tone(150, 75, 0.045, 'triangle', 0.07); }
+            win() {
+                this.tone(523, 523, 0.14, 'triangle', 0.16);
+                setTimeout(() => this.tone(659, 659, 0.14, 'triangle', 0.16), 110);
+                setTimeout(() => this.tone(784, 784, 0.16, 'triangle', 0.18), 220);
+                setTimeout(() => this.tone(1046, 1046, 0.35, 'sine', 0.18), 340);
+            }
+            lose() {
+                this.tone(260, 195, 0.2, 'sawtooth', 0.12);
+                setTimeout(() => this.tone(185, 110, 0.35, 'sawtooth', 0.12), 180);
+            }
+        }
+        const audio = new AudioEngine();
+
+        /**
+         * Données et configuration des chevaux
+         */
+        const HORSE_NAMES = [
+            "Éclair d'Or", "Prince Noir", "Vent du Sud", "Flèche Royale",
+            "Saphir Bleu", "Tonnerre", "Belle Étoile", "Atlas Spirit",
+            "Faucon Gris", "Comète Vive", "Majestic", "Sirocco",
+            "Duc de Sable", "Lune d'Argent", "Jaguar Express", "Brise d'Été"
+        ];
+        const HINTS = [
+            "Spécialiste piste", "Bon départ", "Outsider en forme",
+            "Finit très fort", "Régulier ce mois", "Très bon terrain",
+            "Mène souvent", "Coup de cœur", "Surprise possible"
+        ];
+        const SILK_COLORS = ['#dc2626', '#2563eb', '#d97706', '#7c3aed', '#0d9488'];
+
+        const STORAGE_BANK = 'prono_express_best_bank';
+        const STORAGE_STREAK = 'prono_express_best_streak';
+
+        // État global
+        let bank = 1000;
+        let streak = 0;
+        let raceNum = 1;
+        let bestBank = parseInt(localStorage.getItem(STORAGE_BANK) || '1000', 10);
+        let bestStreak = parseInt(localStorage.getItem(STORAGE_STREAK) || '0', 10);
+
+        let horses = [];
+        let selectedHorseId = 0;
+        let betType = 'WIN'; // 'WIN' | 'PLACE'
+        let selectedStake = 100;
+        let countdownTimer = null;
+        let timeLeft = 12;
+
+        // Références DOM
+        const screens = {
+            title: document.getElementById('screen-title'),
+            bet: document.getElementById('screen-bet'),
+            race: document.getElementById('screen-race'),
+            result: document.getElementById('screen-result')
+        };
+        const hudBank = document.getElementById('hudBank');
+        const hudStreak = document.getElementById('hudStreak');
+        const muteBtn = document.getElementById('muteBtn');
+        const titleBestBank = document.getElementById('titleBestBank');
+        const titleBestStreak = document.getElementById('titleBestStreak');
+        const raceNumber = document.getElementById('raceNumber');
+        const countdownBadge = document.getElementById('countdownBadge');
+        const runnersList = document.getElementById('runnersList');
+        const betTypeWin = document.getElementById('betTypeWin');
+        const betTypePlace = document.getElementById('betTypePlace');
+        const stakeBtns = document.querySelectorAll('.stake-btn');
+        const potentialWinDisplay = document.getElementById('potentialWinDisplay');
+        const launchRaceBtn = document.getElementById('launchRaceBtn');
+        const commentaryBox = document.getElementById('commentaryBox');
+        const raceCanvas = document.getElementById('raceCanvas');
+        const raceProgressFill = document.getElementById('raceProgressFill');
+        const resultBadge = document.getElementById('resultBadge');
+        const resultGain = document.getElementById('resultGain');
+        const podiumList = document.getElementById('podiumList');
+        const resBank = document.getElementById('resBank');
+        const resBestBank = document.getElementById('resBestBank');
+        const nextRaceBtn = document.getElementById('nextRaceBtn');
+
+        function fmt(n) {
+            return Math.round(n).toLocaleString('fr-FR');
+        }
+
+        function showScreen(key) {
+            Object.values(screens).forEach(s => s.classList.remove('active'));
+            screens[key].classList.add('active');
+        }
+
+        function updateHUD() {
+            hudBank.textContent = fmt(bank);
+            hudStreak.textContent = streak;
+            titleBestBank.textContent = fmt(bestBank);
+            titleBestStreak.textContent = bestStreak;
+        }
+
+        function getEffectiveStake() {
+            if (selectedStake === 'ALL') return bank;
+            return Math.min(selectedStake, bank);
+        }
+
+        function getEffectiveOdds(horse) {
+            if (betType === 'WIN') return horse.odds;
+            // Placé Top 2 : cote réduite de manière réaliste
+            return Math.max(1.25, +(horse.odds * 0.56).toFixed(2));
+        }
+
+        function updatePotentialWin() {
+            const horse = horses[selectedHorseId];
+            if (!horse) return;
+            const stake = getEffectiveStake();
+            const gain = Math.round(stake * getEffectiveOdds(horse));
+            potentialWinDisplay.textContent = `${fmt(gain)} pts (x${getEffectiveOdds(horse).toFixed(2)})`;
+        }
+
+        /**
+         * Phase 1 : Génération de la course et des 5 partants
+         */
+        function generateRace() {
+            const shuffledNames = [...HORSE_NAMES].sort(() => Math.random() - 0.5);
+            const shuffledHints = [...HINTS].sort(() => Math.random() - 0.5);
+            const baseOdds = [2.1, 3.6, 5.4, 8.2, 11.8].map(o => +(o + (Math.random() - 0.45) * 0.6).toFixed(1));
+            const sortedOdds = baseOdds.sort((a, b) => a - b);
+
+            horses = [];
+            for (let i = 0; i < 5; i++) {
+                // Force de base inversement liée à la cote
+                const odds = Math.max(1.6, sortedOdds[i]);
+                const formScore = Math.max(38, Math.min(98, Math.round(108 - odds * 5.8 + (Math.random() - 0.5) * 14)));
+                const stars = formScore >= 82 ? 3 : (formScore >= 60 ? 2 : 1);
+                horses.push({
+                    id: i,
+                    num: i + 1,
+                    name: shuffledNames[i],
+                    color: SILK_COLORS[i],
+                    odds,
+                    form: formScore,
+                    stars,
+                    hint: shuffledHints[i],
+                    progress: 0,
+                    speed: 0,
+                    sprintBoost: 0,
+                    finishTime: null
+                });
+            }
+
+            // Mélanger l'ordre des couloirs pour varier les numéros
+            horses.sort(() => Math.random() - 0.5);
+            horses.forEach((h, idx) => {
+                h.id = idx;
+                h.num = idx + 1;
+                h.color = SILK_COLORS[idx];
+            });
+
+            selectedHorseId = 0;
+            if (bank < 50) selectedStake = 'ALL';
+            else if (selectedStake !== 'ALL' && selectedStake > bank) selectedStake = 50;
+
+            renderRunners();
+            updatePotentialWin();
+            raceNumber.textContent = raceNum;
+
+            // Compte à rebours de 12s
+            clearInterval(countdownTimer);
+            timeLeft = 12;
+            countdownBadge.textContent = `${timeLeft}s`;
+            countdownBadge.classList.remove('urgent');
+            countdownTimer = setInterval(() => {
+                timeLeft--;
+                countdownBadge.textContent = `${timeLeft}s`;
+                if (timeLeft <= 4) countdownBadge.classList.add('urgent');
+                if (timeLeft <= 0) {
+                    clearInterval(countdownTimer);
+                    startRace();
+                }
+            }, 1000);
+
+            showScreen('bet');
+        }
+
+        function renderRunners() {
+            runnersList.innerHTML = '';
+            horses.forEach((h, idx) => {
+                const card = document.createElement('div');
+                card.className = `runner-card ${idx === selectedHorseId ? 'selected' : ''}`;
+                card.innerHTML = `
+                    <div class="runner-num" style="background:${h.color}">${h.num}</div>
+                    <div class="runner-info">
+                        <div class="runner-name">${h.name}</div>
+                        <div class="runner-tip">${h.hint}</div>
+                        <div class="form-bar">
+                            <span class="stars">${'★'.repeat(h.stars)}${'☆'.repeat(3 - h.stars)}</span>
+                            <div class="form-track"><div class="form-fill" style="width:${h.form}%"></div></div>
+                        </div>
+                    </div>
+                    <div class="runner-odds">${h.odds.toFixed(1)}</div>
+                `;
+                card.addEventListener('click', () => {
+                    audio.init();
+                    audio.click();
+                    selectedHorseId = idx;
+                    renderRunners();
+                    updatePotentialWin();
+                });
+                runnersList.appendChild(card);
+            });
+        }
+
+        // Sélection type de pari
+        betTypeWin.addEventListener('click', () => {
+            audio.init(); audio.click();
+            betType = 'WIN';
+            betTypeWin.classList.add('active');
+            betTypePlace.classList.remove('active');
+            updatePotentialWin();
+        });
+        betTypePlace.addEventListener('click', () => {
+            audio.init(); audio.click();
+            betType = 'PLACE';
+            betTypePlace.classList.add('active');
+            betTypeWin.classList.remove('active');
+            updatePotentialWin();
+        });
+
+        // Sélection de la mise
+        stakeBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                audio.init(); audio.click();
+                stakeBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const val = btn.dataset.stake;
+                selectedStake = val === 'ALL' ? 'ALL' : parseInt(val, 10);
+                updatePotentialWin();
+            });
+        });
+
+        /**
+         * Phase 2 : Animation Canvas fluide de la course (~7 secondes)
+         */
+        let currentBetStake = 0;
+        let raceAnimId = null;
+
+        function startRace() {
+            clearInterval(countdownTimer);
+            audio.init();
+            audio.bell();
+
+            currentBetStake = getEffectiveStake();
+            bank = Math.max(0, bank - currentBetStake);
+            updateHUD();
+
+            showScreen('race');
+            const ctx = raceCanvas.getContext('2d');
+            const dpr = window.devicePixelRatio || 1;
+            const rect = raceCanvas.parentElement.getBoundingClientRect();
+            const W = rect.width;
+            const H = rect.height;
+            raceCanvas.width = W * dpr;
+            raceCanvas.height = H * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            // Réinitialisation des coureurs
+            horses.forEach(h => {
+                h.progress = 0;
+                h.finishTime = null;
+                h.basePace = 0.118 + (h.form / 100) * 0.022 + (Math.random() - 0.5) * 0.012;
+                h.sprintFactor = 0.92 + Math.random() * 0.34;
+            });
+
+            let elapsed = 0;
+            let lastTs = 0;
+            let lastHoof = 0;
+            let commentStage = 0;
+            commentaryBox.textContent = "🔔 Départ rapide ! Les 5 chevaux s'élancent !";
+
+            function drawTrack() {
+                // Bordures herbe haut/bas
+                ctx.fillStyle = '#0f5132';
+                ctx.fillRect(0, 0, W, H);
+
+                const topPad = 36;
+                const botPad = 24;
+                const trackH = H - topPad - botPad;
+                const laneH = trackH / 5;
+
+                // Piste en sable ocre
+                ctx.fillStyle = '#c88d4f';
+                ctx.fillRect(0, topPad, W, trackH);
+
+                // Bandes de sable alternées
+                for (let i = 0; i < 5; i++) {
+                    if (i % 2 === 1) {
+                        ctx.fillStyle = 'rgba(0,0,0,0.06)';
+                        ctx.fillRect(0, topPad + i * laneH, W, laneH);
+                    }
+                    // Séparation des couloirs
+                    ctx.strokeStyle = 'rgba(255,255,255,0.42)';
+                    ctx.setLineDash([10, 10]);
+                    ctx.lineWidth = 1.5;
+                    ctx.beginPath();
+                    ctx.moveTo(0, topPad + i * laneH);
+                    ctx.lineTo(W, topPad + i * laneH);
+                    ctx.stroke();
+                }
+                ctx.setLineDash([]);
+
+                // Lices blanches
+                ctx.fillStyle = '#f8fafc';
+                ctx.fillRect(0, topPad - 4, W, 4);
+                ctx.fillRect(0, topPad + trackH, W, 4);
+
+                // Poteaux de distance
+                const startX = 28;
+                const finishX = W - 34;
+                const distLen = finishX - startX;
+                const markers = [
+                    { p: 0.0, label: '800m' },
+                    { p: 0.5, label: '400m' },
+                    { p: 0.75, label: '200m' },
+                    { p: 1.0, label: 'ARRIVÉE' }
+                ];
+                ctx.font = 'bold 10px sans-serif';
+                ctx.textAlign = 'center';
+                markers.forEach(m => {
+                    const mx = startX + m.p * distLen;
+                    ctx.strokeStyle = m.p === 1 ? '#facc15' : 'rgba(255,255,255,0.35)';
+                    ctx.lineWidth = m.p === 1 ? 4 : 2;
+                    ctx.beginPath();
+                    ctx.moveTo(mx, topPad);
+                    ctx.lineTo(mx, topPad + trackH);
+                    ctx.stroke();
+
+                    ctx.fillStyle = m.p === 1 ? '#facc15' : '#e2e8f0';
+                    ctx.fillText(m.label, mx, topPad - 12);
+                });
+
+                // Damier sur la ligne d'arrivée
+                const sq = 8;
+                for (let y = topPad; y < topPad + trackH; y += sq) {
+                    const even = Math.floor((y - topPad) / sq) % 2 === 0;
+                    ctx.fillStyle = even ? '#ffffff' : '#0f172a';
+                    ctx.fillRect(finishX - 4, y, 8, Math.min(sq, topPad + trackH - y));
+                }
+
+                return { topPad, laneH, startX, finishX, distLen };
+            }
+
+            function drawHorseSprite(h, x, y, isPick, time) {
+                const bob = Math.sin(time * 22 + h.id * 1.4) * 2.5;
+                ctx.save();
+                ctx.translate(x, y + bob);
+
+                // Aura pour le cheval choisi
+                if (isPick) {
+                    ctx.fillStyle = 'rgba(247, 207, 104, 0.45)';
+                    ctx.beginPath();
+                    ctx.ellipse(0, 2, 24, 15, 0, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+
+                // Ombre
+                ctx.fillStyle = 'rgba(0,0,0,0.22)';
+                ctx.beginPath();
+                ctx.ellipse(0, 12, 16, 5, 0, 0, Math.PI * 2);
+                ctx.fill();
+
+                // Jambes galop
+                const leg = Math.sin(time * 24 + h.id * 2) * 7;
+                ctx.strokeStyle = '#3b1d0c';
+                ctx.lineWidth = 3;
+                ctx.beginPath();
+                ctx.moveTo(-8, 4); ctx.lineTo(-10 - leg, 13);
+                ctx.moveTo(8, 4); ctx.lineTo(10 + leg, 13);
+                ctx.stroke();
+
+                // Corps du cheval
+                ctx.fillStyle = '#6c3618';
+                ctx.beginPath();
+                ctx.ellipse(0, 2, 14, 7.5, 0, 0, Math.PI * 2);
+                ctx.fill();
+
+                // Tête
+                ctx.beginPath();
+                ctx.ellipse(14, -4, 6.5, 4, 0.35, 0, Math.PI * 2);
+                ctx.fill();
+
+                // Casaque du jockey + numéro
+                ctx.fillStyle = h.color;
+                ctx.beginPath();
+                ctx.arc(-1, -4, 7, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.strokeStyle = '#ffffff';
+                ctx.lineWidth = 1.5;
+                ctx.stroke();
+
+                ctx.fillStyle = '#ffffff';
+                ctx.font = 'bold 9px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText(h.num, -1, -3.5);
+
+                ctx.restore();
+            }
+
+            function step(ts) {
+                if (!lastTs) lastTs = ts;
+                const dt = Math.min(0.05, (ts - lastTs) / 1000);
+                lastTs = ts;
+                elapsed += dt;
+
+                // Bruit de galop rythmique
+                if (elapsed - lastHoof > 0.22) {
+                    audio.hoof();
+                    lastHoof = elapsed;
+                }
+
+                const { topPad, laneH, startX, distLen } = drawTrack();
+
+                let maxProgress = 0;
+                let finishedCount = 0;
+
+                horses.forEach(h => {
+                    if (h.progress < 1) {
+                        let mult = 1;
+                        if (h.progress > 0.72) {
+                            mult = h.sprintFactor;
+                        }
+                        const jitter = (Math.random() - 0.45) * 0.035;
+                        h.progress = Math.min(1, h.progress + (h.basePace * mult + jitter) * dt);
+                        if (h.progress >= 1 && h.finishTime === null) {
+                            h.finishTime = elapsed;
+                        }
+                    }
+                    if (h.progress >= 1) finishedCount++;
+                    if (h.progress > maxProgress) maxProgress = h.progress;
+
+                    const hx = startX + h.progress * distLen;
+                    const hy = topPad + h.id * laneH + laneH / 2;
+                    drawHorseSprite(h, hx, hy, h.id === selectedHorseId, elapsed);
+                });
+
+                raceProgressFill.style.width = `${Math.min(100, maxProgress * 100)}%`;
+
+                // Commentaires dynamiques en direct
+                if (maxProgress > 0.28 && commentStage === 0) {
+                    commentStage = 1;
+                    commentaryBox.textContent = "⚡ Ça accélère au milieu du peloton !";
+                } else if (maxProgress > 0.56 && commentStage === 1) {
+                    commentStage = 2;
+                    commentaryBox.textContent = "🔥 Attaque franche à l'extérieur !";
+                } else if (maxProgress > 0.76 && commentStage === 2) {
+                    commentStage = 3;
+                    commentaryBox.textContent = "🏁 Dernier 200m ! Sprint final !";
+                }
+
+                if (finishedCount === 5 || elapsed > 10.5) {
+                    finishRace();
+                    return;
+                }
+                raceAnimId = requestAnimationFrame(step);
+            }
+
+            raceAnimId = requestAnimationFrame(step);
+        }
+
+        /**
+         * Phase 3 : Résultat, gains et progression
+         */
+        function finishRace() {
+            const ranking = [...horses].sort((a, b) => {
+                if (a.finishTime !== null && b.finishTime !== null) return a.finishTime - b.finishTime;
+                return b.progress - a.progress;
+            });
+
+            const picked = horses[selectedHorseId];
+            const pickedRank = ranking.findIndex(h => h.id === picked.id) + 1;
+            const won = betType === 'WIN' ? pickedRank === 1 : pickedRank <= 2;
+
+            let payout = 0;
+            if (won) {
+                payout = Math.round(currentBetStake * getEffectiveOdds(picked));
+                bank += payout;
+                streak++;
+                audio.win();
+            } else {
+                streak = 0;
+                audio.lose();
+            }
+
+            if (bank > bestBank) {
+                bestBank = bank;
+                localStorage.setItem(STORAGE_BANK, String(bestBank));
+            }
+            if (streak > bestStreak) {
+                bestStreak = streak;
+                localStorage.setItem(STORAGE_STREAK, String(bestStreak));
+            }
+            updateHUD();
+
+            resultBadge.className = `result-badge ${won ? 'badge-win' : 'badge-lose'}`;
+            resultBadge.textContent = won
+                ? (betType === 'WIN' ? '🏆 Pari Gagnant !' : '🥈 Podium Top 2 Validé !')
+                : `Dommage (${pickedRank}e)`;
+
+            resultGain.className = `result-gain ${won ? 'gain-pos' : 'gain-neg'}`;
+            resultGain.textContent = won ? `+${fmt(payout)} pts` : `-${fmt(currentBetStake)} pts`;
+
+            podiumList.innerHTML = '';
+            const medals = ['🥇', '🥈', '🥉'];
+            ranking.slice(0, 3).forEach((h, i) => {
+                const isPick = h.id === picked.id;
+                const row = document.createElement('div');
+                row.className = `podium-item ${isPick ? 'is-pick' : ''}`;
+                row.innerHTML = `
+                    <div style="display:flex;align-items:center;gap:6px;">
+                        <span class="podium-rank">${medals[i]}</span>
+                        <span class="runner-num" style="width:22px;height:22px;font-size:12px;border-radius:6px;background:${h.color}">${h.num}</span>
+                        <span>${h.name}</span>
+                    </div>
+                    <span style="color:#4b6156;">${h.odds.toFixed(1)}</span>
+                `;
+                podiumList.appendChild(row);
+            });
+
+            resBank.textContent = fmt(bank);
+            resBestBank.textContent = fmt(bestBank);
+
+            if (bank <= 0) {
+                nextRaceBtn.textContent = 'Banqueroute — Rejouer (1 000 pts)';
+            } else {
+                nextRaceBtn.textContent = 'Course Suivante';
+            }
+
+            raceNum++;
+            showScreen('result');
+        }
+
+        // Boutons principaux
+        document.getElementById('startGameBtn').addEventListener('click', () => {
+            audio.init();
+            audio.click();
+            generateRace();
+        });
+
+        launchRaceBtn.addEventListener('click', () => {
+            if (bank <= 0) return;
+            startRace();
+        });
+
+        nextRaceBtn.addEventListener('click', () => {
+            audio.init();
+            audio.click();
+            if (bank <= 0) {
+                bank = 1000;
+                streak = 0;
+                raceNum = 1;
+                updateHUD();
+            }
+            generateRace();
+        });
+
+        muteBtn.addEventListener('click', () => {
+            audio.init();
+            const isMuted = audio.toggle();
+            muteBtn.textContent = isMuted ? '🔇' : '🔊';
+        });
+
+        updateHUD();
+    </script>
+</body>
+</html>

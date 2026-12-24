@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Trot Chrono - Course de Trot Attelé</title>
+    <!-- Chargement de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Police Google Fonts dynamique -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            user-select: none;
+            -webkit-user-select: none;
+            -webkit-touch-callout: none;
+        }
+        body {
+            font-family: 'Fredoka', sans-serif;
+            background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            touch-action: none;
+        }
+        /* Conteneur au format portrait 9:16 responsive */
+        #game-wrapper {
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            max-width: 480px;
+            max-height: 880px;
+            aspect-ratio: 9 / 16;
+            margin: auto;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.75);
+            background-color: #166534;
+        }
+        @media (min-width: 500px) {
+            #game-wrapper {
+                border-radius: 26px;
+                height: 95vh;
+                border: 4px solid rgba(255, 255, 255, 0.22);
+            }
+        }
+        canvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+        }
+        .arcade-btn {
+            background: linear-gradient(180deg, #facc15 0%, #eab308 100%);
+            color: #422006;
+            border: 3px solid #fef08a;
+            box-shadow: 0 6px 0 #a16207, 0 12px 20px rgba(0, 0, 0, 0.35);
+            transition: transform 0.1s, box-shadow 0.1s;
+        }
+        .arcade-btn:active {
+            transform: translateY(4px);
+            box-shadow: 0 2px 0 #a16207, 0 4px 10px rgba(0, 0, 0, 0.35);
+        }
+        .sprint-btn {
+            background: linear-gradient(180deg, #34d399 0%, #059669 100%);
+            color: #ecfdf5;
+            border: 2px solid #a7f3d0;
+            box-shadow: 0 4px 0 #065f46, 0 8px 16px rgba(0, 0, 0, 0.35);
+            transition: transform 0.1s, box-shadow 0.1s;
+        }
+        .sprint-btn:active {
+            transform: translateY(3px);
+            box-shadow: 0 1px 0 #065f46;
+        }
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.78);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 2px solid rgba(255, 255, 255, 0.16);
+        }
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.7); }
+            50% { box-shadow: 0 0 18px 6px rgba(250, 204, 21, 0.35); }
+        }
+        .sprint-ready {
+            animation: pulseGlow 1.1s infinite;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen">
+
+    <div id="game-wrapper">
+        <!-- Canvas principal du jeu -->
+        <canvas id="gameCanvas"></canvas>
+
+        <!-- HUD en jeu -->
+        <div id="hud" class="absolute top-0 left-0 right-0 p-3 flex flex-col gap-2 pointer-events-none hidden z-10">
+            <!-- Ligne supérieure : Score / Distance / Vies / Audio -->
+            <div class="flex justify-between items-start gap-2">
+                <div class="glass-panel rounded-2xl px-3 py-1.5 text-white shadow-lg min-w-[96px]">
+                    <div class="text-[10px] uppercase tracking-wider text-amber-300 font-semibold leading-none">Score</div>
+                    <div id="scoreDisplay" class="text-xl font-bold leading-tight text-yellow-300">0</div>
+                    <div class="flex items-center gap-1 text-[10px] text-slate-300">
+                        <span id="distanceDisplay">0 m</span>
+                        <span id="comboBadge" class="hidden bg-yellow-400 text-amber-950 font-bold px-1.5 rounded-full">x2</span>
+                    </div>
+                </div>
+
+                <!-- Vitesse -->
+                <div class="glass-panel rounded-2xl px-3 py-1.5 text-white text-center shadow-lg">
+                    <div class="text-[10px] uppercase tracking-wider text-emerald-300 font-semibold leading-none">Allure</div>
+                    <div class="text-lg font-bold leading-tight"><span id="speedDisplay">48</span> <span class="text-xs font-normal text-slate-300">km/h</span></div>
+                    <div id="livesDisplay" class="flex justify-center gap-0.5 mt-0.5 text-xs">❤️❤️❤️</div>
+                </div>
+
+                <!-- Bouton Audio -->
+                <button id="audioToggleBtn" class="glass-panel p-2.5 rounded-full text-white hover:bg-slate-800/80 transition shadow-lg pointer-events-auto" aria-label="Activer ou couper le son">
+                    <svg id="iconSoundOn" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                    </svg>
+                    <svg id="iconSoundOff" xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 hidden text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Barre d'énergie / Sprint Dernier 200m -->
+            <div class="w-full glass-panel rounded-full p-1 shadow-inner">
+                <div class="flex justify-between text-[10px] px-2 text-white font-semibold mb-0.5">
+                    <span id="energyLabel">DERNIER 200M</span>
+                    <span id="energyPct">0%</span>
+                </div>
+                <div class="w-full h-2.5 bg-slate-800 rounded-full overflow-hidden">
+                    <div id="energyBar" class="h-full bg-gradient-to-r from-amber-400 via-yellow-300 to-emerald-400 transition-all duration-100" style="width: 0%;"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bouton Sprint mobile en bas (visible quand prêt) -->
+        <button id="sprintBtn" class="hidden absolute bottom-5 left-1/2 -translate-x-1/2 sprint-btn sprint-ready rounded-full px-6 py-2.5 text-sm font-bold uppercase tracking-wider z-20 cursor-pointer">
+            ⚡ Sprint Dernier 200m !
+        </button>
+
+        <!-- Écran Titre -->
+        <div id="titleScreen" class="absolute inset-0 flex flex-col items-center justify-center p-6 z-30 bg-slate-950/45 backdrop-blur-[2px]">
+            <div class="text-center mb-5">
+                <div class="inline-block bg-amber-400 text-amber-950 font-bold text-xs uppercase tracking-widest px-3 py-1 rounded-full mb-2 shadow-md">
+                    Trot Attelé • Sulky
+                </div>
+                <h1 class="text-5xl font-bold text-white drop-shadow-[0_5px_0_rgba(15,23,42,0.85)] leading-tight">
+                    TROT<br><span class="text-yellow-300">CHRONO</span>
+                </h1>
+            </div>
+
+            <div class="glass-panel rounded-3xl p-5 w-full max-w-xs text-center text-white mb-6 shadow-2xl">
+                <p class="text-sm text-sky-100 mb-3">
+                    Esquive les sulkys, attrape les <span class="text-yellow-300 font-bold">chronos dorés</span> et déclenche le sprint <span class="text-emerald-300 font-bold">Dernier 200m</span> !
+                </p>
+                <div class="grid grid-cols-2 gap-2 text-xs text-slate-200 bg-slate-800/70 rounded-xl p-2.5 mb-3">
+                    <div>⬅️➡️ / A-D / Glisser<br><strong>Changer de voie</strong></div>
+                    <div class="border-l border-slate-600 pl-2">Espace / Double Tap<br><strong>Sprint 200m</strong></div>
+                </div>
+                <div class="text-sm font-semibold text-yellow-300">
+                    🏆 Meilleur score : <span id="titleBestScore">0</span>
+                </div>
+            </div>
+
+            <button id="playBtn" class="arcade-btn rounded-full px-12 py-4 text-2xl font-bold uppercase tracking-wider cursor-pointer">
+                Jouer
+            </button>
+        </div>
+
+        <!-- Écran Fin de Partie -->
+        <div id="gameOverScreen" class="absolute inset-0 flex flex-col items-center justify-center p-6 z-40 bg-slate-950/65 backdrop-blur-sm hidden">
+            <div class="glass-panel rounded-3xl p-6 w-full max-w-xs text-center text-white shadow-2xl border-amber-400/30">
+                <h2 class="text-3xl font-bold text-rose-400 drop-shadow-[0_3px_0_rgba(0,0,0,0.6)] mb-2">
+                    FIN DE COURSE
+                </h2>
+                <p id="newRecordBadge" class="hidden inline-block bg-yellow-400 text-amber-950 text-xs font-bold uppercase px-3 py-1 rounded-full mb-3 animate-bounce">
+                    🎉 Nouveau Record !
+                </p>
+
+                <div class="bg-slate-800/80 rounded-2xl p-4 my-4 flex flex-col gap-2 text-sm">
+                    <div class="flex justify-between items-center text-base">
+                        <span class="text-slate-300">Score :</span>
+                        <span id="finalScore" class="font-bold text-yellow-300 text-2xl">0</span>
+                    </div>
+                    <div class="border-t border-slate-700 pt-2 flex justify-between items-center">
+                        <span class="text-slate-400">Meilleur score :</span>
+                        <span id="finalBestScore" class="font-bold text-emerald-300">0</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Distance :</span>
+                        <span id="finalDistance" class="font-bold text-sky-300">0 m</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Chronos dorés :</span>
+                        <span id="finalChronos" class="font-bold text-amber-300">0</span>
+                    </div>
+                </div>
+
+                <button id="replayBtn" class="arcade-btn w-full rounded-full py-3.5 text-xl font-bold uppercase tracking-wider cursor-pointer">
+                    Rejouer
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * Moteur Audio Web Audio API (100% synthétisé, sans fichiers externes)
+         */
+        class SoundEngine {
+            constructor() {
+                this.ctx = null;
+                this.enabled = true;
+            }
+            init() {
+                if (!this.ctx) {
+                    const AudioContext = window.AudioContext || window.webkitAudioContext;
+                    this.ctx = new AudioContext();
+                }
+                if (this.ctx.state === 'suspended') {
+                    this.ctx.resume();
+                }
+            }
+            toggle() {
+                this.enabled = !this.enabled;
+                return this.enabled;
+            }
+            playTone(freqStart, freqEnd, duration, type = 'sine', volume = 0.15) {
+                if (!this.enabled || !this.ctx) return;
+                const now = this.ctx.currentTime;
+                const osc = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(freqStart, now);
+                osc.frequency.exponentialRampToValueAtTime(freqEnd, now + duration);
+                gain.gain.setValueAtTime(volume, now);
+                gain.gain.exponentialRampToValueAtTime(0.001, now + duration);
+                osc.connect(gain);
+                gain.connect(this.ctx.destination);
+                osc.start(now);
+                osc.stop(now + duration + 0.02);
+            }
+            playLane() { this.playTone(260, 340, 0.07, 'triangle', 0.09); }
+            playChrono() {
+                this.playTone(660, 880, 0.12, 'sine', 0.16);
+                setTimeout(() => this.playTone(880, 1174, 0.16, 'sine', 0.14), 60);
+            }
+            playHorseshoe(combo) {
+                const base = 523 + Math.min(combo * 45, 320);
+                this.playTone(base, base * 1.25, 0.12, 'triangle', 0.14);
+            }
+            playBoost() { this.playTone(300, 760, 0.22, 'sawtooth', 0.08); }
+            playSprint() {
+                this.playTone(220, 880, 0.35, 'sawtooth', 0.12);
+                setTimeout(() => this.playTone(440, 1100, 0.35, 'triangle', 0.12), 100);
+            }
+            playHit() { this.playTone(170, 52, 0.3, 'sawtooth', 0.2); }
+            playGameOver() {
+                this.playTone(240, 120, 0.25, 'sawtooth', 0.16);
+                setTimeout(() => this.playTone(160, 60, 0.4, 'sawtooth', 0.18), 180);
+            }
+        }
+
+        const sound = new SoundEngine();
+
+        /**
+         * Références DOM & Canvas
+         */
+        const canvas = document.getElementById('gameCanvas');
+        const ctx = canvas.getContext('2d');
+        const wrapper = document.getElementById('game-wrapper');
+
+        const hud = document.getElementById('hud');
+        const titleScreen = document.getElementById('titleScreen');
+        const gameOverScreen = document.getElementById('gameOverScreen');
+        const sprintBtn = document.getElementById('sprintBtn');
+
+        const scoreDisplay = document.getElementById('scoreDisplay');
+        const distanceDisplay = document.getElementById('distanceDisplay');
+        const speedDisplay = document.getElementById('speedDisplay');
+        const livesDisplay = document.getElementById('livesDisplay');
+        const comboBadge = document.getElementById('comboBadge');
+        const energyBar = document.getElementById('energyBar');
+        const energyPct = document.getElementById('energyPct');
+        const energyLabel = document.getElementById('energyLabel');
+
+        const titleBestScore = document.getElementById('titleBestScore');
+        const finalScore = document.getElementById('finalScore');
+        const finalBestScore = document.getElementById('finalBestScore');
+        const finalDistance = document.getElementById('finalDistance');
+        const finalChronos = document.getElementById('finalChronos');
+        const newRecordBadge = document.getElementById('newRecordBadge');
+
+        const playBtn = document.getElementById('playBtn');
+        const replayBtn = document.getElementById('replayBtn');
+        const audioToggleBtn = document.getElementById('audioToggleBtn');
+        const iconSoundOn = document.getElementById('iconSoundOn');
+        const iconSoundOff = document.getElementById('iconSoundOff');
+
+        /**
+         * Constantes & État du jeu
+         */
+        const STORAGE_KEY = 'trot_chrono_best_score';
+        const NUM_LANES = 4;
+        let bestScore = parseInt(localStorage.getItem(STORAGE_KEY) || '0', 10);
+        titleBestScore.textContent = bestScore;
+
+        let gameState = 'MENU'; // 'MENU', 'PLAYING', 'GAMEOVER'
+        let lastTime = 0;
+        let width = 0;
+        let height = 0;
+        let trackLeft = 0;
+        let trackWidth = 0;
+        let laneWidth = 0;
+
+        let score = 0;
+        let distance = 0;
+        let chronosCount = 0;
+        let lives = 3;
+        let combo = 1;
+        let comboTimer = 0;
+        let energy = 0; // 0 à 100
+        let sprintTimer = 0; // > 0 => Sprint "Dernier 200m" actif
+        let boostTimer = 0;  // Boost temporaire (bande verte ou chrono)
+        let invulnTimer = 0; // Invincibilité courte après un choc
+        let screenShake = 0;
+
+        let baseSpeed = 340;
+        let currentSpeed = 340;
+        let scrollOffset = 0;
+        let dustTimer = 0;
+
+        const player = {
+            lane: 1,
+            x: 0,
+            y: 0,
+            targetX: 0,
+            gallopPhase: 0
+        };
+
+        let opponents = [];
+        let pickups = []; // 'chrono', 'horseshoe'
+        let pads = [];    // bandes d'accélération vertes
+        let particles = [];
+        let opponentTimer = 0;
+        let pickupTimer = 0;
+        let padTimer = 0;
+
+        const rivalColors = ['#2563eb', '#9333ea', '#ea580c', '#475569', '#0891b2'];
+
+        /**
+         * Redimensionnement responsive du Canvas et calcul des voies
+         */
+        function resizeCanvas() {
+            const rect = wrapper.getBoundingClientRect();
+            const dpr = window.devicePixelRatio || 1;
+            width = rect.width;
+            height = rect.height;
+            canvas.width = width * dpr;
+            canvas.height = height * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+            const margin = Math.max(36, width * 0.11);
+            trackLeft = margin;
+            trackWidth = width - margin * 2;
+            laneWidth = trackWidth / NUM_LANES;
+
+            player.y = height * 0.77;
+            player.targetX = getLaneCenterX(player.lane);
+            if (player.x === 0) player.x = player.targetX;
+        }
+
+        function getLaneCenterX(laneIndex) {
+            return trackLeft + laneWidth * laneIndex + laneWidth / 2;
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+
+        /**
+         * Contrôles : Changement de voie & Sprint
+         */
+        function moveLane(dir) {
+            if (gameState !== 'PLAYING') return;
+            const nextLane = Math.max(0, Math.min(NUM_LANES - 1, player.lane + dir));
+            if (nextLane !== player.lane) {
+                player.lane = nextLane;
+                player.targetX = getLaneCenterX(player.lane);
+                sound.init();
+                sound.playLane();
+            }
+        }
+
+        function activateSprint() {
+            if (gameState !== 'PLAYING') return;
+            if (energy >= 100 && sprintTimer <= 0) {
+                energy = 0;
+                sprintTimer = 4.2;
+                sound.init();
+                sound.playSprint();
+                spawnParticles(player.x, player.y + 30, '#34d399', 18, 220);
+                sprintBtn.classList.add('hidden');
+            }
+        }
+
+        // Clavier
+        window.addEventListener('keydown', (e) => {
+            if (e.code === 'ArrowLeft' || e.code === 'KeyA' || e.code === 'KeyQ') {
+                e.preventDefault();
+                moveLane(-1);
+            } else if (e.code === 'ArrowRight' || e.code === 'KeyD') {
+                e.preventDefault();
+                moveLane(1);
+            } else if (e.code === 'Space') {
+                e.preventDefault();
+                if (gameState === 'PLAYING') activateSprint();
+                else startGame();
+            }
+        });
+
+        // Tactile / Glissement / Clic gauche-droite / Double tap
+        let pointerStartX = null;
+        let lastTapTime = 0;
+
+        wrapper.addEventListener('pointerdown', (e) => {
+            if (e.target.closest('button')) return;
+            sound.init();
+            pointerStartX = e.clientX;
+
+            const now = Date.now();
+            if (now - lastTapTime < 280) {
+                activateSprint();
+            }
+            lastTapTime = now;
+        });
+
+        wrapper.addEventListener('pointerup', (e) => {
+            if (e.target.closest('button') || pointerStartX === null) return;
+            const dx = e.clientX - pointerStartX;
+            if (Math.abs(dx) > 28) {
+                moveLane(dx > 0 ? 1 : -1);
+            } else {
+                const rect = wrapper.getBoundingClientRect();
+                const relX = e.clientX - rect.left;
+                moveLane(relX < rect.width / 2 ? -1 : 1);
+            }
+            pointerStartX = null;
+        });
+
+        /**
+         * Particules de sable/poussière et étincelles
+         */
+        function spawnParticles(x, y, color, count = 6, speed = 100) {
+            for (let i = 0; i < count; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const v = (0.3 + Math.random() * 0.7) * speed;
+                particles.push({
+                    x,
+                    y,
+                    vx: Math.cos(angle) * v * 0.6,
+                    vy: Math.abs(Math.sin(angle) * v) + 40,
+                    radius: 2.5 + Math.random() * 4,
+                    life: 1,
+                    decay: 1.9 + Math.random() * 1.2,
+                    color
+                });
+            }
+        }
+
+        /**
+         * Démarrage / Fin de partie
+         */
+        function startGame() {
+            sound.init();
+            resizeCanvas();
+
+            score = 0;
+            distance = 0;
+            chronosCount = 0;
+            lives = 3;
+            combo = 1;
+            comboTimer = 0;
+            energy = 0;
+            sprintTimer = 0;
+            boostTimer = 0;
+            invulnTimer = 0;
+            screenShake = 0;
+            baseSpeed = 340;
+            currentSpeed = baseSpeed;
+
+            player.lane = 1;
+            player.x = getLaneCenterX(1);
+            player.targetX = player.x;
+
+            opponents = [];
+            pickups = [];
+            pads = [];
+            particles = [];
+            opponentTimer = 0.8;
+            pickupTimer = 1.0;
+            padTimer = 3.2;
+
+            gameState = 'PLAYING';
+            titleScreen.classList.add('hidden');
+            gameOverScreen.classList.add('hidden');
+            hud.classList.remove('hidden');
+            sprintBtn.classList.add('hidden');
+            newRecordBadge.classList.add('hidden');
+            updateHUD();
+        }
+
+        function endGame() {
+            gameState = 'GAMEOVER';
+            sound.playGameOver();
+            sprintBtn.classList.add('hidden');
+
+            const finalVal = Math.floor(score);
+            if (finalVal > bestScore) {
+                bestScore = finalVal;
+                localStorage.setItem(STORAGE_KEY, bestScore.toString());
+                newRecordBadge.classList.remove('hidden');
+            }
+
+            finalScore.textContent = finalVal;
+            finalBestScore.textContent = bestScore;
+            finalDistance.textContent = `${Math.floor(distance)} m`;
+            finalChronos.textContent = chronosCount;
+            titleBestScore.textContent = bestScore;
+
+            setTimeout(() => {
+                hud.classList.add('hidden');
+                gameOverScreen.classList.remove('hidden');
+            }, 350);
+        }
+
+        function updateHUD() {
+            scoreDisplay.textContent = Math.floor(score);
+            distanceDisplay.textContent = `${Math.floor(distance)} m`;
+            const kmh = Math.round(42 + (currentSpeed - 300) * 0.085);
+            speedDisplay.textContent = kmh;
+            livesDisplay.textContent = '❤️'.repeat(Math.max(0, lives)) + '🖤'.repeat(Math.max(0, 3 - lives));
+
+            if (combo > 1) {
+                comboBadge.textContent = `x${combo}`;
+                comboBadge.classList.remove('hidden');
+            } else {
+                comboBadge.classList.add('hidden');
+            }
+
+            if (sprintTimer > 0) {
+                const spPct = (sprintTimer / 4.2) * 100;
+                energyBar.style.width = `${spPct}%`;
+                energyPct.textContent = 'SPRINT !';
+                energyLabel.textContent = '⚡ DERNIER 200M ACTIF';
+            } else {
+                energyBar.style.width = `${Math.min(100, energy)}%`;
+                energyPct.textContent = `${Math.floor(energy)}%`;
+                energyLabel.textContent = energy >= 100 ? 'PRÊT ! (ESPACE / 2× TAP)' : 'DERNIER 200M';
+                sprintBtn.classList.toggle('hidden', energy < 100);
+            }
+        }
+
+        /**
+         * Dessin d'un Sulky vu de dessus (Cheval + Brancards + Roues + Driver)
+         */
+        function drawSulky(x, y, jerseyColor, horseColor, isPlayer, phase) {
+            ctx.save();
+            ctx.translate(x, y);
+
+            // Aura si sprint actif
+            if (isPlayer && sprintTimer > 0) {
+                const glow = ctx.createRadialGradient(0, 0, 8, 0, 0, 56);
+                glow.addColorStop(0, 'rgba(52, 211, 153, 0.55)');
+                glow.addColorStop(1, 'rgba(52, 211, 153, 0)');
+                ctx.fillStyle = glow;
+                ctx.beginPath();
+                ctx.arc(0, 0, 56, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            // Clignotement invincibilité après un choc
+            if (isPlayer && invulnTimer > 0 && Math.floor(invulnTimer * 12) % 2 === 0) {
+                ctx.globalAlpha = 0.45;
+            }
+
+            // Ombre portée douce
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.25)';
+            ctx.beginPath();
+            ctx.ellipse(4, 6, 22, 38, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Brancards (tiges du sulky reliant cheval et siège)
+            ctx.strokeStyle = '#334155';
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.moveTo(-10, -10);
+            ctx.lineTo(-16, 26);
+            ctx.moveTo(10, -10);
+            ctx.lineTo(16, 26);
+            ctx.stroke();
+
+            // Roues latérales du sulky
+            ctx.fillStyle = '#0f172a';
+            ctx.beginPath();
+            ctx.roundRect(-21, 14, 5, 22, 2);
+            ctx.roundRect(16, 14, 5, 22, 2);
+            ctx.fill();
+
+            // Axe des roues
+            ctx.strokeStyle = '#94a3b8';
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.moveTo(-18, 25);
+            ctx.lineTo(18, 25);
+            ctx.stroke();
+
+            // Driver (Jockey)
+            ctx.fillStyle = jerseyColor;
+            ctx.beginPath();
+            ctx.ellipse(0, 24, 11, 8, 0, 0, Math.PI * 2);
+            ctx.fill();
+            // Casque du driver
+            ctx.fillStyle = isPlayer ? '#facc15' : '#f8fafc';
+            ctx.beginPath();
+            ctx.arc(0, 22, 6, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.strokeStyle = '#0f172a';
+            ctx.lineWidth = 1.5;
+            ctx.stroke();
+
+            // Cheval vu de dessus (trot alterné)
+            const sway = Math.sin(phase * 14) * 2.2;
+            // Sabots animés
+            ctx.fillStyle = '#1e293b';
+            ctx.beginPath();
+            ctx.arc(-8, -22 + sway, 3.2, 0, Math.PI * 2);
+            ctx.arc(8, -22 - sway, 3.2, 0, Math.PI * 2);
+            ctx.arc(-8, -2 - sway, 3.2, 0, Math.PI * 2);
+            ctx.arc(8, -2 + sway, 3.2, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Corps du cheval
+            ctx.fillStyle = horseColor;
+            ctx.beginPath();
+            ctx.ellipse(0, -12, 11, 20, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Cou & Tête
+            ctx.beginPath();
+            ctx.ellipse(0, -32, 6.5, 11, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Crinière
+            ctx.fillStyle = '#29150a';
+            ctx.beginPath();
+            ctx.roundRect(-2.5, -34, 5, 14, 2);
+            ctx.fill();
+
+            // Oreilles
+            ctx.fillStyle = horseColor;
+            ctx.beginPath();
+            ctx.arc(-4.5, -37, 2.5, 0, Math.PI * 2);
+            ctx.arc(4.5, -37, 2.5, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.restore();
+        }
+
+        /**
+         * Dessin des éléments décoratifs : piste, haies vertes, tribunes
+         */
+        function drawTrack() {
+            // Herbe & Haies vertes sur les côtés
+            ctx.fillStyle = '#15803d';
+            ctx.fillRect(0, 0, width, height);
+
+            // Bandes d'herbe tondue
+            const grassStep = 80;
+            ctx.fillStyle = '#16a34a';
+            for (let y = -grassStep; y < height + grassStep; y += grassStep * 2) {
+                const yy = y + (scrollOffset % (grassStep * 2));
+                ctx.fillRect(0, yy, trackLeft, grassStep);
+                ctx.fillRect(trackLeft + trackWidth, yy, width - (trackLeft + trackWidth), grassStep);
+            }
+
+            // Tribunes / Toits sur les côtés
+            const standStep = 140;
+            for (let y = -standStep; y < height + standStep; y += standStep) {
+                const yy = y + (scrollOffset * 0.85 % standStep);
+                ctx.fillStyle = '#0f172a';
+                ctx.fillRect(4, yy + 10, Math.max(12, trackLeft - 14), 100);
+                ctx.fillStyle = '#f8fafc';
+                ctx.fillRect(6, yy + 14, Math.max(8, trackLeft - 18), 92);
+                ctx.fillStyle = '#dc2626';
+                ctx.fillRect(6, yy + 14, Math.max(8, trackLeft - 18), 16);
+
+                // Haies droites
+                ctx.fillStyle = '#14532d';
+                ctx.beginPath();
+                ctx.arc(width - 16, yy + 50, 14, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.fillStyle = '#22c55e';
+                ctx.beginPath();
+                ctx.arc(width - 18, yy + 48, 10, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            // Piste en sable ocre / terre battue
+            ctx.fillStyle = '#d99b52';
+            ctx.fillRect(trackLeft, 0, trackWidth, height);
+
+            // Texture légère du sable (défilement)
+            ctx.fillStyle = 'rgba(146, 64, 14, 0.14)';
+            for (let i = 0; i < 18; i++) {
+                const rx = trackLeft + ((i * 53) % trackWidth);
+                const ry = ((i * 97 + scrollOffset) % (height + 40)) - 20;
+                ctx.fillRect(rx, ry, 6, 12);
+            }
+
+            // Bordures blanches extérieures
+            ctx.fillStyle = '#f8fafc';
+            ctx.fillRect(trackLeft - 4, 0, 5, height);
+            ctx.fillRect(trackLeft + trackWidth - 1, 0, 5, height);
+
+            // Lignes blanches discontinues entre les 4 voies
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.65)';
+            const dashH = 38;
+            const gapH = 34;
+            const period = dashH + gapH;
+            for (let l = 1; l < NUM_LANES; l++) {
+                const lx = trackLeft + laneWidth * l - 2;
+                for (let y = -period; y < height + period; y += period) {
+                    const yy = y + (scrollOffset % period);
+                    ctx.fillRect(lx, yy, 4, dashH);
+                }
+            }
+        }
+
+        /**
+         * Dessin des bonus (Chronomètre doré & Fer à cheval) et Bandes vertes
+         */
+        function drawPad(p) {
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.fillStyle = 'rgba(16, 185, 129, 0.85)';
+            ctx.beginPath();
+            ctx.roundRect(-laneWidth * 0.36, -34, laneWidth * 0.72, 68, 10);
+            ctx.fill();
+            // Chevrons lumineux
+            ctx.strokeStyle = '#d1fae5';
+            ctx.lineWidth = 4;
+            ctx.lineCap = 'round';
+            ctx.lineJoin = 'round';
+            for (let i = -1; i <= 1; i++) {
+                const cy = i * 16;
+                ctx.beginPath();
+                ctx.moveTo(-12, cy + 5);
+                ctx.lineTo(0, cy - 6);
+                ctx.lineTo(12, cy + 5);
+                ctx.stroke();
+            }
+            ctx.restore();
+        }
+
+        function drawPickup(p) {
+            ctx.save();
+            ctx.translate(p.x, p.y + Math.sin(p.bob) * 4);
+            if (p.type === 'chrono') {
+                // Halo doré
+                ctx.fillStyle = 'rgba(250, 204, 21, 0.35)';
+                ctx.beginPath();
+                ctx.arc(0, 0, 22, 0, Math.PI * 2);
+                ctx.fill();
+                // Boîtier chronomètre
+                ctx.fillStyle = '#facc15';
+                ctx.beginPath();
+                ctx.arc(0, 0, 14, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.strokeStyle = '#78350f';
+                ctx.lineWidth = 2.5;
+                ctx.stroke();
+                // Bouton du haut
+                ctx.fillRect(-3, -18, 6, 4);
+                // Cadran
+                ctx.fillStyle = '#fef9c3';
+                ctx.beginPath();
+                ctx.arc(0, 0, 10, 0, Math.PI * 2);
+                ctx.fill();
+                // Aiguille
+                ctx.strokeStyle = '#dc2626';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.moveTo(0, 0);
+                ctx.lineTo(5, -5);
+                ctx.stroke();
+            } else {
+                // Fer à cheval argenté/or
+                ctx.strokeStyle = '#fbbf24';
+                ctx.lineWidth = 6;
+                ctx.lineCap = 'round';
+                ctx.beginPath();
+                ctx.arc(0, 0, 11, Math.PI * 0.2, Math.PI * 0.8, true);
+                ctx.stroke();
+                ctx.strokeStyle = '#ffffff';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.arc(0, 0, 11, Math.PI * 1.15, Math.PI * 1.55, false);
+                ctx.stroke();
+            }
+            ctx.restore();
+        }
+
+        /**
+         * Boucle principale Update & Render
+         */
+        function updateAndDraw(dt) {
+            ctx.save();
+            if (screenShake > 0) {
+                ctx.translate((Math.random() - 0.5) * screenShake, (Math.random() - 0.5) * screenShake);
+                screenShake = Math.max(0, screenShake - dt * 42);
+            }
+
+            if (gameState === 'PLAYING') {
+                // Calcul de la vitesse effective
+                baseSpeed = Math.min(590, 340 + distance * 0.16);
+                let speedMult = 1;
+                if (sprintTimer > 0) {
+                    sprintTimer = Math.max(0, sprintTimer - dt);
+                    speedMult = 1.65;
+                } else if (boostTimer > 0) {
+                    boostTimer = Math.max(0, boostTimer - dt);
+                    speedMult = 1.32;
+                }
+                currentSpeed = baseSpeed * speedMult;
+                scrollOffset += currentSpeed * dt;
+                distance += currentSpeed * dt * 0.045;
+                score += dt * 12 * combo * speedMult;
+
+                if (invulnTimer > 0) invulnTimer = Math.max(0, invulnTimer - dt);
+                if (combo > 1) {
+                    comboTimer -= dt;
+                    if (comboTimer <= 0) combo = 1;
+                }
+                if (sprintTimer <= 0) {
+                    energy = Math.min(100, energy + dt * 4.5);
+                }
+
+                // Déplacement fluide vers la voie cible
+                player.x += (player.targetX - player.x) * Math.min(1, dt * 16);
+                player.gallopPhase += dt * (currentSpeed / 300);
+
+                // Particules de sable sous les roues/sabots
+                dustTimer -= dt;
+                if (dustTimer <= 0) {
+                    spawnParticles(player.x - 16, player.y + 32, '#fde68a', 1, 40);
+                    spawnParticles(player.x + 16, player.y + 32, '#fde68a', 1, 40);
+                    dustTimer = sprintTimer > 0 ? 0.04 : 0.08;
+                }
+
+                // Apparition des concurrents
+                opponentTimer -= dt;
+                if (opponentTimer <= 0) {
+                    const lane = Math.floor(Math.random() * NUM_LANES);
+                    opponents.push({
+                        lane,
+                        x: getLaneCenterX(lane),
+                        y: -70,
+                        speedOffset: 110 + Math.random() * 90,
+                        jersey: rivalColors[Math.floor(Math.random() * rivalColors.length)],
+                        horse: Math.random() > 0.5 ? '#5c2d16' : '#3b2416',
+                        phase: Math.random() * 6
+                    });
+                    const minDelay = Math.max(0.42, 1.15 - distance * 0.0007);
+                    opponentTimer = minDelay + Math.random() * 0.45;
+                }
+
+                // Apparition des bonus (chronos et fers à cheval)
+                pickupTimer -= dt;
+                if (pickupTimer <= 0) {
+                    const lane = Math.floor(Math.random() * NUM_LANES);
+                    pickups.push({
+                        type: Math.random() < 0.45 ? 'chrono' : 'horseshoe',
+                        x: getLaneCenterX(lane),
+                        y: -40,
+                        bob: Math.random() * 6
+                    });
+                    pickupTimer = 1.1 + Math.random() * 1.1;
+                }
+
+                // Apparition des bandes d'accélération vertes
+                padTimer -= dt;
+                if (padTimer <= 0) {
+                    const lane = Math.floor(Math.random() * NUM_LANES);
+                    pads.push({
+                        x: getLaneCenterX(lane),
+                        y: -50,
+                        used: false
+                    });
+                    padTimer = 3.8 + Math.random() * 2.2;
+                }
+
+                // Mise à jour Bandes vertes
+                for (let i = pads.length - 1; i >= 0; i--) {
+                    const p = pads[i];
+                    p.y += currentSpeed * dt;
+                    if (!p.used && Math.abs(p.x - player.x) < laneWidth * 0.4 && Math.abs(p.y - player.y) < 42) {
+                        p.used = true;
+                        boostTimer = 2.0;
+                        energy = Math.min(100, energy + 15);
+                        score += 25 * combo;
+                        sound.playBoost();
+                        spawnParticles(player.x, player.y, '#34d399', 10, 140);
+                    }
+                    if (p.y > height + 80) pads.splice(i, 1);
+                }
+
+                // Mise à jour Bonus
+                for (let i = pickups.length - 1; i >= 0; i--) {
+                    const p = pickups[i];
+                    p.y += currentSpeed * dt;
+                    p.bob += dt * 7;
+                    if (Math.hypot(p.x - player.x, p.y - player.y) < 38) {
+                        if (p.type === 'chrono') {
+                            chronosCount++;
+                            score += 50 * combo;
+                            boostTimer = Math.max(boostTimer, 1.5);
+                            energy = Math.min(100, energy + 22);
+                            sound.playChrono();
+                            spawnParticles(p.x, p.y, '#facc15', 12, 160);
+                        } else {
+                            combo = Math.min(8, combo + 1);
+                            comboTimer = 4.5;
+                            score += 20 * combo;
+                            energy = Math.min(100, energy + 10);
+                            sound.playHorseshoe(combo);
+                            spawnParticles(p.x, p.y, '#fef08a', 8, 120);
+                        }
+                        pickups.splice(i, 1);
+                        continue;
+                    }
+                    if (p.y > height + 60) pickups.splice(i, 1);
+                }
+
+                // Mise à jour Concurrents & Collisions
+                for (let i = opponents.length - 1; i >= 0; i--) {
+                    const o = opponents[i];
+                    o.y += (currentSpeed - o.speedOffset) * dt;
+                    o.phase += dt * 0.9;
+
+                    if (Math.abs(o.x - player.x) < 28 && Math.abs(o.y - player.y) < 52) {
+                        if (sprintTimer > 0) {
+                            // Le sprint repousse l'adversaire et donne un bonus !
+                            score += 40 * combo;
+                            sound.playChrono();
+                            spawnParticles(o.x, o.y, '#34d399', 14, 190);
+                            opponents.splice(i, 1);
+                            continue;
+                        } else if (invulnTimer <= 0) {
+                            lives--;
+                            combo = 1;
+                            invulnTimer = 1.6;
+                            screenShake = 14;
+                            sound.playHit();
+                            spawnParticles(player.x, player.y, '#fb7185', 18, 220);
+                            opponents.splice(i, 1);
+                            if (lives <= 0) {
+                                updateHUD();
+                                endGame();
+                                break;
+                            }
+                            continue;
+                        }
+                    }
+
+                    if (o.y > height + 100) opponents.splice(i, 1);
+                }
+
+                updateHUD();
+            } else {
+                // Animation légère sur l'écran titre
+                scrollOffset += 90 * dt;
+                player.gallopPhase += dt * 0.7;
+            }
+
+            // Rendu
+            drawTrack();
+            for (const p of pads) drawPad(p);
+            for (const p of pickups) drawPickup(p);
+            for (const o of opponents) drawSulky(o.x, o.y, o.jersey, o.horse, false, o.phase);
+            drawSulky(player.x, player.y, '#ef4444', '#92400e', true, player.gallopPhase);
+
+            // Particules
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const pt = particles[i];
+                pt.x += pt.vx * dt;
+                pt.y += pt.vy * dt;
+                pt.life -= pt.decay * dt;
+                if (pt.life <= 0) {
+                    particles.splice(i, 1);
+                    continue;
+                }
+                ctx.globalAlpha = pt.life;
+                ctx.fillStyle = pt.color;
+                ctx.beginPath();
+                ctx.arc(pt.x, pt.y, pt.radius, 0, Math.PI * 2);
+                ctx.fill();
+            }
+            ctx.globalAlpha = 1;
+            ctx.restore();
+        }
+
+        function gameLoop(ts) {
+            if (!lastTime) lastTime = ts;
+            const dt = Math.min(0.05, (ts - lastTime) / 1000);
+            lastTime = ts;
+            updateAndDraw(dt);
+            requestAnimationFrame(gameLoop);
+        }
+
+        // Boutons UI
+        playBtn.addEventListener('click', startGame);
+        replayBtn.addEventListener('click', startGame);
+        sprintBtn.addEventListener('click', activateSprint);
+        audioToggleBtn.addEventListener('click', () => {
+            sound.init();
+            const isOn = sound.toggle();
+            iconSoundOn.classList.toggle('hidden', !isOn);
+            iconSoundOff.classList.toggle('hidden', isOn);
+        });
+
+        window.onload = () => {
+            resizeCanvas();
+            requestAnimationFrame(gameLoop);
+        };
+    </script>
+</body>
+</html>

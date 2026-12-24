@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XQPLYLFL4D"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XQPLYLFL4D');</script>
+<title>Jeux hippiques gratuits - Arcade, Prono &amp; Trot | Bravo Quinté</title>
+<meta name="description" content="Quatre jeux hippiques 100% gratuits et 100% fictifs : Galop Royal, Prono Express, Quinté Flash et Trot Chrono. Jouez sur Bravo Quinté sans argent réel.">
+<link rel="canonical" href="https://bravoquinte.github.io/jeux.html">
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Jeux hippiques gratuits | Bravo Quinté"/>
+<meta property="og:description" content="Quatre jeux d'arcade et de pronostic virtuel, gratuits et sans argent réel."/>
+<meta property="og:url" content="https://bravoquinte.github.io/jeux.html"/>
+<style>
+:root{--primary:#16a34a;--primary-dark:#15803d;--dark:#0f172a;--gray:#64748b;--border:#e2e8f0;--gold:#f59e0b}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,-apple-system,sans-serif;margin:0;color:var(--dark);background:#f8fafc;line-height:1.6}
+a{color:var(--primary)}
+.container{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+.topbar{background:#fff;border-bottom:1px solid var(--border);padding:.85rem 0}
+.topbar .container{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.1rem;color:var(--dark);text-decoration:none}
+.brand svg{color:var(--primary)}
+.back-home{display:inline-block;padding:.55rem 1.15rem;background:var(--primary);color:#fff;border-radius:9999px;text-decoration:none;font-weight:600;font-size:.9rem;box-shadow:0 2px 6px rgba(22,163,74,.22)}
+.back-home:hover{background:var(--primary-dark);color:#fff}
+.hero{position:relative;overflow:hidden;background:radial-gradient(circle at 15% 20%,rgba(250,204,21,.22),transparent 42%),radial-gradient(circle at 85% 15%,rgba(56,189,248,.22),transparent 40%),linear-gradient(135deg,#0b1220 0%,#122238 55%,#0f2e25 100%);color:#fff;padding:3.5rem 0 4rem}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.09;background-image:repeating-linear-gradient(135deg,#fff 0 1px,transparent 1px 22px)}
+.hero .container{position:relative;z-index:1;text-align:center;max-width:820px}
+.kicker{display:inline-flex;align-items:center;gap:.45rem;padding:.4rem .9rem;border-radius:9999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#dcfce7}
+.hero h1{font-size:clamp(2rem,4.4vw,3.2rem);line-height:1.12;margin:1.1rem 0 .85rem;letter-spacing:-.02em}
+.hero h1 span{background:linear-gradient(90deg,#fde047,#4ade80);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#cbd5e1;font-size:1.05rem;margin:0 auto;max-width:640px}
+.hero-stats{display:flex;justify-content:center;gap:.75rem;flex-wrap:wrap;margin-top:1.7rem}
+.hero-stat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.55rem 1rem;font-size:.85rem;color:#e2e8f0}
+.hero-stat strong{color:#fde047}
+.section-head{text-align:center;margin:3rem 0 1.75rem}
+.section-head .eyebrow{color:var(--primary);font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:.3rem 0 .4rem}
+.section-head p{color:var(--gray);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem;padding-bottom:2rem}
+.game-card{background:#fff;border:1px solid var(--border);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 4px 18px rgba(15,23,42,.05);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.game-card:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(15,23,42,.12);border-color:#86efac}
+.game-art{height:150px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.game-art:after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.22) 1px,transparent 1px);background-size:16px 16px;opacity:.7}
+.art-galop{background:linear-gradient(135deg,#065f46,#10b981 60%,#f59e0b)}
+.art-prono{background:linear-gradient(135deg,#1e3a8a,#3b82f6 60%,#38bdf8)}
+.art-quint{background:linear-gradient(135deg,#3b0764,#7c3aed 55%,#ec4899)}
+.art-trot{background:linear-gradient(135deg,#7c2d12,#ea580c 55%,#fbbf24)}
+.game-icon{position:relative;z-index:1;width:72px;height:72px;border-radius:20px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);display:flex;align-items:center;justify-content:center;font-size:2.2rem;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.game-tag{position:absolute;top:.8rem;left:.8rem;z-index:1;background:rgba(15,23,42,.55);color:#fff;font-size:.7rem;font-weight:700;padding:.25rem .65rem;border-radius:9999px;letter-spacing:.04em;text-transform:uppercase}
+.game-body{padding:1.25rem 1.3rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.game-body h3{margin:0 0 .35rem;font-size:1.25rem;line-height:1.25}
+.game-body p{color:var(--gray);font-size:.93rem;margin:0 0 1rem;flex:1}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.1rem}
+.chip{font-size:.72rem;font-weight:600;padding:.22rem .6rem;border-radius:6px;background:#f1f5f9;color:#475569;border:1px solid var(--border)}
+.chip.hot{background:#ecfdf5;color:#15803d;border-color:#bbf7d0}
+.play-btn{display:flex;align-items:center;justify-content:center;gap:.5rem;width:100%;padding:.8rem 1rem;background:linear-gradient(135deg,#16a34a,#15803d);color:#fff;border:0;border-radius:12px;font-size:.95rem;font-weight:700;cursor:pointer;text-decoration:none;box-shadow:0 4px 12px rgba(22,163,74,.25);transition:filter .18s ease,transform .18s ease}
+.play-btn:hover{filter:brightness(1.08);transform:translateY(-1px);color:#fff}
+.play-btn svg{width:18px;height:18px}
+.fair{border-radius:20px;background:linear-gradient(135deg,#ecfdf5,#fffbeb);border:1px solid #bbf7d0;padding:1.5rem 1.75rem;margin:1rem 0 3rem;display:flex;gap:1.1rem;align-items:flex-start}
+.fair-icon{font-size:1.8rem;line-height:1}
+.fair h3{margin:0 0 .3rem;font-size:1.1rem}
+.fair p{margin:0;color:#475569;font-size:.92rem}
+footer{background:#0f172a;color:#94a3b8;text-align:center;padding:1.6rem 1rem;font-size:.85rem}
+footer a{color:#4ade80}
+.modal{position:fixed;inset:0;z-index:1000;background:rgba(8,15,28,.88);display:none;align-items:center;justify-content:center;padding:1rem;backdrop-filter:blur(4px)}
+.modal.open{display:flex}
+.modal-box{width:min(1180px,100%);height:min(92vh,900px);background:#0f172a;border:1px solid rgba(255,255,255,.16);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.modal-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1rem;background:#111c30;color:#e2e8f0;border-bottom:1px solid rgba(255,255,255,.12)}
+.modal-bar strong{font-size:.98rem}
+.modal-actions{display:flex;gap:.5rem}
+.modal-actions a,.modal-actions button{padding:.4rem .8rem;border-radius:8px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#fff;font-size:.82rem;font-weight:600;cursor:pointer;text-decoration:none}
+.modal-actions a:hover,.modal-actions button:hover{background:rgba(255,255,255,.18)}
+.modal iframe{flex:1;width:100%;border:0;background:#fff}
+</style>
+</head><body>
+<header class='topbar'>
+<div class='container'>
+<a class='brand' href='https://bravoquinte.github.io/'><svg fill='none' height='28' viewBox='0 0 32 32' width='28'><circle cx='16' cy='16' r='14' stroke='currentColor' stroke-width='2'></circle><path d='M16 6v12M10 16h12' stroke='currentColor' stroke-linecap='round' stroke-width='2.5'></path><circle cx='16' cy='16' fill='currentColor' r='6'></circle></svg><span>Bravo Quinté</span></a>
+<a class='back-home' href='https://bravoquinte.github.io/'>&#8592;&nbsp; Retour à l'accueil</a>
+</div>
+</header>
+
+<section class='hero'>
+<div class='container'>
+<span class='kicker'>Espace Ludique &middot; 100% Gratuit</span>
+<h1>Le turf en mode <span>arcade</span></h1>
+<p>Quatre jeux hippiques pour prolonger le plaisir des courses : sauts, pronostics virtuels, boost final et chrono de trot. Aucune inscription, aucun argent réel.</p>
+<div class='hero-stats'>
+<span class='hero-stat'><strong>4</strong> jeux jouables</span>
+<span class='hero-stat'><strong>0 &#8364;</strong> mise réelle</span>
+<span class='hero-stat'><strong>Jetons fictifs</strong> uniquement</span>
+<span class='hero-stat'><strong>Sur mobile &amp; desktop</strong></span>
+</div>
+</div>
+</section>
+
+<div class='container'>
+<div class='section-head'>
+<span class='eyebrow'>Choisis ta piste</span>
+<h2>Les 4 jeux Bravo Quinté</h2>
+<p>Clique sur « Jouer » pour lancer le jeu directement ici, sans quitter le site.</p>
+</div>
+
+<div class='grid'>
+<article class='game-card'>
+<div class='game-art art-galop'><span class='game-tag'>Arcade &middot; Réflexes</span><span class='game-icon'>&#127944;</span></div>
+<div class='game-body'>
+<h3>Galop Royal</h3>
+<p>Saute par-dessus les obstacles et attrape les fers à cheval dorés. Enchaîne les longueurs, bats ton record et tente le double saut.</p>
+<div class='chips'><span class='chip hot'>Tactile / Clic</span><span class='chip'>Espace : double saut</span><span class='chip'>Record personnel</span></div>
+<button class='play-btn' type='button' data-game='jeux/galop_royal_mini_jeu_arcade.html' data-title='Galop Royal - Course de Chevaux'><svg viewBox='0 0 24 24' fill='currentColor'><polygon points='6,4 20,12 6,20'></polygon></svg> Jouer maintenant</button>
+</div>
+</article>
+
+<article class='game-card'>
+<div class='game-art art-prono'><span class='game-tag'>Prono virtuel &middot; Jetons</span><span class='game-icon'>&#127942;</span></div>
+<div class='game-body'>
+<h3>Prono Express</h3>
+<p>Analyse les 5 partants, choisis ton favori ou un outsider en Simple Gagnant ou Top 2, puis vibre pendant la course sur 800 m de sable.</p>
+<div class='chips'><span class='chip hot'>1 000 jetons offerts</span><span class='chip'>Simple Gagnant / Top 2</span><span class='chip'>Capital fictif</span></div>
+<button class='play-btn' type='button' data-game='jeux/prono_express_pronostic_hippique.html' data-title='Prono Express - Turf Virtuel'><svg viewBox='0 0 24 24' fill='currentColor'><polygon points='6,4 20,12 6,20'></polygon></svg> Jouer maintenant</button>
+</div>
+</article>
+
+<article class='game-card'>
+<div class='game-art art-quint'><span class='game-tag'>Turbo Néon &middot; Boost</span><span class='game-icon'>&#9889;</span></div>
+<div class='game-body'>
+<h3>Quinté Flash</h3>
+<p>Étudie le paddock, mise tes jetons fictifs et déclenche le BOOST dans la ligne droite finale. Photo-finish sous les projecteurs !</p>
+<div class='chips'><span class='chip hot'>Mode nocturne</span><span class='chip'>Boost : Espace / Tapote</span><span class='chip'>1 000 jetons</span></div>
+<button class='play-btn' type='button' data-game='jeux/quint_flash_turbo_neon_hippodrome.html' data-title='Quinté Flash - Turbo Neon Hippodrome'><svg viewBox='0 0 24 24' fill='currentColor'><polygon points='6,4 20,12 6,20'></polygon></svg> Jouer maintenant</button>
+</div>
+</article>
+
+<article class='game-card'>
+<div class='game-art art-trot'><span class='game-tag'>Arcade &middot; Trot attelé</span><span class='game-icon'>&#9201;&#65039;</span></div>
+<div class='game-body'>
+<h3>Trot Chrono</h3>
+<p>Esquive les sulkys, attrape les chronos dorés et déclenche le sprint du dernier 200 m pour filer vers le record.</p>
+<div class='chips'><span class='chip hot'>Flèches / A-D</span><span class='chip'>Espace : sprint</span><span class='chip'>Distance &amp; record</span></div>
+<button class='play-btn' type='button' data-game='jeux/trot_chrono_course_de_trot_attel.html' data-title='Trot Chrono - Course de Trot Attelé'><svg viewBox='0 0 24 24' fill='currentColor'><polygon points='6,4 20,12 6,20'></polygon></svg> Jouer maintenant</button>
+</div>
+</article>
+</div>
+
+<div class='fair'>
+<div class='fair-icon'>&#127775;</div>
+<div>
+<h3>100% ludique, 0% argent réel</h3>
+<p>Tous les jeux fonctionnent avec des jetons ou scores fictifs. Ils n'impliquent aucun paiement, aucune mise et aucun lien avec les paris sportifs ou hippiques réels. Pour jouer responsable avec de l'argent réel, respecte toujours les limites et consulte <a href='https://www.joueurs-info-service.fr' target='_blank' rel='noopener'>Joueurs Info Service</a> (09 74 75 13 13).</p>
+</div>
+</div>
+</div>
+
+<footer>
+<p>Bravo Quinté &middot; Jeux gratuits &middot; <a href='https://bravoquinte.github.io/'>Retour à l'accueil</a></p>
+</footer>
+
+<div class='modal' id='game-modal' role='dialog' aria-modal='true' aria-label='Jeu hippique'>
+<div class='modal-box'>
+<div class='modal-bar'>
+<strong id='modal-title'>Jeu</strong>
+<div class='modal-actions'>
+<a id='modal-full' href='#' target='_blank' rel='noopener'>Plein écran &#8599;</a>
+<button id='modal-close' type='button' aria-label='Fermer'>Fermer &times;</button>
+</div>
+</div>
+<iframe id='modal-frame' title='Jeu hippique Bravo Quinté' allow='fullscreen'></iframe>
+</div>
+</div>
+
+<script>
+(function(){
+var modal=document.getElementById('game-modal'),frame=document.getElementById('modal-frame'),title=document.getElementById('modal-title'),full=document.getElementById('modal-full'),closeBtn=document.getElementById('modal-close');
+document.querySelectorAll('.play-btn[data-game]').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var src=btn.getAttribute('data-game');
+    title.textContent=btn.getAttribute('data-title')||'Jeu';
+    frame.src=src;
+    full.href=src;
+    modal.classList.add('open');
+    document.body.style.overflow='hidden';
+    closeBtn.focus();
+  });
+});
+function close(){modal.classList.remove('open');frame.src='about:blank';document.body.style.overflow='';}
+closeBtn.addEventListener('click',close);
+modal.addEventListener('click',function(e){if(e.target===modal)close();});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close();});
+})();
+</script>
+</body></html>
