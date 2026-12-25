@@ -1,0 +1,16 @@
+{
+ "1": {"num":1,"nom":"IOUPY TOLLEVILLE","driver":"F. OUVRIE","entraineur":"E. SZIRMAY","musique":"8a4a6a7a8a8a0a4aAa6a","cote":"--","corde":"--","age":"H8","sexe":"H","gains":"233265"},
+ "2": {"num":2,"nom":"I STILL LOVING YOU","driver":"A. ABRIVARD","entraineur":"Sté. Ent. Benoît BARASSIN","musique":"3a6a3aDa1a3a1aDaDa1a","cote":"--","corde":"--","age":"M8","sexe":"M","gains":"305230"},
+ "3": {"num":3,"nom":"HEUREUX DE FLEUR","driver":"Y. LEBOURGEOIS","entraineur":"Mme S. RAIMOND","musique":"5a2a6a0a1a4a2a2a3a5a","cote":"--","corde":"D4","age":"H9","sexe":"H","gains":"323750"},
+ "4": {"num":4,"nom":"GUERRIER CASTELETS","driver":"L. GUENET","entraineur":"Mme Barbara GUENET","musique":"8a1a9a5a3a9a3a8a4a6a","cote":"--","corde":"D4","age":"H10","sexe":"H","gains":"343437"},
+ "5": {"num":5,"nom":"IMPERATOR D'ELA","driver":"R. VILAULT","entraineur":"M. VARIN","musique":"5a5a1a4a0aAa7a6a0aDa","cote":"--","corde":"D4","age":"H8","sexe":"H","gains":"366964"},
+ "6": {"num":6,"nom":"GINO VIVA","driver":"J. VAN RIJN","entraineur":"J. VAN RIJN","musique":"2a3a7aDa0a9a0a(25)9a0a","cote":"--","corde":"D4","age":"H10","sexe":"H","gains":"376860"},
+ "7": {"num":7,"nom":"ILLUSION JIPAD","driver":"P.PH. PLOQUIN","entraineur":"P. LELIEVRE","musique":"Da6a0aDa0a4aDm(25)Dm5a","cote":"--","corde":"D4","age":"F8","sexe":"F","gains":"377568"},
+ "8": {"num":8,"nom":"ILEO PIERJI","driver":"A. BARRIER","entraineur":"CH.A. MARY","musique":"2a1aDa3a2a5a6a4a5a5a","cote":"--","corde":"D4","age":"H8","sexe":"H","gains":"385785"},
+ "9": {"num":9,"nom":"IN RED","driver":"G. GELORMINI","entraineur":"A. CHAVATTE","musique":"0a9a4a3a7a3a5a9a(25)5a","cote":"--","corde":"--","age":"H8","sexe":"H","gains":"400400"},
+ "10": {"num":10,"nom":"HEADSCOTT","driver":"E. RAFFIN","entraineur":"A. CHAVATTE","musique":"0a0a3a2aDa5a0a6a0a9a","cote":"--","corde":"--","age":"H9","sexe":"H","gains":"401170"},
+ "11": {"num":11,"nom":"HANNAH","driver":"JULIEN RAFFESTIN","entraineur":"Julien RAFFESTIN","musique":"8m6m0a6a9a0m9a6m2m2m","cote":"--","corde":"D4","age":"F9","sexe":"F","gains":"408132"},
+ "12": {"num":12,"nom":"IRON DU GERS","driver":"J.M. BAZIRE","entraineur":"N. BAZIRE","musique":"0a0a1a0a6a3a1a4a2a4a","cote":"--","corde":"D4","age":"H8","sexe":"H","gains":"424250"},
+ "13": {"num":13,"nom":"GALA DE CRENNES","driver":"F. NIVARD","entraineur":"E. SZIRMAY","musique":"6a4a0a9a0a0a0a0a1a5a","cote":"--","corde":"--","age":"H10","sexe":"H","gains":"424301"},
+ "14": {"num":14,"nom":"HAMILTON DU HAM","driver":"CH. MARTENS","entraineur":"Y. DESMET","musique":"1a0a4aDaDa7a1a6a3a9a","cote":"--","corde":"D4","age":"H9","sexe":"H","gains":"430110"}
+}

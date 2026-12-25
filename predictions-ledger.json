@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-25T11:51:29.000Z",
+ "generated": "2026-12-25T19:51:58.000Z",
  "stats": {
-  "total_validated": 87,
-  "base_in_top5_rate": "48/87",
-  "base_wins_rate": "18/87",
+  "total_validated": 88,
+  "base_in_top5_rate": "49/88",
+  "base_wins_rate": "18/88",
   "selection_avg_in_top5": "3.4/5",
-  "winner_in_selection_rate": "69/87",
-  "top3_in_top5_rate": "70/87",
-  "desordre_rate": "0/87",
+  "winner_in_selection_rate": "70/88",
+  "top3_in_top5_rate": "71/88",
+  "desordre_rate": "0/88",
   "top5_avg_in_top5": "2.4/5"
  },
  "predictions": [
@@ -4228,6 +4228,65 @@
     8
    ],
    "base": 4,
+   "resultat": [
+    13,
+    2,
+    6,
+    1,
+    4
+   ],
+   "arrivee": [
+    13,
+    2,
+    6,
+    1,
+    4
+   ],
+   "metrics": {
+    "top5": [
+     13,
+     2,
+     6,
+     1,
+     4
+    ],
+    "selection_in_top5": 3,
+    "base_in_top5": true,
+    "base_wins": false,
+    "selection_avg_in_top5": 3,
+    "winner_in_selection": true,
+    "top3_in_top5": 2,
+    "desordre_rate": 0,
+    "top5_avg_in_top5": 3,
+    "exact_order": false
+   },
+   "statut": "valide",
+   "resultat_order": [
+    13,
+    2,
+    6,
+    1,
+    4
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "hippo": "Paris-Vincennes",
+   "course": "Prix de Strasbourg",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-26-decembre",
+   "selection": [
+    8,
+    12,
+    14,
+    10,
+    9,
+    2,
+    3,
+    5
+   ],
+   "base": 8,
    "resultat": null,
    "arrivee": null,
    "metrics": {
