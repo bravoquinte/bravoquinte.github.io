@@ -318,7 +318,9 @@ for p in sorted(preds, key=lambda x: x['date'], reverse=True):
 
         top5 = '&#8212;'; bm = '<span class="wait">&#9203;</span>'; sm = '<span class="wait">&#9203;</span>'; st = '<span class="badge badge-wait">En attente</span>'
 
-    rows.append(f'<tr><td>{p["date"]}</td><td><a href="{base}{p["slug"]}.html">{p["hippo"]}</a></td><td>{p["course"]}</td><td><strong>{p["base"]}</strong> {bm}</td><td>{sel}</td><td>{top5}</td><td>{sm}</td><td>{st}</td></tr>')
+    hippo = p.get("hippo") or p.get("hippodrome") or ""
+    course = p.get("course") or p.get("race") or ""
+    rows.append(f'<tr><td>{p["date"]}</td><td><a href="{base}{p["slug"]}.html">{hippo}</a></td><td>{course}</td><td><strong>{p.get("base","")}</strong> {bm}</td><td>{sel}</td><td>{top5}</td><td>{sm}</td><td>{st}</td></tr>')
 
 
 

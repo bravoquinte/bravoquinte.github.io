@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-23T15:46:28.000Z",
+ "generated": "2026-12-25T11:51:29.000Z",
  "stats": {
-  "total_validated": 86,
-  "base_in_top5_rate": "47/86",
-  "base_wins_rate": "17/86",
-  "selection_avg_in_top5": "3.3/5",
-  "winner_in_selection_rate": "69/86",
-  "top3_in_top5_rate": "68/86",
-  "desordre_rate": "0/86",
-  "top5_avg_in_top5": "2.3/5"
+  "total_validated": 87,
+  "base_in_top5_rate": "48/87",
+  "base_wins_rate": "18/87",
+  "selection_avg_in_top5": "3.4/5",
+  "winner_in_selection_rate": "69/87",
+  "top3_in_top5_rate": "70/87",
+  "desordre_rate": "0/87",
+  "top5_avg_in_top5": "2.4/5"
  },
  "predictions": [
   {
@@ -4104,25 +4104,28 @@
    "hippodrome": "Deauville",
    "discipline": "Plat",
    "distance": "1300m",
-   "base": 6,
+   "base": 1,
    "selection": [
-    6,
-    7,
-    3,
-    12,
-    2,
     1,
-    15,
-    4
+    9,
+    3,
+    11,
+    14
    ],
    "top5": [
-    6,
-    7,
+    1,
+    9,
     3,
-    12,
-    2
+    11,
+    14
    ],
-   "resultat": "1-9-3-11-14",
+   "resultat": [
+    1,
+    9,
+    3,
+    11,
+    14
+   ],
    "resultat_order": [
     1,
     9,
@@ -4131,16 +4134,109 @@
     14
    ],
    "metrics": {
-    "base_in_top5": false,
-    "base_wins": false,
-    "selection_in_top5": 1,
-    "top5_in_top5": 1,
+    "top5": [
+     1,
+     9,
+     3,
+     11,
+     14
+    ],
+    "selection_in_top5": 5,
+    "base_in_top5": true,
+    "base_wins": true,
+    "selection_avg_in_top5": 5,
     "winner_in_selection": true,
+    "top3_in_top5": 3,
+    "desordre_rate": 0,
+    "top5_avg_in_top5": 5,
+    "exact_order": true
+   },
+   "statut": "valide",
+   "arrivee": [
+    1,
+    9,
+    3,
+    11,
+    14
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "hippo": "Paris-Vincennes",
+   "course": "Prix de Plessé",
+   "discipline": "Trot attelé",
+   "dist": "2100m",
+   "slug": "pronostic-quinte-vincennes-24-decembre",
+   "selection": [
+    11,
+    1,
+    10,
+    2,
+    8,
+    12,
+    5,
+    3
+   ],
+   "base": 11,
+   "resultat": [
+    7,
+    12,
+    4,
+    3,
+    5
+   ],
+   "arrivee": [
+    7,
+    12,
+    4,
+    3,
+    5
+   ],
+   "metrics": {
+    "top5": [
+     7,
+     12,
+     4,
+     3,
+     5
+    ],
+    "selection_in_top5": 3,
+    "base_in_top5": false,
+    "exact_order": false,
+    "winner_in_selection": false,
     "top3_in_top5": 1,
     "desordre_rate": 0,
-    "top5_avg_in_top5": 1.0,
+    "top5_avg_in_top5": 0
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2026-12-25",
+   "hippo": "Paris-Vincennes",
+   "course": "Prix du Gard",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-25-decembre",
+   "selection": [
+    4,
+    2,
+    13,
+    9,
+    3,
+    7,
+    18,
+    8
+   ],
+   "base": 4,
+   "resultat": null,
+   "arrivee": null,
+   "metrics": {
+    "top5": [],
+    "selection_in_top5": 0,
+    "base_in_top5": null,
     "exact_order": false
-   }
+   },
+   "statut": "en_attente"
   }
  ]
 }

@@ -145,10 +145,12 @@ for val_txt, label in cards:
 def ligne(p):
     d8, arr = p['date'], get_arr(p)
     sel5 = ', '.join(str(x) for x in p['selection'][:5])
+    hippo = p.get('hippo') or p.get('hippodrome') or ''
+    course = p.get('course') or p.get('race') or ''
     if not arr:
         return (f'<tr><td>{d8}</td>'
-                f'<td><a href="https://bravoquinte.github.io/{p["slug"]}.html">{p["hippo"]}</a></td>'
-                f'<td>{p["course"]}</td>'
+                f'<td><a href="https://bravoquinte.github.io/{p["slug"]}.html">{hippo}</a></td>'
+                f'<td>{course}</td>'
                 f'<td><strong>{p["base"]}</strong> <span class="wait">&#8230;</span></td>'
                 f'<td>{sel5}</td><td>&#8212;</td><td><strong>&#8212;</strong></td>'
                 f'<td><span class="badge badge-wait">En attente</span></td></tr>')
@@ -157,8 +159,8 @@ def ligne(p):
     ok = p['base'] in top5
     mark = '<span class="ok">&#10003;</span>' if ok else '<span class="miss">&#10007;</span>'
     return (f'<tr><td>{d8}</td>'
-            f'<td><a href="https://bravoquinte.github.io/{p["slug"]}.html">{p["hippo"]}</a></td>'
-            f'<td>{p["course"]}</td>'
+            f'<td><a href="https://bravoquinte.github.io/{p["slug"]}.html">{hippo}</a></td>'
+            f'<td>{course}</td>'
             f'<td><strong>{p["base"]}</strong> {mark}</td>'
             f'<td>{sel5}</td><td>{", ".join(str(x) for x in top5)}</td>'
             f'<td><strong>{pres}</strong>/5</td>'
