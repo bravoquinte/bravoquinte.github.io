@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-25T19:51:58.000Z",
+ "generated": "2026-12-26T16:34:56.000Z",
  "stats": {
-  "total_validated": 88,
-  "base_in_top5_rate": "49/88",
-  "base_wins_rate": "18/88",
+  "total_validated": 89,
+  "base_in_top5_rate": "49/89",
+  "base_wins_rate": "18/89",
   "selection_avg_in_top5": "3.4/5",
-  "winner_in_selection_rate": "70/88",
-  "top3_in_top5_rate": "71/88",
-  "desordre_rate": "0/88",
+  "winner_in_selection_rate": "71/89",
+  "top3_in_top5_rate": "72/89",
+  "desordre_rate": "0/89",
   "top5_avg_in_top5": "2.4/5"
  },
  "predictions": [
@@ -4287,6 +4287,65 @@
     5
    ],
    "base": 8,
+   "resultat": [
+    12,
+    9,
+    10,
+    3,
+    7
+   ],
+   "arrivee": [
+    12,
+    9,
+    10,
+    3,
+    7
+   ],
+   "metrics": {
+    "top5": [
+     12,
+     9,
+     10,
+     3,
+     7
+    ],
+    "selection_in_top5": 4,
+    "base_in_top5": false,
+    "base_wins": false,
+    "selection_avg_in_top5": 4,
+    "winner_in_selection": true,
+    "top3_in_top5": 3,
+    "desordre_rate": 0,
+    "top5_avg_in_top5": 3,
+    "exact_order": false
+   },
+   "statut": "valide",
+   "resultat_order": [
+    12,
+    9,
+    10,
+    3,
+    7
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "hippo": "Amérique Races Q4",
+   "course": "Prix Ténor de Baune",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-27-decembre",
+   "selection": [
+    4,
+    8,
+    7,
+    18,
+    17,
+    15,
+    16,
+    13
+   ],
+   "base": 4,
    "resultat": null,
    "arrivee": null,
    "metrics": {
