@@ -1,0 +1,20 @@
+{
+ "1": {"num":1,"nom":"Brulon De Mix","driver":"Geoffrey Ré","entraineur":"Arnaud Chaillé-Chaillé & Florent Pamart","musique":"1|634","cote":"--","corde":"70 kg","age":"H4","sexe":"H","gains":"--"},
+ "2": {"num":2,"nom":"Eh Man","driver":"Lucas Zuliani","entraineur":"Noël George & Amanda Zetterholm","musique":"134115","cote":"--","corde":"69.5 kg","age":"H4","sexe":"H","gains":"--"},
+ "3": {"num":3,"nom":"Miatchu","driver":"Meunier G.","entraineur":"Merienne H.","musique":"172|87","cote":"--","corde":"69 kg","age":"H4","sexe":"H","gains":"--"},
+ "4": {"num":4,"nom":"Gemma Dodville","driver":"Thomas Beaurain","entraineur":"Mickaël Seror","musique":"121236","cote":"--","corde":"69 kg","age":"F4","sexe":"F","gains":"--"},
+ "5": {"num":5,"nom":"Morpho","driver":"Smeulders C.","entraineur":"Artu D.","musique":"1167","cote":"--","corde":"68 kg","age":"H4","sexe":"H","gains":"--"},
+ "6": {"num":6,"nom":"Raffles Prince","driver":"Frost","entraineur":"François Nicolle","musique":"21|347","cote":"--","corde":"68 kg","age":"H4","sexe":"H","gains":"--"},
+ "7": {"num":7,"nom":"Mr Raffles","driver":"Charron J.","entraineur":"Mickaël Seror","musique":"115006","cote":"--","corde":"68 kg","age":"H4","sexe":"H","gains":"--"},
+ "8": {"num":8,"nom":"Château Esquiule","driver":"Lucas Vandamme","entraineur":"Jérôme Delaunay","musique":"221874","cote":"--","corde":"67 kg","age":"H4","sexe":"H","gains":"--"},
+ "9": {"num":9,"nom":"Elle A Tout Ca","driver":"Théo Chevillard","entraineur":"Erwan Grall","musique":"6457|1","cote":"--","corde":"67 kg","age":"F4","sexe":"F","gains":"--"},
+ "10": {"num":10,"nom":"Maestranzo","driver":"Mayeur R.","entraineur":"Paysan N.","musique":"123531|","cote":"--","corde":"67 kg","age":"H4","sexe":"H","gains":"--"},
+ "11": {"num":11,"nom":"Kavik","driver":"Morin V.","entraineur":"D' Andigne E.","musique":"3153279|","cote":"--","corde":"67 kg","age":"H4","sexe":"H","gains":"--"},
+ "12": {"num":12,"nom":"Mr Nobody","driver":"Lemagnen T.","entraineur":"François Nicolle","musique":"35|553","cote":"--","corde":"67 kg","age":"H4","sexe":"H","gains":"--"},
+ "13": {"num":13,"nom":"Ovalie","driver":"Louis Salmon","entraineur":"Arnaud Chaillé-Chaillé & Florent Pamart","musique":"522123","cote":"--","corde":"66 kg","age":"F4","sexe":"F","gains":"--"},
+ "14": {"num":14,"nom":"Mayka Du Reponet","driver":"Dumouch","entraineur":"D' Andigne E.","musique":"4343|1","cote":"--","corde":"66 kg","age":"F4","sexe":"F","gains":"--"},
+ "15": {"num":15,"nom":"Mon Coeur Du Nord","driver":"Journiac","entraineur":"Solier M.","musique":"557|1","cote":"--","corde":"66 kg","age":"H4","sexe":"H","gains":"--"},
+ "16": {"num":16,"nom":"Sud Africaine","driver":"Léo-Paul Bréchet","entraineur":"Daniela Mele","musique":"11152","cote":"--","corde":"66 kg","age":"F4","sexe":"F","gains":"--"},
+ "17": {"num":17,"nom":"Emsilord","driver":"Majorcryk","entraineur":"Merienne H.","musique":"886335","cote":"--","corde":"65.5 kg","age":"H4","sexe":"H","gains":"--"},
+ "18": {"num":18,"nom":"Marquis Marine","driver":"Labaisse E.","entraineur":"Bonin C.","musique":"5132|8","cote":"--","corde":"65.5 kg","age":"H4","sexe":"H","gains":"--"}
+}

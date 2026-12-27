@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T16:23:06.000Z",
+ "generated": "2026-12-27T19:21:10.000Z",
  "stats": {
   "total_validated": 90,
   "base_in_top5_rate": "50/90",
@@ -4386,6 +4386,34 @@
     8,
     11
    ]
+  },
+  {
+   "date": "2026-12-28",
+   "hippo": "Pau",
+   "course": "Prix Tekide (Prix Georges Pastre)",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-pau-28-decembre",
+   "selection": [
+    8,
+    2,
+    9,
+    13,
+    6,
+    4,
+    1,
+    16
+   ],
+   "base": 8,
+   "resultat": null,
+   "arrivee": null,
+   "metrics": {
+    "top5": [],
+    "selection_in_top5": 0,
+    "base_in_top5": null,
+    "exact_order": false
+   },
+   "statut": "en_attente"
   }
  ]
 }
