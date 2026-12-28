@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:53:35.000Z",
+ "generated": "2026-12-28T17:30:06.000Z",
  "stats": {
   "total_validated": 91,
   "base_in_top5_rate": "51/91",
@@ -4445,6 +4445,34 @@
     16,
     1
    ]
+  },
+  {
+   "date": "2026-12-29",
+   "hippo": "Paris-Vincennes",
+   "course": "Prix de Craon",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-29-decembre",
+   "selection": [
+    5,
+    11,
+    9,
+    2,
+    4,
+    1,
+    10,
+    6
+   ],
+   "base": 5,
+   "resultat": null,
+   "arrivee": null,
+   "metrics": {
+    "top5": [],
+    "selection_in_top5": 0,
+    "base_in_top5": null,
+    "exact_order": false
+   },
+   "statut": "en_attente"
   }
  ]
 }

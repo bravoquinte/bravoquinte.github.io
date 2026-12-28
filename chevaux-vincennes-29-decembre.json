@@ -1,0 +1,15 @@
+{
+ "1": {"num":1,"nom":"Patton","driver":"Gabriele Gelormini","entraineur":"Maria Törnqvist","musique":"4mDa1a2a1a1m","cote":"--","corde":"D4","age":"H6","sexe":"H","gains":"176953"},
+ "2": {"num":2,"nom":"El Dorado Bar","driver":"Alexandre Abrivard","entraineur":"Laurent-Claude Abrivard","musique":"4a3a1a3a1a2aDaDaDa1a","cote":"--","corde":"--","age":"M6","sexe":"M","gains":"180522"},
+ "3": {"num":3,"nom":"Heraklion Desbois","driver":"A. Gendrot","entraineur":"Ph. Gendry","musique":"8a8aDm9mDm8a4a0a2a7a","cote":"--","corde":"D4","age":"H9","sexe":"H","gains":"204085"},
+ "4": {"num":4,"nom":"Kiss Me Again","driver":"Anthony Barrier","entraineur":"Karl Champenois","musique":"7a1a1a3aDa3a(25)1a2a9a","cote":"--","corde":"--","age":"H6","sexe":"H","gains":"212685"},
+ "5": {"num":5,"nom":"Fashion Monger","driver":"Éric Raffin","entraineur":"Maria Törnqvist","musique":"1a1a1a1a2a6a(25)2a","cote":"--","corde":"D4","age":"H6","sexe":"H","gains":"222516"},
+ "6": {"num":6,"nom":"Every Time Winner","driver":"Alexis Collette","entraineur":"Erik Bondo","musique":"5a2a6a2a4a8a4aDa3m4a","cote":"--","corde":"D4","age":"H6","sexe":"H","gains":"226538"},
+ "7": {"num":7,"nom":"Mateo Di Quattro","driver":"F. Ouvrie","entraineur":"B. Goop","musique":"7a9a0a9a4a6a","cote":"--","corde":"D4","age":"M7","sexe":"M","gains":"228810"},
+ "8": {"num":8,"nom":"Caviar From Mine","driver":"M. Abrivard","entraineur":"J. Westholm","musique":"8a4aDa0a0aDa","cote":"--","corde":"D4","age":"M6","sexe":"M","gains":"229207"},
+ "9": {"num":9,"nom":"Pantocrator","driver":"Théo Briand","entraineur":"Simon Rousselle","musique":"6a2aDa5a1a1a6a3a(25)2a","cote":"--","corde":"D4","age":"H6","sexe":"H","gains":"230089"},
+ "10": {"num":10,"nom":"Kompany Vincent","driver":"Christophe Martens","entraineur":"Christophe Martens","musique":"4a6a3a3a6a1a1aDaDa1a","cote":"--","corde":"D4","age":"H6","sexe":"H","gains":"230960"},
+ "11": {"num":11,"nom":"Competivo","driver":"Benjamin Rochard","entraineur":"Daniel Wäjersten","musique":"2a0m3a8a4a2a","cote":"--","corde":"D4","age":"H6","sexe":"H","gains":"245043"},
+ "12": {"num":12,"nom":"Jibi Du Fruitier","driver":"M. Mottier","entraineur":"Ch. M. Bruneau","musique":"7a3a2a8a7a8a6a6a4a3a","cote":"--","corde":"D4","age":"H7","sexe":"H","gains":"253865"},
+ "13": {"num":13,"nom":"Helios Somolli","driver":"Anthony Dollion","entraineur":"J.-P. Fichaux","musique":"6aDa4a1a4a9a0a0a(25)6a","cote":"--","corde":"--","age":"H9","sexe":"H","gains":"254120"}
+}
