@@ -1,0 +1,18 @@
+{
+ "1": {"num":1,"nom":"Star Of Artaban","driver":"P. Bazire","entraineur":"J.-V. Toux","musique":"6p0p0p1p1p1p(25)3p1p2p","cote":"--","poids":"60 kg","corde":"16","age":"4","sexe":"H","valeur":"--","gains":"56641"},
+ "2": {"num":2,"nom":"Botticelli","driver":"M. Favriaux","entraineur":"M. Rulec","musique":"0p1p9p0p4p0p9p(25)2p1p","cote":"--","poids":"59 kg","corde":"14","age":"4","sexe":"H","valeur":"--","gains":"79184"},
+ "3": {"num":3,"nom":"Olympic Goal","driver":"Jérôme Moutard","entraineur":"Florent Monnier","musique":"7p6p(25)0p0p1p2p2p5p","cote":"--","poids":"58.5 kg","corde":"2","age":"6","sexe":"H","valeur":"37.5","gains":"94377"},
+ "4": {"num":4,"nom":"Fast Raaj","driver":"Dorian Provost","entraineur":"Yann Barberot","musique":"6p8p6p0p0p6p0p3p6p6p","cote":"--","poids":"58.5 kg","corde":"7","age":"8","sexe":"H","valeur":"--","gains":"383723"},
+ "5": {"num":5,"nom":"Fève","driver":"H. Boutin","entraineur":"J. Leroy","musique":"1p5p0p0p4p5p1p0p0p0p","cote":"--","poids":"58 kg","corde":"13","age":"4","sexe":"F","valeur":"--","gains":"100233"},
+ "6": {"num":6,"nom":"Tashanka","driver":"Fabien Lefebvre","entraineur":"Adrien Fouassier","musique":"0p1p6p4p3p6p6p8p6p1p","cote":"--","poids":"58 kg","corde":"9","age":"5","sexe":"M","valeur":"--","gains":"103191"},
+ "7": {"num":7,"nom":"Just Jim","driver":"Olivier d'Andigné","entraineur":"Alain Couétil","musique":"2p3p6p4p0p3p8p(25)2p4p","cote":"--","poids":"58 kg","corde":"4","age":"5","sexe":"H","valeur":"--","gains":"65298"},
+ "8": {"num":8,"nom":"Lavendin","driver":"Anthony Crastus","entraineur":"Adrien Fouassier","musique":"2p1p0p7p7p5p2p3p2p5p","cote":"--","poids":"57.5 kg","corde":"8","age":"5","sexe":"H","valeur":"--","gains":"106743"},
+ "9": {"num":9,"nom":"Abiat","driver":"H. Lebouc","entraineur":"M. Rulec","musique":"0p5p0p4p4p7p9p2p0p1p","cote":"--","poids":"57 kg","corde":"10","age":"5","sexe":"F","valeur":"--","gains":"86708"},
+ "10": {"num":10,"nom":"Piquoiseau","driver":"S. Pasquier","entraineur":"D. Artu","musique":"2p8p6p0p0p9p5p9p4p","cote":"--","poids":"57 kg","corde":"12","age":"4","sexe":"H","valeur":"--","gains":"48231"},
+ "11": {"num":11,"nom":"Guillerette","driver":"A. Molins","entraineur":"Mme C. Barande Barbe","musique":"5p0p0p0p0p1p0p0p1p0p","cote":"--","poids":"56 kg","corde":"6","age":"4","sexe":"F","valeur":"--","gains":"99828"},
+ "12": {"num":12,"nom":"Her Christopher","driver":"Léo Plommée","entraineur":"Maxime Cesandri","musique":"4p2p1p9p6p1p7p4p2p2p","cote":"--","poids":"56 kg","corde":"11","age":"5","sexe":"H","valeur":"--","gains":"94254"},
+ "13": {"num":13,"nom":"Almaromy","driver":"E. Hardouin","entraineur":"D. Bonilla","musique":"5p5p3p8p1p3p0p5p3p0p","cote":"--","poids":"56 kg","corde":"15","age":"4","sexe":"F","valeur":"--","gains":"77507"},
+ "14": {"num":14,"nom":"Hermes Wood","driver":"T. Bachelot","entraineur":"C. Fey","musique":"0p4p1p0p0p0p4p3p4p1p","cote":"--","poids":"56 kg","corde":"3","age":"4","sexe":"H","valeur":"--","gains":"91390"},
+ "15": {"num":15,"nom":"Memphis Tennessee","driver":"Ludovic Boisseau","entraineur":"Yoann Bonnefoy","musique":"3p1p7p9p0p6p9p0p0p0p","cote":"--","poids":"55.5 kg","corde":"5","age":"5","sexe":"M","valeur":"--","gains":"90789"},
+ "16": {"num":16,"nom":"Rocky Run","driver":"Thomas Trullier","entraineur":"Nicolas Perret","musique":"1p9p0p2p0p3p0p3p0p","cote":"--","poids":"55.5 kg","corde":"1","age":"4","sexe":"H","valeur":"--","gains":"38388"}
+}
