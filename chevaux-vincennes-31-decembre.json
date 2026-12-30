@@ -1,0 +1,17 @@
+{
+ "1": {"num":1,"nom":"Toscana Southwind","driver":"P.-Y. Verva","entraineur":"Bondo E. H.","musique":"DaDa6373","cote":"--","corde":"FF","age":"8","sexe":"F","gains":"151121"},
+ "2": {"num":2,"nom":"Jesta Buissonay","driver":"G. Gelormini","entraineur":"S. Roger","musique":"800007","cote":"--","corde":"DD","age":"7","sexe":"F","gains":"186110"},
+ "3": {"num":3,"nom":"Dada Del Ronco","driver":"F. Nivard","entraineur":"Bondo E. H.","musique":"745732","cote":"--","corde":"DD","age":"7","sexe":"F","gains":"201648"},
+ "4": {"num":4,"nom":"Kassya","driver":"Mathieu Mottier","entraineur":"D. Locqueneux","musique":"623512","cote":"--","corde":"DD","age":"6","sexe":"F","gains":"211770"},
+ "5": {"num":5,"nom":"Key Lady","driver":"Alexandre Abrivard","entraineur":"L. Baudron","musique":"205320","cote":"--","corde":"DD","age":"6","sexe":"F","gains":"222630"},
+ "6": {"num":6,"nom":"Jaflosa Girl","driver":"Éric Raffin","entraineur":"Y. Dreux","musique":"140409","cote":"--","corde":"DD","age":"7","sexe":"F","gains":"234065"},
+ "7": {"num":7,"nom":"Coral Coger","driver":"M. Norberg","entraineur":"M. Norberg","musique":"763455","cote":"--","corde":"DF","age":"6","sexe":"F","gains":"234374"},
+ "8": {"num":8,"nom":"Koufra Iris'Eyes","driver":"Alexis Collette","entraineur":"J.-M. Chaineux","musique":"76532Da","cote":"--","corde":"DD","age":"6","sexe":"F","gains":"234445"},
+ "9": {"num":9,"nom":"Just A Lady","driver":"Clément Duvaldestin","entraineur":"Thierry Duvaldestin","musique":"12Dm308","cote":"--","corde":"DD","age":"6","sexe":"F","gains":"236875"},
+ "10": {"num":10,"nom":"Nilla Lane","driver":"J. Untersteiner","entraineur":"J. Untersteiner","musique":"111162","cote":"--","corde":"FD","age":"6","sexe":"F","gains":"238036"},
+ "11": {"num":11,"nom":"Iéna d'Orgères","driver":"C. Terry","entraineur":"F. Terry","musique":"0Da0549","cote":"--","corde":"PP","age":"8","sexe":"F","gains":"241065"},
+ "12": {"num":12,"nom":"Esperia Font","driver":"Matthieu Abrivard","entraineur":"A. Gocciadoro","musique":"134516","cote":"--","corde":"DF","age":"6","sexe":"F","gains":"244283"},
+ "13": {"num":13,"nom":"Joie De La Cote","driver":"F. Lagadeuc","entraineur":"S. Guarato","musique":"940452","cote":"--","corde":"DD","age":"7","sexe":"F","gains":"253950"},
+ "14": {"num":14,"nom":"Koureas d'Ela","driver":"Benjamin Rochard","entraineur":"M. Sassier","musique":"347111","cote":"--","corde":"DD","age":"6","sexe":"F","gains":"254755"},
+ "15": {"num":15,"nom":"Idole De Meat","driver":"F. Guinhut","entraineur":"F. Guinhut","musique":"088064","cote":"--","corde":"DD","age":"8","sexe":"F","gains":"254890"}
+}
