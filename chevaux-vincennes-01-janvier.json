@@ -1,0 +1,18 @@
+{
+ "1": {"num":1,"nom":"Midway Lady","driver":"Julien Dubois","entraineur":"Étienne Dubois","musique":"2a6m7a4a6a3a7aDa5a2a","cote":"--","corde":"--","age":"5","sexe":"F","gains":"234660"},
+ "2": {"num":2,"nom":"Looping Day","driver":"M. Abrivard","entraineur":"M. Mottier","musique":"6mDmDm7m(25)0aDa0mDm1m","cote":"--","corde":"D4","age":"6","sexe":"M","gains":"206655"},
+ "3": {"num":3,"nom":"Monzon Normand","driver":"Alexis Collette","entraineur":"Charles-Antoine Mary","musique":"Da5a2aDa4a4a7aDa5a5a","cote":"--","corde":"D4","age":"5","sexe":"M","gains":"228835"},
+ "4": {"num":4,"nom":"Louis Vitton Mijo","driver":"Benjamin Rochard","entraineur":"Sébastien Guarato","musique":"3a3a8a2a8aDaDa1a3aDa","cote":"--","corde":"DA","age":"6","sexe":"M","gains":"237080"},
+ "5": {"num":5,"nom":"L'Amourpourblanca","driver":"Nicolas Bazire","entraineur":"Vincent Martens","musique":"Da7a8a4a9a(25)Da","cote":"--","corde":"--","age":"6","sexe":"M","gains":"222786"},
+ "6": {"num":6,"nom":"Manhattan Emge","driver":"Mme Lana Henry","entraineur":"Yannick Henry","musique":"5aDa5a1aDa1a1a1a2a1a","cote":"--","corde":"--","age":"5","sexe":"M","gains":"217145"},
+ "7": {"num":7,"nom":"Magnum du Choquel","driver":"F. Lagadeuc","entraineur":"N. Bridault","musique":"Da3a9a5a8aDa4a7a8aDa","cote":"--","corde":"D4","age":"5","sexe":"M","gains":"224440"},
+ "8": {"num":8,"nom":"Izod Zet","driver":"D. Redén","entraineur":"Daniel Redén","musique":"DaDa9a2a4a2a","cote":"--","corde":"DP","age":"6","sexe":"M","gains":"218135"},
+ "9": {"num":9,"nom":"Lizzano d'Alouette","driver":"G. Gelormini","entraineur":"A. Chavatte","musique":"9a0a0a5a2a0a6a5a5a0a","cote":"--","corde":"--","age":"6","sexe":"M","gains":"218285"},
+ "10": {"num":10,"nom":"Magico de Lou","driver":"Éric Raffin","entraineur":"B. Bourgoin","musique":"6a7a7a1a3a5a3a7a7a5a","cote":"--","corde":"D4","age":"5","sexe":"M","gains":"198500"},
+ "11": {"num":11,"nom":"August Zonett","driver":"F. Ouvrie","entraineur":"Daniel Wäjersten","musique":"7a2a4a5a9a2a","cote":"--","corde":"D4","age":"6","sexe":"H","gains":"184107"},
+ "12": {"num":12,"nom":"Preacherman","driver":"M.-B. Svedberg","entraineur":"Markus B. Svedberg","musique":"2a2a(25)4a2a0a2a","cote":"--","corde":"D4","age":"6","sexe":"M","gains":"204981"},
+ "13": {"num":13,"nom":"Make Your Day","driver":"A. Guarato","entraineur":"S. Guarato","musique":"0a0a8a2a6a5a3aDa0a1a","cote":"--","corde":"--","age":"5","sexe":"M","gains":"171130"},
+ "14": {"num":14,"nom":"Guardami","driver":"Mathieu Mottier","entraineur":"Mathieu Mottier","musique":"Da2aDm6a0a2a1a1a1a(25)","cote":"--","corde":"D4","age":"5","sexe":"F","gains":"130840"},
+ "15": {"num":15,"nom":"Melody de Vivoin","driver":"R. Vilault","entraineur":"E. Varin","musique":"9m0aDmDa8m9a8mDm5m3m","cote":"--","corde":"--","age":"5","sexe":"F","gains":"165510"},
+ "16": {"num":16,"nom":"Goggia","driver":"Alexandre Abrivard","entraineur":"Erik Bondo","musique":"0a3a1a2a1a1a","cote":"--","corde":"--","age":"5","sexe":"F","gains":"162788"}
+}

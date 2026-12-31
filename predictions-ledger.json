@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T15:31:48.000Z",
+ "generated": "2026-12-31T18:05:01.000Z",
  "stats": {
   "total_validated": 94,
   "base_in_top5_rate": "54/94",
@@ -4596,6 +4596,34 @@
     "exact_order": false
    },
    "statut": "valide"
+  },
+  {
+   "date": "2027-01-01",
+   "hippo": "Paris-Vincennes",
+   "course": "Prix Dominik Cordeau",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-01-janvier",
+   "selection": [
+    4,
+    6,
+    12,
+    1,
+    14,
+    16,
+    3,
+    5
+   ],
+   "base": 4,
+   "resultat": null,
+   "arrivee": null,
+   "metrics": {
+    "top5": [],
+    "selection_in_top5": 0,
+    "base_in_top5": null,
+    "exact_order": false
+   },
+   "statut": "en_attente"
   }
  ]
 }

@@ -132,7 +132,29 @@ def extract_base(html, selection):
     return selection[0] if selection else None
 
 
-def parse_articles():
+def year_for(month, day, max_date):
+    """Inferre l'annee d'un slug JJ-mois a partir de la derniere date connue.
+
+    On garde le candidat (annee max, annee max + 1) le plus proche de la
+    derniere date du ledger : les articles deja publies restent a leur annee,
+    le 01-janvier suivant un 31-decembre bascule sur l'annee suivante.
+    """
+    from datetime import date as _d
+    y = int(max_date[:4]) if max_date else 2026
+    ref = _d.fromisoformat(max_date) if max_date else None
+    best = None
+    for cand in (y, y + 1):
+        try:
+            dd = _d(cand, month, day)
+        except ValueError:
+            continue
+        dist = abs((dd - ref).days) if ref else 0
+        if best is None or dist < best[0]:
+            best = (dist, cand)
+    return best[1] if best else y + 1
+
+
+def parse_articles(max_date=None):
     """date ISO -> dict(selection, base, slug, hippo, course)
 
     La date vient TOUJOURS du slug (pronostic-quinte-<hippo>-JJ-<mois>) :
@@ -151,6 +173,7 @@ def parse_articles():
         except ValueError:
             continue
         month = _MOIS_N.index(_n(last)) + 1
+        annee = year_for(month, day, max_date)
         h = io.open(path, encoding='utf-8', errors='replace').read()
         sel = extract_selection(h)
         if not sel or len(sel) < 5:
@@ -163,7 +186,7 @@ def parse_articles():
             if ' - ' in h1:
                 course = h1.split(' - ')[0].strip()
                 hippo = h1.split(' - ')[1].split(',')[0].strip()
-        out[f'2026-{month:02d}-{day:02d}'] = dict(
+        out[f'{annee:04d}-{month:02d}-{day:02d}'] = dict(
             selection=sel, base=base, slug=slug, hippo=hippo, course=course)
     return out
 
@@ -203,7 +226,8 @@ def build_metrics(sel, base, arr):
 def main():
     ledger = json.load(io.open(LEDGER, encoding='utf-8'))
     preds = ledger['predictions']
-    arts = parse_articles()
+    max_date = max((p['date'] for p in preds), default=None)
+    arts = parse_articles(max_date)
     res = parse_resultats()
     by_date = {p['date']: p for p in preds}
 
@@ -216,10 +240,11 @@ def main():
         toks = p['slug'].split('-')
         if len(toks) >= 3 and _n(toks[-1]) in _MOIS_N:
             try:
-                d = (int(toks[-2].rstrip('er')), _MOIS_N.index(_n(toks[-1])) + 1, 2026)
+                mois = _MOIS_N.index(_n(toks[-1])) + 1
+                jour = int(toks[-2].rstrip('er'))
             except ValueError:
                 continue
-            real = f'{d[2]:04d}-{d[1]:02d}-{d[0]:02d}'
+            real = f'{year_for(mois, jour, max_date):04d}-{mois:02d}-{jour:02d}'
             if real != p['date']:
                 if real in by_date:
                     preds.remove(p)
