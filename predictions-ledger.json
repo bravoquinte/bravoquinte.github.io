@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-30T18:26:09.000Z",
+ "generated": "2026-12-31T15:31:48.000Z",
  "stats": {
-  "total_validated": 93,
-  "base_in_top5_rate": "53/93",
-  "base_wins_rate": "20/93",
+  "total_validated": 94,
+  "base_in_top5_rate": "54/94",
+  "base_wins_rate": "20/94",
   "selection_avg_in_top5": "3.4/5",
-  "winner_in_selection_rate": "75/93",
-  "top3_in_top5_rate": "76/93",
-  "desordre_rate": "0/93",
+  "winner_in_selection_rate": "76/94",
+  "top3_in_top5_rate": "77/94",
+  "desordre_rate": "0/94",
   "top5_avg_in_top5": "2.4/5"
  },
  "predictions": [
@@ -4569,15 +4569,33 @@
     8
    ],
    "base": 9,
-   "resultat": null,
-   "arrivee": null,
+   "resultat": [
+    14,
+    12,
+    9,
+    4,
+    8
+   ],
+   "arrivee": [
+    14,
+    12,
+    9,
+    4,
+    8
+   ],
    "metrics": {
-    "top5": [],
-    "selection_in_top5": 0,
-    "base_in_top5": null,
+    "top5": [
+     14,
+     12,
+     9,
+     4,
+     8
+    ],
+    "selection_in_top5": 5,
+    "base_in_top5": true,
     "exact_order": false
    },
-   "statut": "en_attente"
+   "statut": "valide"
   }
  ]
 }
