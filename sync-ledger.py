@@ -143,7 +143,10 @@ def year_for(month, day, max_date):
     y = int(max_date[:4]) if max_date else 2026
     ref = _d.fromisoformat(max_date) if max_date else None
     best = None
-    for cand in (y, y + 1):
+    # candidats autour de l'annee courante ; on garde la date la plus proche
+    # de la derniere course connue, egalite resolue vers l'annee la plus
+    # ancienne (un slug 31-decembre reste au 31-12 passe, pas au suivant).
+    for cand in (y - 1, y, y + 1):
         try:
             dd = _d(cand, month, day)
         except ValueError:
@@ -151,7 +154,7 @@ def year_for(month, day, max_date):
         dist = abs((dd - ref).days) if ref else 0
         if best is None or dist < best[0]:
             best = (dist, cand)
-    return best[1] if best else y + 1
+    return best[1] if best else y
 
 
 def parse_articles(max_date=None):
@@ -226,7 +229,12 @@ def build_metrics(sel, base, arr):
 def main():
     ledger = json.load(io.open(LEDGER, encoding='utf-8'))
     preds = ledger['predictions']
-    max_date = max((p['date'] for p in preds), default=None)
+    # borne la reference de datation a aujourd'hui : une entree mal datee dans
+    # le futur (ex: 2027-12-31) ne doit pas polluer l'inference d'annee.
+    from datetime import date as _d
+    today = _d.today().isoformat()
+    dates_ok = [p['date'] for p in preds if p['date'] <= today]
+    max_date = max(dates_ok, default=None)
     arts = parse_articles(max_date)
     res = parse_resultats()
     by_date = {p['date']: p for p in preds}

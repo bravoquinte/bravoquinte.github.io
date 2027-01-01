@@ -1,0 +1,20 @@
+{
+ "1": {"num":1,"nom":"Hokitolove","driver":"P. Ploquin","entraineur":"J. Roux","musique":"450730","cote":"--","corde":"DD","age":"10","sexe":"H","gains":"120070"},
+ "2": {"num":2,"nom":"Orlando Young","driver":"M.-T. Gundersen","entraineur":"G. V. Gundersen","musique":"21Da003","cote":"--","corde":"DD","age":"9","sexe":"H","gains":"129618"},
+ "3": {"num":3,"nom":"Iséa du Quenne","driver":"A. Barrier","entraineur":"D. Bonne","musique":"04Da611","cote":"--","corde":"DD","age":"9","sexe":"F","gains":"142115"},
+ "4": {"num":4,"nom":"Zenato","driver":"R. Bergh","entraineur":"R. Bergh","musique":"794192","cote":"--","corde":"DF","age":"11","sexe":"H","gains":"157060"},
+ "5": {"num":5,"nom":"Issi Top","driver":"G. Lannoo","entraineur":"Arsène Lannoo","musique":"3013Da7","cote":"--","corde":"PD","age":"9","sexe":"H","gains":"157290"},
+ "6": {"num":6,"nom":"Idéal Mossa","driver":"J. Vanmeerbeck","entraineur":"J. Vanmeerbeck","musique":"904064","cote":"--","corde":"DD","age":"9","sexe":"H","gains":"160452"},
+ "7": {"num":7,"nom":"Hope You Can","driver":"Yoann Lebourgeois","entraineur":"Paul-Antoine Delacour","musique":"027240","cote":"--","corde":"DD","age":"10","sexe":"H","gains":"161375"},
+ "8": {"num":8,"nom":"Italica","driver":"L. J. Legros","entraineur":"Jérôme-Michel Legros","musique":"166935","cote":"--","corde":"DD","age":"9","sexe":"F","gains":"162515"},
+ "9": {"num":9,"nom":"Horseris","driver":"Jean-François Senet","entraineur":"Jean-François Senet","musique":"575866","cote":"--","corde":"DD","age":"10","sexe":"H","gains":"169630"},
+ "10": {"num":10,"nom":"Indy de Mai","driver":"Alexis Collette","entraineur":"Marc Varin","musique":"011242","cote":"--","corde":"PD","age":"9","sexe":"H","gains":"171840"},
+ "11": {"num":11,"nom":"Rossi Garline","driver":"D. Thomain","entraineur":"A. Ripoll Rigo","musique":"Dm20048","cote":"--","corde":"DD","age":"10","sexe":"H","gains":"174705"},
+ "12": {"num":12,"nom":"Idéfix Dhelpa","driver":"Matthieu Abrivard","entraineur":"Pierre Repichet","musique":"1020Dm0","cote":"--","corde":"DD","age":"9","sexe":"H","gains":"174800"},
+ "13": {"num":13,"nom":"Adamo Dipa","driver":"Éric Raffin","entraineur":"V. Ciotola","musique":"684080","cote":"--","corde":"DD","age":"11","sexe":"M","gains":"177446"},
+ "14": {"num":14,"nom":"Hélali de Montceau","driver":"G. A. Pou-Pou","entraineur":"G. A. Pou-Pou","musique":"803090","cote":"--","corde":"DD","age":"10","sexe":"F","gains":"178015"},
+ "15": {"num":15,"nom":"Imperatur Am","driver":"Gabriele Gelormini","entraineur":"Holger Erik Bondo","musique":"211253","cote":"--","corde":"DD","age":"9","sexe":"M","gains":"178519"},
+ "16": {"num":16,"nom":"Instinctif","driver":"Benjamin Robin","entraineur":"Jean-Luc Bigeon","musique":"093800","cote":"--","corde":"PP","age":"9","sexe":"H","gains":"183680"},
+ "17": {"num":17,"nom":"Isolée du Bouillon","driver":"M. Legros","entraineur":"B. Marie","musique":"86Am096","cote":"--","corde":"DD","age":"9","sexe":"F","gains":"188255"},
+ "18": {"num":18,"nom":"In Love d'Ecajeul","driver":"François Lagadeuc","entraineur":"Guillaume Salles","musique":"1Da4221","cote":"--","corde":"PD","age":"9","sexe":"H","gains":"189895"}
+}

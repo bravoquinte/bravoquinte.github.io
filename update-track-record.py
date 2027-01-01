@@ -20,26 +20,9 @@ TRACK = 'track-record.html'
 # ---------------------------------------------------------------- 1. ledger
 d = json.load(open(LEDGER, encoding='utf-8'))
 
-nouvelles = [
-    dict(date='2026-10-19', hippo='Deauville', course='Prix de la Foret de Lyons',
-         discipline='Plat PSF', dist='1900m', slug='pronostic-quinte-deauville-19-octobre',
-         selection=[2, 5, 10, 1, 9, 4, 13, 3], base=2, arrivee=[4, 2, 6, 1, 13]),
-    dict(date='2026-10-22', hippo='Auteuil', course='Prix Andre Adele',
-         discipline='Galop Obstacle', dist='3600m', slug='pronostic-quinte-auteuil-22-octobre',
-         selection=[13, 16, 6, 15, 7, 5, 9, 1], base=13, arrivee=[12, 5, 9, 7, 3]),
-    dict(date='2026-10-23', hippo='Paris-Vincennes', course='Prix Orionis',
-         discipline='Trot Attele', dist='2850m', slug='pronostic-quinte-vincennes-23-octobre',
-         selection=[15, 10, 11, 7, 8, 17, 13, 9], base=15, arrivee=[15, 12, 6, 14, 16]),
-    dict(date='2026-10-24', hippo='Compiegne', course='Prix de Beaune',
-         discipline='Galop Obstacle', dist='3600m', slug='pronostic-quinte-compiegne-24-octobre',
-         selection=[4, 7, 9, 8, 2, 6, 10, 1], base=4, arrivee=[9, 4, 7, 13, 11]),
-    dict(date='2026-10-25', hippo='Saint-Cloud', course="Prix de l'Elevage",
-         discipline='Galop Plat', dist='2500m', slug='pronostic-quinte-saint-cloud-25-octobre',
-         selection=[2, 15, 8, 13, 7, 11, 9, 3], base=2, arrivee=[9, 13, 10, 3, 4]),
-    dict(date='2026-10-26', hippo='Chantilly', course='Prix de la Route des Princes',
-         discipline='Galop PSF', dist='1600m', slug='pronostic-quinte-chantilly-26-octobre',
-         selection=[3, 13, 10, 12, 6, 5, 4, 7], base=3, arrivee=None),
-]
+# 19-26 octobre : courses HISTORIQUES deja integrees au ledger.
+# Ne pas re-alimenter cette liste : elle creerait des doublons au re-run.
+nouvelles = []
 
 def norm_arr(v):
     """Normalise une arrivee en liste d'entiers (5 premiers).

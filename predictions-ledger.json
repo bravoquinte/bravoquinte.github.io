@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-31T18:05:01.000Z",
+ "generated": "2027-01-01T16:19:24.000Z",
  "stats": {
-  "total_validated": 94,
-  "base_in_top5_rate": "54/94",
-  "base_wins_rate": "20/94",
+  "total_validated": 95,
+  "base_in_top5_rate": "54/95",
+  "base_wins_rate": "20/95",
   "selection_avg_in_top5": "3.4/5",
-  "winner_in_selection_rate": "76/94",
-  "top3_in_top5_rate": "77/94",
-  "desordre_rate": "0/94",
+  "winner_in_selection_rate": "77/95",
+  "top3_in_top5_rate": "78/95",
+  "desordre_rate": "0/95",
   "top5_avg_in_top5": "2.4/5"
  },
  "predictions": [
@@ -4615,6 +4615,52 @@
     5
    ],
    "base": 4,
+   "resultat": [
+    14,
+    16,
+    11,
+    12,
+    10
+   ],
+   "arrivee": [
+    14,
+    16,
+    11,
+    12,
+    10
+   ],
+   "metrics": {
+    "top5": [
+     14,
+     16,
+     11,
+     12,
+     10
+    ],
+    "selection_in_top5": 3,
+    "base_in_top5": false,
+    "exact_order": false
+   },
+   "statut": "valide"
+  },
+  {
+   "date": "2027-01-02",
+   "hippo": "Paris-Vincennes",
+   "course": "Prix de Nozay",
+   "discipline": "-",
+   "dist": "-",
+   "slug": "pronostic-quinte-vincennes-02-janvier",
+   "selection": [
+    18,
+    15,
+    10,
+    12,
+    8,
+    7,
+    5,
+    2
+   ],
+   "base": 18,
    "resultat": null,
    "arrivee": null,
    "metrics": {
